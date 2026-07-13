@@ -1,0 +1,6 @@
+transaction_id,timestamp,customer_id,amount,status,notes
+TXN10001,2026-07-13T10:00:00Z,CUST982,150.50,SUCCESS,Standard web checkout
+TXN10002,2026-07-13T10:05:00Z,CUST104,25.00,SUCCESS,Mobile UI payment
+TXN10003,2026-07-13T10:07:30Z,CUST543,,FAILED,Incomplete fields check
+TXN10002,2026-07-13T10:05:00Z,CUST104,25.00,SUCCESS,Mobile UI payment
+TXN10004,2026-07-13T10:12:00Z,CUST222,500.00,WARNING,Verify address mismatch

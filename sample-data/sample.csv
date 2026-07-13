@@ -1,0 +1,6 @@
+id,timestamp,level,message
+1,2026-07-13 10:00:00,INFO,Server initialized successfully
+2,2026-07-13 10:01:05,WARNING,High memory consumption threshold reached
+3,2026-07-13 10:02:10,ERROR,Database connection refused on port 5432
+1,2026-07-13 10:00:00,INFO,Server initialized successfully
+4,,INFO,Background check complete

@@ -1,0 +1,13 @@
+<!-- XML/Draw.io Gantt Chart Placeholder -->
+<!-- Responsibilities: Track team deliverables (Member 1 to 5) against academic project milestones. -->
+<mxfile host="Electron" modified="2026-07-13T00:00:00.000Z" agent="5.0" version="21.0.0">
+  <diagram id="gantt_chart" name="Gantt Chart">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Placeholder node representing timeframes and assignments -->
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

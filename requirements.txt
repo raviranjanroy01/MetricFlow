@@ -1,0 +1,12 @@
+# Core Python Dependencies for Clean Metric Summary Viewer
+# Install using: pip install -r requirements.txt
+
+fastapi>=0.100.0       # Web framework for building API endpoints
+uvicorn>=0.22.0        # ASGI server to run the FastAPI application
+pandas>=2.0.0          # Data manipulation and cleaning
+numpy>=1.24.0          # Mathematical utilities and array processing
+matplotlib>=3.7.0      # Data visualization and chart generation
+plotly>=5.15.0         # Interactive charting library
+jinja2>=3.1.0          # Templating engine for HTML/PDF reports
+pydantic>=2.0.0        # Data validation and settings management
+python-multipart>=0.0.6 # Support for file uploads in FastAPI

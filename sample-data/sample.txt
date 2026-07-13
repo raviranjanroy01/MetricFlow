@@ -1,0 +1,6 @@
+=== SYSTEM LOG SESSION START: 2026-07-13 ===
+[10:00:00] INIT: System starting...
+[10:01:00] ALERT: System temp high [Temp=75C]
+[10:01:00] ALERT: System temp high [Temp=75C]
+[10:02:00] ERROR: Fail to mount external disk drive.
+[10:03:00] SHUTDOWN: Cleaning up threads.

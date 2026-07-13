@@ -1,0 +1,14 @@
+{
+  "csv_parser": {
+    "delimiter": ",",
+    "encoding": "utf-8"
+  },
+  "cleaning_policies": {
+    "remove_empty_rows": true,
+    "trim_text_fields": true,
+    "null_replacement_string": "N/A"
+  },
+  "status_classification": {
+    "critical_fields_required": ["id", "timestamp"]
+  }
+}

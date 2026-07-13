@@ -1,0 +1,13 @@
+<!-- XML/Draw.io Use Case Diagram Placeholder -->
+<!-- Responsibilities: Map out actor relationships and system use cases (Upload, Clean, View Metrics, Export). -->
+<mxfile host="Electron" modified="2026-07-13T00:00:00.000Z" agent="5.0" version="21.0.0">
+  <diagram id="use_case" name="Use Case Diagram">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Placeholder node representing the interactive use cases -->
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

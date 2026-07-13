@@ -1,0 +1,1 @@
+Temporary storage directory for uploaded files. (Will be ignored except for keeping the directory structure)
