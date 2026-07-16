@@ -10,7 +10,7 @@ import Register from "./pages/Register";
 import Dashboard from "./pages/Dashboard";
 import Upload from "./pages/Upload";
 import Reports from "./pages/Reports";
-import Profile from "./pages/Profile"
+import Profile from "./pages/Profile";
 
 
 function App() {
