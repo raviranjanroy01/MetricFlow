@@ -1,25 +1,66 @@
 # Python
-.venv/
 __pycache__/
-*.pyc
-
-# Environment
-.env
-
-# Node
-node_modules/
-
-# Build
-dist/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
 build/
+dist/
+*.egg-info/
 
-# IDE
-.vscode/
-.idea/
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env/
 
-# OS
-Thumbs.db
-.DS_Store
+# Local config and secrets
+.env
+.env.*
+*.local
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Backend generated files
+backend/__pycache__/
+backend/uploads/
+uploads/
 
 # Logs
+logs/
 *.log
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Misc build artifacts
+coverage/
+site/
+tmp/
+temp/
