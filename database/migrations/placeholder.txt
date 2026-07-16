@@ -1,1 +1,0 @@
-Folder used to store SQL migration scripts (e.g., 001_initial_schema.sql, 002_add_indexes.sql).
