@@ -39,6 +39,7 @@ frontend/yarn-error.log*
 frontend/pnpm-debug.log*
 
 # Backend generated files
+bin/
 backend/__pycache__/
 backend/uploads/
 uploads/
