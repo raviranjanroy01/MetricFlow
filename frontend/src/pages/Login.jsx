@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import Navbar from "../components/Navbar";
 
 function Login() {
   const [email, setEmail] = useState("");
@@ -37,8 +38,9 @@ function Login() {
   };
 
   return (
-    <main className="auth-page">
-      <Link className="brand auth-brand" to="/"><span className="brand-dot" />MetricFlow</Link>
+    <>
+      <Navbar />
+      <main className="auth-page">
       <section className="auth-card">
         <p className="eyebrow">welcome back</p>
         <h1>Sign in to your workspace.</h1>
@@ -53,7 +55,8 @@ function Login() {
         </form>
         <p className="auth-switch">New to MetricFlow? <Link to="/register">Create an account</Link></p>
       </section>
-    </main>
+      </main>
+    </>
   );
 }
 

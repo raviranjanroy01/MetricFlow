@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import Navbar from "../components/Navbar";
 
 const principles = [
   ["01", "Local by default", "Your source files, processing steps, and exports stay on the computer where you run MetricFlow."],
@@ -9,11 +10,7 @@ const principles = [
 function About() {
   return (
     <main className="about-page">
-      <nav className="workspace-nav">
-        <Link className="brand" to="/"><span className="brand-dot" />MetricFlow</Link>
-        <div className="workspace-links"><Link to="/about">About</Link><Link to="/dashboard">Dashboard</Link><Link to="/reports">Reports</Link></div>
-        <Link className="button" to="/upload">Upload a file</Link>
-      </nav>
+      <Navbar />
 
       <div className="about-wrap">
         <header className="about-hero">

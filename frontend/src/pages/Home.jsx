@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import Navbar from "../components/Navbar";
 
 const pipelineSteps = ["upload", "validate", "clean", "dedupe", "metrics", "export"];
 
@@ -17,13 +18,6 @@ const capabilities = [
 function Home() {
   const [litSteps, setLitSteps] = useState(new Set([0]));
   const [pulseProgress, setPulseProgress] = useState(0);
-  const [user] = useState(() => {
-    try {
-      return JSON.parse(window.localStorage.getItem("metricflowUser"));
-    } catch {
-      return null;
-    }
-  });
 
   useEffect(() => {
     const duration = 6000;
@@ -42,15 +36,7 @@ function Home() {
 
   return (
     <div className="app-shell">
-      <nav className="site-nav">
-        <div className="wrap nav-content">
-          <Link className="brand" to="/"><span className="brand-dot" />MetricFlow</Link>
-          <div className="nav-links"><a href="#features">Features</a><Link to="/dashboard">Dashboard</Link><Link to="/reports">Reports</Link><Link to="/about">About</Link></div>
-          <div className="nav-actions">
-            {user ? <Link className="profile-nav-link" to="/profile" title="Open profile" aria-label="Open profile"><span>{user.email?.charAt(0).toUpperCase() || "M"}</span><b>Profile</b></Link> : <><Link className="button" to="/login">Log in</Link><Link className="button button-primary" to="/register">Get started</Link></>}
-          </div>
-        </div>
-      </nav>
+      <Navbar />
 
       <main className="wrap">
         <section className="hero" id="about">

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import Navbar from "../components/Navbar";
 
 function Profile() {
   const [name, setName] = useState("MetricFlow User");
@@ -15,10 +15,7 @@ function Profile() {
 
   return (
     <main className="profile-page">
-      <nav className="profile-nav">
-        <Link className="brand" to="/"><span className="brand-dot" />MetricFlow</Link>
-        <Link className="button" to="/">Back to home</Link>
-      </nav>
+      <Navbar />
 
       <div className="profile-wrap">
         <header className="profile-heading">

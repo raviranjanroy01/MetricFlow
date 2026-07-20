@@ -1,34 +1,117 @@
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-
-const statuses = [
-  ["Success", "92%", "success"],
-  ["Warning", "4%", "warning"],
-  ["Failed", "3%", "error"],
-  ["Unknown", "1%", "violet"],
-];
+import Navbar from "../components/Navbar";
 
 function Dashboard() {
+  const [runs, setRuns] = useState([]);
+  const [recentReports, setRecentReports] = useState([]);
+  const [statusCounts, setStatusCounts] = useState({
+    success: 0,
+    warning: 0,
+    failed: 0,
+    unknown: 0,
+    total: 0,
+  });
+  const [summary, setSummary] = useState({
+    total_records: 0,
+    duplicates_removed: 0,
+    quality_percent: 0,
+    processing_time_seconds: 0,
+    });
+
+  useEffect(() => {
+    const loadDashboard = async () => {
+      try {
+        const user = JSON.parse(window.localStorage.getItem("metricflowUser"));
+        if (!user?.email) {
+          throw new Error("Please log in before viewing the dashboard.");
+        }
+
+        const query = `?email=${encodeURIComponent(user.email)}`;
+        const [summaryResponse, runsResponse, statusResponse, reportsResponse] = await Promise.all([
+          fetch(`http://localhost:8000/dashboard-summary${query}`),
+          fetch(`http://localhost:8000/dashboard-runs${query}`),
+          fetch(`http://localhost:8000/dashboard-status${query}`),
+          fetch(`http://localhost:8000/reports${query}`),
+        ]);
+        const [summaryData, runsData, statusData, reportsData] = await Promise.all([
+          summaryResponse.json(),
+          runsResponse.json(),
+          statusResponse.json(),
+          reportsResponse.json(),
+        ]);
+        setSummary(summaryData);
+        setRuns(runsData);
+        setStatusCounts(statusData);
+        setRecentReports(reportsData.slice(0, 5));
+      } catch (error) {
+        console.error("Failed to fetch dashboard data:", error);
+      }
+    };
+
+    loadDashboard();
+  }, []);
+
+  const maxRecords = Math.max(...runs.map((run) => run.total_records), 1);
+  const toPercent = (count) => (
+    statusCounts.total > 0 ? `${Math.round((count / statusCounts.total) * 100)}%` : "0%"
+  );
+
+  const statuses = [
+    ["Success", toPercent(statusCounts.success), "success"],
+    ["warning", toPercent(statusCounts.warning), "warning"],
+    ["Failed", toPercent(statusCounts.failed), "error"],
+    ["Unknown", toPercent(statusCounts.unknown), "violet"],
+  ];
+
   return (
     <main className="workspace-page">
-      <nav className="workspace-nav">
-        <Link className="brand" to="/"><span className="brand-dot" />MetricFlow</Link>
-        <div className="workspace-links"><Link to="/dashboard">Dashboard</Link><Link to="/reports">Reports</Link><Link to="/upload">Upload</Link></div>
-        <Link className="workspace-user" to="/profile"><span>M</span>Profile</Link>
-      </nav>
+      <Navbar />
       <div className="workspace-wrap">
         <header className="workspace-heading"><div><p className="eyebrow">workspace overview</p><h1>Dashboard</h1><p>Here&apos;s the latest view of your local data pipeline.</p></div><Link className="button button-primary" to="/upload">Upload a file →</Link></header>
 
         <section className="metric-grid">
-          <div><span>Total records</span><strong>4,281</strong><small>+12% from previous run</small></div>
-          <div><span>Duplicates removed</span><strong className="cyan">184</strong><small>4.3% of source data</small></div>
-          <div><span>Data quality</span><strong className="success">92%</strong><small>Validation score</small></div>
-          <div><span>Processing time</span><strong>2.4s</strong><small>Last local run</small></div>
+          <div><span>Total records</span><strong>{summary.total_records?.toLocaleString()}</strong><small>+12% from previous run</small></div>
+          <div><span>Duplicates removed</span><strong className="cyan">{summary.duplicates_removed?.toLocaleString()}</strong><small>4.3% of source data</small></div>
+          <div><span>Data quality</span><strong className="success">{summary.quality_percent}%</strong><small>Validation score</small></div>
+          <div><span>Processing time</span><strong>{summary.processing_time}</strong><small>Last local run</small></div>
         </section>
 
         <section className="workspace-grid">
-          <article className="workspace-card records-card"><div className="card-heading"><div><span>// record volume</span><h2>Last 7 runs</h2></div><p>4,281 records</p></div><div className="volume-chart">{[38, 52, 47, 68, 58, 78, 88].map((height, index) => <div key={index}><i style={{ height: `${height}%` }} /><span>{index + 1}</span></div>)}</div></article>
+          <article className="workspace-card records-card"><div className="card-heading"><div><span>// record volume</span><h2>Last 7 runs</h2></div><p>{summary.total_records?.toLocaleString()} records</p></div><div className="volume-chart">{runs.length ? runs.map((run) => <div key={run.id}><i title={`${run.total_records.toLocaleString()} records`} style={{ height: `${Math.max((run.total_records / maxRecords) * 100, 4)}%` }} /><span>{run.label}</span></div>) : <p className="chart-empty">No completed runs yet.</p>}</div></article>
           <article className="workspace-card"><div className="card-heading"><div><span>// validation</span><h2>Records by status</h2></div></div><div className="status-list">{statuses.map(([label, value, tone]) => <div key={label}><span><i className={tone} />{label}</span><strong className={tone}>{value}</strong></div>)}</div></article>
-          <article className="workspace-card recent-card"><div className="card-heading"><div><span>// latest file</span><h2>Recent processing</h2></div><Link to="/reports">View all</Link></div><div className="recent-run"><div className="file-type">CSV</div><div><strong>sales-july.csv</strong><span>Processed just now · 4,281 records</span></div><b>Complete</b></div><div className="recent-run"><div className="file-type">LOG</div><div><strong>api-events.log</strong><span>Processed yesterday · 1,024 records</span></div><b>Complete</b></div></article>
+          <article className="workspace-card recent-card">
+            <div className="card-heading">
+              <div>
+                <span>// latest file</span>
+                <h2>Recent processing</h2>
+              </div>
+
+              <Link to="/reports">View all</Link>
+            </div>
+
+            {recentReports.length ? (
+              recentReports.map((report) => (
+                <div
+                  className="recent-run"
+                  key={`${report.name}-${report.processed}`}
+                >
+                  <div className="file-type">{report.type}</div>
+
+                  <div>
+                    <strong>{report.name}</strong>
+                    <span>
+                      {report.processed} · {report.records.toLocaleString()} records
+                    </span>
+                  </div>
+
+                  <b>{report.status}</b>
+                </div>
+              ))
+            ) : (
+              <p className="chart-empty">No processed files yet.</p>
+            )}
+          </article>
         </section>
       </div>
     </main>
