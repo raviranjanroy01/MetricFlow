@@ -1,7 +1,7 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base, sessionmaker
 
-DATABASE_URL = "postgresql://postgres:ravi1252@localhost:5555/metricflow"
+DATABASE_URL = "postgresql://postgres:70708799@localhost:5555/metricflow"
 
 engine = create_engine(DATABASE_URL)
 
