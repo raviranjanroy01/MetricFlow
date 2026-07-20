@@ -199,9 +199,15 @@ async def upload_file(file: UploadFile = File(...), email: str =Form(...), db: S
 def register_user(
     user:UserCreate,
     db:Session = Depends(get_db)
-    
 ):
     
+    existing_user = db.query(User).filter(User.email == user.email).first()
+
+    if existing_user:
+        raise HTTPException(
+            status_code=400,
+            detail="An account with this email already exists."
+        )
     
     new_user = User(
         email=user.email,
