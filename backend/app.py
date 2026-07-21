@@ -13,13 +13,21 @@ from models import User, Report
 from models import Base
 
 from schemas import UserLogin, UserCreate
-from auth import hash_pasword, verify_password
 from fastapi import File, Form, HTTPException, UploadFile
+from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 
 from datetime import datetime, timezone
 
+from auth import (
+    hash_password,
+    verify_password,
+    create_access_token,
+    get_email_from_token
+)
+
 
 app = FastAPI()
+security = HTTPBearer()
 
 Base.metadata.create_all(bind=engine)
 
@@ -39,6 +47,28 @@ def get_user_by_email(email: str, db: Session) -> User:
     user = db.query(User).filter(User.email == email).first()
     if not user:
         raise HTTPException(status_code=404, detail="User not found")
+    return user
+
+def get_current_user(
+    credentials: HTTPAuthorizationCredentials = Depends(security),
+    db: Session = Depends(get_db)
+):
+    email = get_email_from_token(credentials.credentials)
+
+    if not email:
+        raise HTTPException(
+            status_code=401,
+            detail="Invalid or expired token"
+        )
+
+    user = db.query(User).filter(User.email == email).first()
+
+    if not user:
+        raise HTTPException(
+            status_code=401,
+            detail="User no longer exists"
+        )
+
     return user
 
 @app.get("/dashboard-summary")
@@ -107,10 +137,12 @@ def dashboard_status(email: str, db: Session = Depends(get_db)):
     }
 
 @app.get("/reports")
-def get_reports(email: str, db:Session = Depends(get_db)):
-    user = get_user_by_email(email, db)
+def get_reports(
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db)
+):
     reports = (db.query(Report).filter(
-        Report.user_id == user.id
+        Report.user_id == current_user.id
     ).order_by(Report.uploaded_at.desc()).all())
     return [
         {
@@ -199,8 +231,8 @@ async def upload_file(file: UploadFile = File(...), email: str =Form(...), db: S
 def register_user(
     user:UserCreate,
     db:Session = Depends(get_db)
-):
     
+): 
     existing_user = db.query(User).filter(User.email == user.email).first()
 
     if existing_user:
@@ -208,6 +240,7 @@ def register_user(
             status_code=400,
             detail="An account with this email already exists."
         )
+    
     
     new_user = User(
         email=user.email,
@@ -233,4 +266,9 @@ def login(user: UserLogin, db: Session = Depends(get_db)):
     if not verify_password(user.password, db_user.password):
         return {"message": "wrong password"}
     
-    return {"message": "Login successful"}
+    access_token = create_access_token(data={"sub": db_user.email})
+    return {
+        "message": "Login successful",
+        "access_token": access_token,
+        "token_type": "bearer"
+    }
