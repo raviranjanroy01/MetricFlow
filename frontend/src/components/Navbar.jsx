@@ -1,15 +1,21 @@
 import { Link, useNavigate } from "react-router-dom";
 import { useState } from "react";
-import { clearSession, getStoredUser } from "../api";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [user] = useState(getStoredUser);
+  const [user] = useState(() => {
+    try {
+      return JSON.parse(window.localStorage.getItem("metricflowUser"));
+    } catch {
+      return null;
+    }
+  });
   const navigate = useNavigate();
 
   const closeMenu = () => setMenuOpen(false);
   const handleLogout = () => {
-    clearSession();
+    window.localStorage.removeItem("metricflowUser");
+    window.localStorage.removeItem("metricflowToken");
     navigate("/");
   };
 

@@ -1,21 +1,21 @@
-from fastapi import FastAPI, Response, status
+from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from fastapi import Depends
-from sqlalchemy.exc import IntegrityError, SQLAlchemyError
 from sqlalchemy.orm import Session
 
 import csv
 import io
 
-from database import DATABASE_BACKEND, check_database_connection, engine, get_db
-from config import settings
-from models import GoogleIdentity, User, Report
+from database import engine
+from database import get_db
+from models import User, Report
 from models import Base
 
-from schemas import GoogleCredential, UserLogin, UserCreate
-from fastapi import File, Form, HTTPException, UploadFile
+from schemas import UserLogin, UserCreate
+from fastapi import File, HTTPException, UploadFile
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
+from fastapi.responses import JSONResponse
 
 from datetime import datetime, timezone
 
@@ -25,52 +25,21 @@ from auth import (
     create_access_token,
     get_email_from_token
 )
-from google_auth import (
-    GoogleAuthenticationError,
-    GoogleAuthenticationUnavailable,
-    get_google_client_id,
-    verify_google_credential,
-)
-
-
-def initialize_database() -> None:
-    try:
-        Base.metadata.create_all(bind=engine)
-    except SQLAlchemyError:
-        database_label = "PostgreSQL" if DATABASE_BACKEND == "postgresql" else "SQLite"
-        raise RuntimeError(
-            f"Could not connect to the configured {database_label} database. "
-            "Check backend/.env and ensure the database service and database are available."
-        ) from None
 
 
 app = FastAPI()
-security = HTTPBearer(auto_error=False)
-initialize_database()
+security = HTTPBearer()
+MAX_FILE_SIZE_BYTES = 25 * 1024 * 1024
+
+Base.metadata.create_all(bind=engine)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=settings.cors_origin_list,
+    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"]
 )
-
-
-@app.get("/health")
-def health(response: Response) -> dict[str, object]:
-    try:
-        connected = check_database_connection()
-    except SQLAlchemyError:
-        connected = False
-        response.status_code = status.HTTP_503_SERVICE_UNAVAILABLE
-    return {
-        "status": "ok" if connected else "degraded",
-        "database": {
-            "type": DATABASE_BACKEND,
-            "connected": connected,
-        },
-    }
 
 @app.get("/")
 def root():
@@ -83,12 +52,9 @@ def get_user_by_email(email: str, db: Session) -> User:
     return user
 
 def get_current_user(
-    credentials: HTTPAuthorizationCredentials | None = Depends(security),
+    credentials: HTTPAuthorizationCredentials = Depends(security),
     db: Session = Depends(get_db)
 ):
-    if not credentials:
-        raise HTTPException(status_code=401, detail="Authentication required")
-
     email = get_email_from_token(credentials.credentials)
 
     if not email:
@@ -108,41 +74,56 @@ def get_current_user(
     return user
 
 
-def user_payload(user: User, db: Session) -> dict:
-    google_identity = db.query(GoogleIdentity).filter(
-        GoogleIdentity.user_id == user.id
-    ).first()
-    return {
-        "id": user.id,
-        "email": user.email,
-        "name": google_identity.display_name if google_identity else None,
-        "picture": google_identity.picture_url if google_identity else None,
-        "provider": "google" if google_identity else "password",
-    }
+def calculate_file_metrics(content: bytes, extension: str):
+    try:
+        text_content = content.decode("utf-8-sig")
+    except UnicodeDecodeError as error:
+        raise HTTPException(
+            status_code=400,
+            detail="File must use UTF-8 text encoding."
+        ) from error
 
+    if extension == "csv":
+        try:
+            rows = list(csv.reader(io.StringIO(text_content), strict=True))
+        except csv.Error as error:
+            raise HTTPException(
+                status_code=400,
+                detail="The CSV file is malformed. Please check its quotes and columns."
+            ) from error
 
-def authentication_payload(user: User, db: Session, message: str) -> dict:
-    access_token = create_access_token(data={"sub": user.email})
-    return {
-        "message": message,
-        "id": user.id,
-        "access_token": access_token,
-        "token_type": "bearer",
-        "user": user_payload(user, db),
-    }
+        data_rows = rows[1:] if rows else []
+        total_records = len(data_rows)
+        valid_rows = [
+            row for row in data_rows
+            if any(cell.strip() for cell in row)
+        ]
+        valid_records = len(valid_rows)
+        normalized_records = [
+            tuple(cell.strip() for cell in row)
+            for row in valid_rows
+        ]
+    else:
+        lines = text_content.splitlines()
+        total_records = len(lines)
+        valid_lines = [line for line in lines if line.strip()]
+        valid_records = len(valid_lines)
+        normalized_records = [line.strip() for line in valid_lines]
 
+    duplicates_removed = len(normalized_records) - len(set(normalized_records))
+    quality_score = 0.0
+    if total_records > 0:
+        quality_score = round(
+            (valid_records - duplicates_removed) / total_records * 100,
+            2
+        )
 
-@app.get("/me")
-def get_authenticated_user(
-    current_user: User = Depends(get_current_user),
-    db: Session = Depends(get_db),
-):
-    return user_payload(current_user, db)
+    return total_records, valid_records, duplicates_removed, quality_score
 
 @app.get("/dashboard-summary")
 def dashboard_summary(
     current_user: User = Depends(get_current_user),
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db)
 ):
     reports = (db.query(Report).filter(
         Report.user_id == current_user.id,
@@ -165,7 +146,7 @@ def dashboard_summary(
 @app.get("/dashboard-runs")
 def dashboard_runs(
     current_user: User = Depends(get_current_user),
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db)
 ):
     reports = (
         db.query(Report)
@@ -190,7 +171,7 @@ def dashboard_runs(
 @app.get("/dashboard-status")
 def dashboard_status(
     current_user: User = Depends(get_current_user),
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db)
 ):
     reports = (db.query(Report).filter(
         Report.user_id == current_user.id,
@@ -220,9 +201,12 @@ def get_reports(
     ).order_by(Report.uploaded_at.desc()).all())
     return [
         {
+            "id": report.id,
             "name": report.filename,
             "type": report.file_type,
+            "file_size": report.file_size,
             "records": report.total_records,
+            "valid_records": report.valid_records,
             "duplicates": report.duplicates_removed,
             "quality": report.quality_score,
             "status": report.processing_status,
@@ -231,51 +215,63 @@ def get_reports(
                 if report.processed_at
                 else "Processing"
             ),
+            "processed_at": (
+                report.processed_at.isoformat()
+                if report.processed_at
+                else None
+            ),
+            "uploaded": report.uploaded_at.strftime("%b %d, %Y") if report.uploaded_at else "-",
         }
         for report in reports
     ]
 
+
+@app.delete("/reports/{report_id}")
+def delete_report(
+    report_id: int,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db)
+):
+    report = db.query(Report).filter(
+        Report.id == report_id,
+        Report.user_id == current_user.id
+    ).first()
+
+    if not report:
+        raise HTTPException(status_code=404, detail="Report not found")
+
+    db.delete(report)
+    db.commit()
+
+    return {"message": "Report deleted successfully", "report_id": report_id}
+
 @app.post("/upload")
 async def upload_file(
     file: UploadFile = File(...),
-    email: str | None = Form(None),
     current_user: User = Depends(get_current_user),
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db)
 ):
-    extension = file.filename.rsplit(".", 1)[-1].lower() if "." in file.filename else ""
+    filename = file.filename or ""
+    extension = filename.rsplit(".", 1)[-1].lower() if "." in filename else ""
 
     if extension not in  {"csv", "txt", "log"}:
         raise HTTPException( status_code=400, detail="Only CSV, TXT, and LOG files are allowed.")
-    
+
+    if file.size and file.size > MAX_FILE_SIZE_BYTES:
+        raise HTTPException(status_code=413, detail="Files must be 25 MB or smaller.")
+
     content = await file.read()
 
-    total_records = 0
-    valid_records = 0
-    duplicates_removed = 0
-    quality_score = 0.0
+    if len(content) > MAX_FILE_SIZE_BYTES:
+        raise HTTPException(status_code=413, detail="Files must be 25 MB or smaller.")
 
-    if extension == "csv":
-        text_content = content.decode("utf-8-sig")
-        rows = list(csv.reader(io.StringIO(text_content)))
-
-        data_rows = rows[1:]
-        total_records = len(data_rows)
-
-        valid_records = sum(
-            any(cell.strip() for cell in row)
-            for row in data_rows
-        )
-        valid_rows = [ row for row in data_rows if any(cell.strip() for cell in row) ]
-        normalized_row = [ tuple(cell.strip() for cell in row) for row in valid_rows ]
-
-        duplicates_removed = len(normalized_row) - len(set(normalized_row))
-
-        if total_records > 0:
-            quality_score = round((valid_records - duplicates_removed) / total_records * 100, 2)
+    total_records, valid_records, duplicates_removed, quality_score = (
+        calculate_file_metrics(content, extension)
+    )
 
     report = Report(
         user_id=current_user.id,
-        filename=file.filename,
+        filename=filename,
         file_type=extension.upper(),
         file_size=str(len(content)),
         total_records=total_records,
@@ -292,7 +288,7 @@ async def upload_file(
 
     return {
         "message": "File recieved sucessfully",
-        "filename": file.filename,
+        "filename": filename,
         "size_bytes": len(content),
         "user_id": current_user.id,
         "report_id": report.id,
@@ -309,8 +305,7 @@ def register_user(
     db:Session = Depends(get_db)
     
 ): 
-    email = str(user.email).strip().lower()
-    existing_user = db.query(User).filter(User.email == email).first()
+    existing_user = db.query(User).filter(User.email == user.email).first()
 
     if existing_user:
         raise HTTPException(
@@ -319,99 +314,33 @@ def register_user(
         )
     
     
-    try:
-        password_hash = hash_password(user.password)
-    except ValueError as exc:
-        raise HTTPException(status_code=422, detail=str(exc)) from exc
-
     new_user = User(
-        email=email,
-        password=password_hash
+        email=user.email,
+        password=hash_password(user.password)
     )
 
-    try:
-        db.add(new_user)
-        db.commit()
-        db.refresh(new_user)
-    except IntegrityError as exc:
-        db.rollback()
-        raise HTTPException(
-            status_code=409,
-            detail="An account with this email already exists.",
-        ) from exc
+    db.add(new_user)
+    db.commit()
+    db.refresh(new_user)    
 
-    return authentication_payload(new_user, db, "User created")
+
+    return{
+        "message": "User created",
+        "id": new_user.id
+    }
 
 @app.post("/login")
 def login(user: UserLogin, db: Session = Depends(get_db)):
-    email = str(user.email).strip().lower()
-    db_user = db.query(User).filter(User.email == email).first()
+    db_user = (db.query(User).filter(User.email == user.email).first())
     if not db_user or not verify_password(user.password, db_user.password):
-        raise HTTPException(status_code=401, detail="Invalid email or password")
-
-    return authentication_payload(db_user, db, "Login successful")
-
-
-@app.post("/auth/google")
-def google_login(payload: GoogleCredential, db: Session = Depends(get_db)):
-    try:
-        google_user = verify_google_credential(payload.credential)
-    except GoogleAuthenticationUnavailable as exc:
-        raise HTTPException(status_code=503, detail=str(exc)) from exc
-    except GoogleAuthenticationError as exc:
-        raise HTTPException(status_code=401, detail=str(exc)) from exc
-
-    identity = db.query(GoogleIdentity).filter(
-        GoogleIdentity.google_subject == google_user.subject
-    ).first()
-
-    if identity:
-        db_user = db.query(User).filter(User.id == identity.user_id).first()
-        if not db_user:
-            raise HTTPException(status_code=401, detail="Google account is not linked")
-        identity.display_name = google_user.display_name
-        identity.picture_url = google_user.picture_url
-    else:
-        db_user = db.query(User).filter(User.email == google_user.email).first()
-        if not db_user:
-            db_user = User(email=google_user.email, password=None)
-            db.add(db_user)
-            db.flush()
-
-        existing_identity = db.query(GoogleIdentity).filter(
-            GoogleIdentity.user_id == db_user.id
-        ).first()
-        if existing_identity:
-            raise HTTPException(
-                status_code=409,
-                detail="This email is linked to another Google account",
-            )
-
-        identity = GoogleIdentity(
-            user_id=db_user.id,
-            google_subject=google_user.subject,
-            display_name=google_user.display_name,
-            picture_url=google_user.picture_url,
+        return JSONResponse(
+            status_code=401,
+            content={"message": "Invalid email or password."}
         )
-        db.add(identity)
-
-    try:
-        db.commit()
-        db.refresh(db_user)
-    except IntegrityError as exc:
-        db.rollback()
-        raise HTTPException(
-            status_code=409,
-            detail="Google account could not be linked",
-        ) from exc
-
-    return authentication_payload(db_user, db, "Google login successful")
-
-
-@app.get("/auth/google/config")
-def google_login_config():
-    try:
-        client_id = get_google_client_id()
-    except GoogleAuthenticationUnavailable as exc:
-        raise HTTPException(status_code=503, detail=str(exc)) from exc
-    return {"client_id": client_id}
+    
+    access_token = create_access_token(data={"sub": db_user.email})
+    return {
+        "message": "Login successful",
+        "access_token": access_token,
+        "token_type": "bearer"
+    }

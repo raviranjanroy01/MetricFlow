@@ -1,0 +1,97 @@
+You now have a solid MVP: account registration/login, hashed passwords, JWT-based access to uploads/dashboard/reports, PostgreSQL reports, multi-file uploads, and connected React pages.
+
+What remains, in priority order:
+
+## Fix next — security and login polish
+
+- Logout must also remove `metricflowToken`.
+  - Right now [Navbar.jsx](C:\Vs-code\MetricFlow\frontend\src\components\Navbar.jsx) removes only `metricflowUser`. The token remains in the browser.
+
+- Protect frontend routes.
+  - A user can manually visit `/dashboard`, `/reports`, or `/upload` while logged out. Create a `ProtectedRoute` component that redirects them to `/login`.
+
+- Move `SECRET_KEY` from [auth.py](C:\Vs-code\MetricFlow\backend\auth.py) into a `.env` file.
+  - It must not be committed to Git.
+  - Add a safe `.env.example` file.
+
+- Improve failed-login responses.
+  - `/login` currently returns `200 OK` for “User not found” and “wrong password.”
+  - Return `401 Unauthorized` with one generic message such as “Invalid email or password.”
+
+- Handle expired tokens.
+  - When the backend returns `401`, clear local storage and redirect the user to login.
+
+## Finish the Reports page
+
+- Replace its hardcoded summary values:
+  - `4 completed runs`
+  - `409 duplicates removed`
+  - `92% average quality`
+
+  with real values from the database.
+
+- Add loading, empty, and error states.
+  - Example: “No reports yet—upload your first file.”
+
+- Make **Export summary** work.
+  - Start with CSV export; PDF export can come later.
+
+- Add search/filtering:
+  - filename search
+  - file type
+  - processing status
+  - date range
+
+- Add pagination if users may have many reports.
+
+- Add a report-details view when clicking a row.
+
+## Improve upload and data processing
+
+- Show per-file progress during multi-file upload.
+- Allow partial success: if one file fails, show which file failed but continue processing the others.
+- Add a maximum file-size limit.
+- Validate file encoding and malformed CSV files gracefully.
+- Process TXT and LOG files meaningfully.
+  - Currently CSV files receive record/duplicate/quality metrics; TXT and LOG reports mostly receive zero metrics.
+- Add reprocess and delete-report actions.
+- Decide whether files themselves should be stored locally, or only their computed metrics.
+  - Currently the database stores report metrics, not the original uploaded file.
+
+===========================  DONE  =====================================
+
+## Profile and user features
+
+- Make the Profile form save real data to the database.
+- Add name/display name fields to the `User` model if needed.
+- Implement change-password.
+- Implement a real forgot-password flow only if you later add email support; for a local-only desktop app, an admin/reset option may be more appropriate.
+
+## Database and backend quality
+
+- Add database migrations with Alembic.
+  - `Base.metadata.create_all()` creates tables, but does not safely update existing columns.
+
+- Add SQLAlchemy relationships between `User` and `Report`.
+- Add backend validation schemas for report responses.
+- Add tests for:
+  - registration and duplicate email handling
+  - login/JWT validation
+  - upload permissions
+  - users seeing only their own reports
+  - CSV metric calculations
+
+- Pin package versions in `requirements.txt`, especially `bcrypt`, to make installs reproducible.
+
+## Make it downloadable/local-first
+
+This is the larger final-product step:
+
+- Use SQLite for a simple single-user local install, or bundle/configure PostgreSQL for multi-user local installations.
+- Package the FastAPI backend with PyInstaller.
+- Package the React app with Tauri or Electron.
+- Create an installer for Windows.
+- Store user files, database, and configuration in an app-data folder—not inside the installed application folder.
+- Add backup/export and restore/import options for local data.
+
+For your project, I would do the next task as: **fix logout and add protected frontend routes**. That completes the basic JWT experience before expanding features.

@@ -1,17 +1,26 @@
 import { useRef, useState } from "react";
+import { useLocation } from "react-router-dom";
 import Navbar from "../components/Navbar";
-import { apiFetch, getStoredUser, readApiError } from "../api";
+import { API_BASE_URL, authFetch } from "../utils/authFetch";
 
 const supportedExtensions = ["csv", "txt", "log"];
+const MAX_FILE_SIZE_BYTES = 25 * 1024 * 1024;
 
 function Upload() {
+  const location = useLocation();
   const [files, setFiles] = useState([]);
   const [dragging, setDragging] = useState(false);
-  const [message, setMessage] = useState("");
+  const [message, setMessage] = useState(
+    location.state?.reprocessName
+      ? `To reprocess ${location.state.reprocessName}, select the original file again.`
+      : ""
+  );
   const [isError, setIsError] = useState(false);
   const [isProcessing, setIsProcessing] = useState(false);
-  const [uploadResults, setUploadResults] = useState([]);
+  const [fileStates, setFileStates] = useState({});
   const inputRef = useRef(null);
+
+  const fileKey = (file, index) => `${file.name}-${file.size}-${index}`;
 
   const selectFiles = (candidates) => {
     const selectedFiles = Array.from(candidates || []);
@@ -21,6 +30,9 @@ function Upload() {
       const extension = candidate.name.split(".").pop()?.toLowerCase();
       return !supportedExtensions.includes(extension);
     });
+    const oversizedFile = selectedFiles.find(
+      (candidate) => candidate.size > MAX_FILE_SIZE_BYTES
+    );
 
     if (invalidFile) {
       setIsError(true);
@@ -28,10 +40,16 @@ function Upload() {
       return;
     }
 
+    if (oversizedFile) {
+      setIsError(true);
+      setMessage(`${oversizedFile.name} is larger than the 25 MB limit.`);
+      return;
+    }
+
     setFiles(selectedFiles);
+    setFileStates({});
     setIsError(false);
     setMessage("");
-    setUploadResults([]);
   };
 
   const handleDrop = (event) => {
@@ -46,42 +64,64 @@ function Upload() {
     setIsProcessing(true);
     setIsError(false);
     setMessage("");
-    setUploadResults([]);
+    setFileStates(
+      Object.fromEntries(files.map((file, index) => [
+        fileKey(file, index),
+        { status: "queued" },
+      ]))
+    );
 
-    try {
-      const user = getStoredUser();
-      if (!user?.email) {
-        throw new Error("Please log in before uploading files.");
-      }
+    let successfulFiles = 0;
+    let failedFiles = 0;
 
-      const results = [];
+    for (const [index, file] of files.entries()) {
+      const key = fileKey(file, index);
+      setFileStates((current) => ({
+        ...current,
+        [key]: { status: "processing" },
+      }));
 
-      for (const file of files) {
+      try {
         const formData = new FormData();
         formData.append("file", file);
-        formData.append("email", user.email);
 
-        const response = await apiFetch("/upload", {
+        const response = await authFetch(`${API_BASE_URL}/upload`, {
           method: "POST",
           body: formData,
-        }, true);
+        });
+        const data = await response.json();
 
         if (!response.ok) {
-          throw new Error(`${file.name}: ${await readApiError(response, "Upload failed.")}`);
+          throw new Error(data.detail || "Upload failed.");
         }
 
-        const data = await response.json();
-        results.push(data);
+        successfulFiles += 1;
+        setFileStates((current) => ({
+          ...current,
+          [key]: {
+            status: "completed",
+            detail: `${data.total_records} records processed`,
+          },
+        }));
+      } catch (uploadError) {
+        failedFiles += 1;
+        setFileStates((current) => ({
+          ...current,
+          [key]: {
+            status: "failed",
+            detail: uploadError.message || "Upload failed.",
+          },
+        }));
       }
-
-      setUploadResults(results);
-      setMessage(`${results.length} file(s) processed successfully.`);
-    } catch (error) {
-      setIsError(true);
-      setMessage(error.message || "Upload failed.");
-    } finally {
-      setIsProcessing(false);
     }
+
+    setIsProcessing(false);
+    setIsError(failedFiles > 0 && successfulFiles === 0);
+    setMessage(
+      failedFiles
+        ? `${successfulFiles} completed, ${failedFiles} failed. Review each file below.`
+        : `${successfulFiles} file(s) processed successfully.`
+    );
   };
 
   const formatFileSize = (file) => (
@@ -92,8 +132,16 @@ function Upload() {
 
   const removeFile = (index) => {
     setFiles((currentFiles) => currentFiles.filter((_, fileIndex) => fileIndex !== index));
-    setUploadResults([]);
+    setFileStates({});
     setMessage("");
+  };
+
+  const fileStatusText = (state) => {
+    if (state?.status === "queued") return "Queued";
+    if (state?.status === "processing") return "Processing…";
+    if (state?.status === "completed") return state.detail;
+    if (state?.status === "failed") return state.detail;
+    return "Ready to validate";
   };
 
   return (
@@ -104,7 +152,7 @@ function Upload() {
         <header className="upload-heading">
           <p className="eyebrow">new pipeline</p>
           <h1>Upload data files.</h1>
-          <p>Drop one or more CSV, TXT, or LOG files. They stay on your device throughout processing.</p>
+          <p>Drop one or more CSV, TXT, or LOG files. They are processed locally and are not retained after metrics are calculated.</p>
         </header>
 
         <section className="upload-card">
@@ -129,27 +177,27 @@ function Upload() {
                 event.target.value = "";
               }}
             />
-            <span className="upload-formats">CSV · TXT · LOG</span>
+            <span className="upload-formats">CSV · TXT · LOG · max 25 MB each</span>
           </div>
 
-          {files.map((file, index) => (
-            <div className="selected-file" key={`${file.name}-${index}`}>
-              <div className="file-type">{file.name.split(".").pop()?.toUpperCase()}</div>
-              <div className="file-details"><strong>{file.name}</strong><span>{formatFileSize(file)} · ready to validate</span></div>
-              <button type="button" onClick={() => removeFile(index)} aria-label={`Remove ${file.name}`}>×</button>
-            </div>
-          ))}
+          {files.map((file, index) => {
+            const state = fileStates[fileKey(file, index)];
+            return (
+              <div className={`selected-file upload-file-status ${state?.status || "ready"}`} key={fileKey(file, index)}>
+                <div className="file-type">{file.name.split(".").pop()?.toUpperCase()}</div>
+                <div className="file-details">
+                  <strong>{file.name}</strong>
+                  <span>{formatFileSize(file)} · {fileStatusText(state)}</span>
+                </div>
+                {state?.status === "processing" && <i className="upload-spinner" aria-label="Processing" />}
+                {!isProcessing && <button type="button" onClick={() => removeFile(index)} aria-label={`Remove ${file.name}`}>×</button>}
+              </div>
+            );
+          })}
 
           {message && <p className={`upload-message ${isError ? "error" : "success"}`} role="status">{message}</p>}
 
-          {uploadResults.map((result) => (
-            <div className="selected-file" aria-label="Upload response" key={`${result.report_id}-${result.filename}`}>
-              <div className="file-type">OK</div>
-              <div className="file-details"><strong>{result.filename}</strong><span>{result.total_records} records · {result.processing_status}</span></div>
-            </div>
-          ))}
-
-          <div className="upload-footer"><p><i />Processed locally — your files are never uploaded to a cloud service.</p><button className="button button-primary" type="button" disabled={!files.length || isProcessing} onClick={handleProcess}>{isProcessing ? "Processing…" : `Process ${files.length || ""} file${files.length === 1 ? "" : "s"} →`}</button></div>
+          <div className="upload-footer"><p><i />Metrics are stored locally; original files are not retained.</p><button className="button button-primary" type="button" disabled={!files.length || isProcessing} onClick={handleProcess}>{isProcessing ? "Processing files…" : `Process ${files.length || ""} file${files.length === 1 ? "" : "s"} →`}</button></div>
         </section>
 
         <section className="upload-steps" aria-label="Processing steps"><div><span>01</span><p>Upload</p></div><i /><div><span>02</span><p>Validate</p></div><i /><div><span>03</span><p>Clean & dedupe</p></div><i /><div><span>04</span><p>View metrics</p></div></section>

@@ -1,8 +1,7 @@
-import { useCallback, useState } from "react";
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import { useState } from "react";
+import { Link, useNavigate } from "react-router-dom";
 import Navbar from "../components/Navbar";
-import GoogleLoginButton from "../components/GoogleLoginButton";
-import { apiFetch, GOOGLE_LOGIN_CONFIGURED, readApiError, storeSession } from "../api";
+import { API_BASE_URL } from "../utils/authFetch";
 
 function Login() {
   const [email, setEmail] = useState("");
@@ -11,19 +10,6 @@ function Login() {
   const [isError, setIsError] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const navigate = useNavigate();
-  const location = useLocation();
-  const destination = location.state?.from || "/dashboard";
-
-  const handleGoogleSuccess = useCallback(() => {
-    setIsError(false);
-    setMessage("Google login successful");
-    window.setTimeout(() => navigate(destination, { replace: true }), 300);
-  }, [destination, navigate]);
-
-  const handleGoogleError = useCallback((errorMessage) => {
-    setIsError(true);
-    setMessage(errorMessage);
-  }, []);
 
   const handleLogin = async (event) => {
     event.preventDefault();
@@ -31,23 +17,29 @@ function Login() {
     setMessage("");
 
     try {
-      const response = await apiFetch("/login", {
+      const response = await fetch(`${API_BASE_URL}/login`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email, password }),
       });
-      if (!response.ok) {
-        throw new Error(await readApiError(response, "Login failed. Please try again."));
-      }
-
       const data = await response.json();
-      storeSession(data);
-      setIsError(false);
-      setMessage(data.message);
-      window.setTimeout(() => navigate(destination, { replace: true }), 300);
-    } catch (error) {
+
+      const failed = 
+      !response.ok ||
+      data.message === "User not found" ||
+      data.message ==="wrong password" ||
+      !data.access_token;
+
+      setIsError(failed);
+      setMessage(data.message || "Login failed. Please try again.");
+      if (!failed) {
+        window.localStorage.setItem("metricflowUser", JSON.stringify({ email }));
+        window.localStorage.setItem("metricflowToken", data.access_token);
+        window.setTimeout(() => navigate("/dashboard"), 500);
+      }
+    } catch {
       setIsError(true);
-      setMessage(error.message || "Could not connect to the server. Please try again.");
+      setMessage("Could not connect to the server. Please try again.");
     } finally {
       setIsSubmitting(false);
     }
@@ -69,8 +61,6 @@ function Login() {
           {message && <p className={`form-message ${isError ? "error" : "success"}`} role="status">{message}</p>}
           <button className="button button-primary auth-submit" type="submit" disabled={isSubmitting}>{isSubmitting ? "Signing in…" : "Sign in →"}</button>
         </form>
-        {GOOGLE_LOGIN_CONFIGURED && <><div className="auth-divider"><span>or</span></div><GoogleLoginButton onSuccess={handleGoogleSuccess} onError={handleGoogleError} /></>}
-        {!GOOGLE_LOGIN_CONFIGURED && <><div className="auth-divider"><span>or</span></div><GoogleLoginButton onSuccess={handleGoogleSuccess} onError={handleGoogleError} /></>}
         <p className="auth-switch">New to MetricFlow? <Link to="/register">Create an account</Link></p>
       </section>
       </main>

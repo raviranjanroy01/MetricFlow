@@ -1,8 +1,7 @@
-
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import Navbar from "../components/Navbar";
-import { apiFetch, readApiError } from "../api";
+import { API_BASE_URL, authFetch } from "../utils/authFetch";
 
 function Dashboard() {
   const [runs, setRuns] = useState([]);
@@ -25,16 +24,21 @@ function Dashboard() {
     const loadDashboard = async () => {
       try {
         const [summaryResponse, runsResponse, statusResponse, reportsResponse] = await Promise.all([
-          apiFetch("/dashboard-summary", {}, true),
-          apiFetch("/dashboard-runs", {}, true),
-          apiFetch("/dashboard-status", {}, true),
-          apiFetch("/reports", {}, true),
+          authFetch(`${API_BASE_URL}/dashboard-summary`),
+          authFetch(`${API_BASE_URL}/dashboard-runs`),
+          authFetch(`${API_BASE_URL}/dashboard-status`),
+          authFetch(`${API_BASE_URL}/reports`),
         ]);
-        const failedResponse = [summaryResponse, runsResponse, statusResponse, reportsResponse]
-          .find((response) => !response.ok);
-        if (failedResponse) {
-          throw new Error(await readApiError(failedResponse, "Could not load dashboard data."));
+
+        if (
+          !summaryResponse.ok ||
+          !runsResponse.ok ||
+          !statusResponse.ok ||
+          !reportsResponse.ok
+        ) {
+          throw new Error("Could not load dashboard data.");
         }
+
         const [summaryData, runsData, statusData, reportsData] = await Promise.all([
           summaryResponse.json(),
           runsResponse.json(),
