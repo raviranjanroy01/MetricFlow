@@ -8,14 +8,21 @@ function Reports() {
   useEffect(() => {
     const loadReports = async () => {
       try {
-        const user = JSON.parse(window.localStorage.getItem("metricflowUser"));
-        if (!user?.email) {
+        const token = window.localStorage.getItem("metricflowToken");
+        if (!token) {
           throw new Error("Please log in before viewing reports.");
         }
-
         const response = await fetch(
-          `http://localhost:8000/reports?email=${encodeURIComponent(user.email)}`
+          "http://localhost:8000/reports",
+          {
+            headers: {
+              Authorization: `Bearer ${token}`,
+            },
+          }
         );
+        if (!response.ok) {
+          throw new Error("Could not load reports.");
+        }
         const data = await response.json();
         setReports(data);
       } catch (error) {

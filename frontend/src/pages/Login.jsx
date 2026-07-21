@@ -22,11 +22,18 @@ function Login() {
         body: JSON.stringify({ email, password }),
       });
       const data = await response.json();
-      const failed = !response.ok || data.message === "User not found" || data.message === "wrong password";
+
+      const failed = 
+      !response.ok ||
+      data.message === "User not found" ||
+      data.message ==="wrong password" ||
+      !data.access_token;
+
       setIsError(failed);
       setMessage(data.message || "Login failed. Please try again.");
       if (!failed) {
         window.localStorage.setItem("metricflowUser", JSON.stringify({ email }));
+        window.localStorage.setItem("metricflowToken", data.access_token);
         window.setTimeout(() => navigate("/dashboard"), 500);
       }
     } catch {
