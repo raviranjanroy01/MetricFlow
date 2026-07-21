@@ -1,0 +1,1001 @@
+id,name,email,phone,city,country,amount,status,created_at,notes
+1,katherine moore,katherine.moore@moore.com,704-532-1520,los angeles,USA,39553,pending,2024.05.23,Low priority
+2,Eric Bennett,eric1@email.com,448 384 3547,Indianapolis,USA,4926.15 USD,completed,"Jun 03, 2024",Escalated
+3,jerry BAILEY,,821.171.1750,Long Beach,USA,11716.27 ,Pending,"Apr 07, 2024",Completed successfully
+4,ruby COOK,ruby.cook@cook.com,(646) 846-5010,Fort Worth,USA,0,pending,2024-02-28,Need follow-up
+5,Jonathan Young,jyoung@email.com,,Baltimore,USA,$7067.55,active,"May 17, 2024",Note 96
+6,CATHERINE MORGAN,catherine.morgan@email.com,256-742-3621,Milwaukee,USA,29834.83 USD,Failed,"May 15, 2024",⚠️ Urgent
+7,Kelly Diaz,kelly.diaz@gmail.com,400-545-3591,miami,USA,11808,active,08/21/2024,Comment B
+8,Daniel Harris,daniel.harris@,+91 9643111853,DETROIT,USA,40358.06 ,done,2024.01.15,❌ Failed
+9,Rose Garcia,rose69@email.com,(775) 586-3705,Washington,USA,49597,done,"Jul 01, 2024",Missing documentation
+10,Arthur Bryant,abryant@email.com,446-121-4770,SAN FRANCISCO,USA,,pending,08/08/2024,Invalid card
+11,joshua JENKINS,,,Denver,USA,4936.85,failed,,⚠️ Urgent
+12,alan lopez,alopez@email.com,294.649.8350,San Jose,USA,46170.95 ,Failed,07/25/2024,
+13,Jose Parker,jose@,,Oakland,USA,0.00,pending,"Apr 09, 2024",✅ Done
+14,Emma Stewart,emma.stewart,(294) 403-4566,Houston,USA,2602.1,Failed,08-05-2024,Completed successfully
+15,PAUL sanders,psanders@email.com,+91 9665055833,San Antonio,USA,$46741.84,done,20/06/2024,Awaiting approval
+16,joshua LOPEZ,joshua.lopez@email.com,,Metro City,USA,14069,active,08-03-2024,On hold
+17,Roger Martin,rogerm@company.org,+91 9717112652,Jacksonville,USA,0,Pending,08/15/2024,Invalid card
+18,roger PRICE,roger.price@,,Washington,USA,invalid_amount,failed,"Jul 31, 2024",⏳ Pending
+19,Kimberly Wright,kimberly.wright,674 109 2832,Phoenix,USA,2461,completed,29-05-2024,Delivered
+20,Ryan Morris,ryan.morris@gmail.com,798.355.2684,Portland,USA,49217,PENDING,2024.08.24,
+21,Margaret Phillips,mphillips@email.com,+1-263-906-2771,Las Vegas,USA,0.00,completed,2024.03.19,Priority
+22,Kevin Turner,kevint@company.org,7597996327,los angeles,USA,0,pending,,Low priority
+23,JAMIE brooks,jamie@,+91 9558260221,Austin,USA,$21621.74,completed,08/06/2024,Rejected
+24,Rebecca Green,rebeccag@company.org,(296) 530-7211,ST. LOUIS,USA,$20363.15,pending,"Mar 18, 2024",Comment B
+25,Alan Collins,acollins@email.com,,Milwaukee,USA,invalid_amount,Pending,13/03/2024,Chargeback
+26,sofia HILL,sofia.hill@hill.com,,Atlanta,USA,20042.68 USD,PENDING,2024-06-16,Chargeback
+27,Margaret Rivera,margaret.rivera,+91 9598509918,DENVER,USA,23285.7 ,active,23/05/2024,❌ Failed
+28,Brian Patterson,brian.patterson,(861) 982-8777,Raleigh,USA,38905.97 ,Failed,2024.06.09,✅ Done
+29,lillian NELSON,lillian18@email.com,492.810.3503,Orlando,USA,30634,failed,2024.01.16,✅ Done
+30,Tom Evans,tom.evans@email.com,8884394611,New Orleans,USA,0.00,done,,In progress
+31,Joshua Adams,joshua93@email.com,,San Jose,USA,37087,pending,,Urgent
+32,Janet Bailey,janet.bailey@gmail.com,6923301988,Kansas City,USA,1067.23 USD,active,14/01/2024,⏳ Pending
+33,Hannah Wilson,hwilson@email.com,+91 9667154083,Austin,USA,14384,Failed,"Jun 28, 2024",Comment B
+34,Jamie Campbell,jamiec@company.org,692-126-6111,Colorado Springs,USA,invalid_amount,done,2024.01.20,⚠️ Urgent
+35,Annie Taylor,annie.taylor@email.com,7583090712,Long Beach,USA,42493.82,Failed,,✅ Done
+36,DONNA REED,donna.reed@,,Miami,USA,$42600.49,Pending,invalid-date,Comment B
+37,Joshua Bailey,joshua.bailey@gmail.com,(599) 317-6813,Austin,USA,invalid_amount,Done,2024-05-22,Chargeback
+38,Daniel Howard,dhoward@email.com,,Virginia Beach,USA,14782.36,failed,2024.06.26,On hold
+39,Sharon Gray,sharon.gray@,7243788374,NASHVILLE,USA,$6065.78,active,31-08-2024,Invalid card
+40,Maya Porter,,+1-202-952-4180,EL PASO,USA,invalid_amount,active,"Feb 02, 2024",Delivered
+41,Ryan Anderson,ryan.anderson,993-112-5658,Oakland,USA,$47059.07,Failed,01/30/2024,Note 52
+42,tammy BAKER,tammy.baker@baker.com,221.671.7818,Cleveland,USA,22580.67 USD,Failed,,Urgent
+43,MARILYN PHILLIPS,marilyn.phillips@phillips.com,(345) 277-2229,fort worth,USA,invalid_amount,,"Apr 30, 2024",✅ Done
+44,Roger Carter,rcarter@email.com,+1-906-910-4241,omaha,USA,invalid_amount,PENDING,"Aug 20, 2024",Completed successfully
+45,Ella Evans,ellae@company.org,,Dallas,USA,$25073.56,Failed,04/22/2024,❌ Failed
+46,todd PRICE,,+91 9821155204,St. Louis,USA,25996.3 USD,Failed,"Aug 22, 2024",    
+47,Amelia Jenkins,amelia.jenkins@gmail.com,441 428 2713,Fort Worth,USA,invalid_amount,failed,2024-07-27,Invalid card
+48,Todd Moore,todd.moore@,+91 9706157458,NEW ORLEANS,USA,$31169.43,Failed,invalid-date,Invalid card
+49,Gregory Anderson,gregory.anderson,129-745-4920,orlando,USA,27657.35,Pending,02/27/2024,Approved
+50,JASON perez,jason.perez,567.664.3369,las vegas,USA,49009,PENDING,08/09/2024,Rejected
+51,gloria CHEN,gloria.chen,(557) 651-8935,Portland,USA,46649.33 USD,done,2024.06.27,⏳ Pending
+52,Randy Wilson,randy@,779 911 3492,MINNEAPOLIS,USA,$43498.05,Failed,invalid-date,Low priority
+53,James Hill,james.hill,+1-446-738-7512,virginia beach,USA,33750.44 ,active,07/04/2024,Escalated
+54,JAMES MILLER,james.miller@miller.com,200 878 2646,raleigh,USA,2394.95,pending,16/03/2024,Chargeback
+55,Louis Howard,louis24@email.com,(180) 724-7267,Metro City,USA,N/A,Failed,"Jun 12, 2024",Missing documentation
+56,Arthur Phillips,arthur.phillips@phillips.com,,Portland,USA,invalid_amount,Done,"Apr 26, 2024",Payment pending
+57,Gregory Bailey,gregoryb@company.org,+1-122-949-7484,boston,USA,48935,Failed,"Aug 01, 2024",On hold
+58,eric WRIGHT,eric99@email.com,742-761-1645,NASHVILLE,USA,invalid_amount,PENDING,"Jan 24, 2024",Completed successfully
+59,Emily Anderson,emily.anderson@,+1-950-268-5210,Jacksonville,USA,invalid_amount,completed,07/24/2024,⏳ Pending
+60,Brenda Adams,brenda.adams@,2694684834,Washington,USA,25070,completed,2024.01.28,Escalated
+61,susan RODRIGUEZ,susanr@company.org,219 243 1742,Chicago,USA,N/A,failed,26/04/2024,Low priority
+62,Frank Campbell,frank.campbell@campbell.com,,Metro City,USA,invalid_amount,completed,invalid-date,Payment pending
+63,Ashley Murphy,ashley.murphy@gmail.com,+91 9427499187,boston,USA,41227.13 ,Pending,2024.06.18,
+64,Amanda Stewart,,170.949.4394,San Francisco,USA,7462.95 ,,"Jan 01, 2024",Invalid card
+65,MADISON walker,mwalker@email.com,1067779246,washington,USA,7548,Pending,invalid-date,Note 100
+66,Charles Bennett,charles.bennett@email.com,+1-569-758-1510,Houston,USA,invalid_amount,Pending,invalid-date,Comment A
+67,HELEN GARCIA,helen.garcia@gmail.com,711 643 5831,Miami,USA,32770.18 ,active,2024.07.03,Low priority
+68,Lawrence Wood,lawrence.wood@wood.com,7127904756,Long Beach,USA,4652.12,Pending,,Awaiting approval
+69,Jack Lee,jack.lee@,3877685081,Atlanta,USA,45800.6 ,pending,"Mar 14, 2024",Rejected
+70,Jonathan Harris,jonathan.harris@harris.com,2578662692,Kansas City,USA,28092.19 ,,2024-06-06,
+71,Carolyn Roberts,carolyn.roberts@gmail.com,1026224160,Austin,USA,invalid_amount,pending,2024.01.24,In progress
+72,Carol Murphy,,153-259-3579,Kansas City,USA,33130.74 USD,Failed,invalid-date,⏳ Pending
+73,Virginia Moore,virginiam@company.org,,WICHITA,USA,3690,pending,"Feb 22, 2024",Delivered
+74,SUSAN taylor,susan.taylor@,612.672.6802,Phoenix,USA,23041.74,Pending,08/08/2024,Priority
+75,Olivia Wright,olivia@,+91 9348717183,Fort Worth,USA,21891.92,Pending,,Need follow-up
+76,Roy Evans,roy.evans@gmail.com,(178) 622-2868,Wichita,USA,$36396.22,PENDING,03/01/2024,Completed successfully
+77,Jeffrey Harris,jeffrey.harris@harris.com,(891) 743-9095,Miami,USA,invalid_amount,,13/06/2024,Missing documentation
+78,Paul Powell,paulp@company.org,+91 9377895080,tulsa,USA,1976.6 USD,completed,"Jul 31, 2024",Comment C
+79,Craig Patterson,craig.patterson@,+91 9482897882,AUSTIN,USA,25118.23 USD,pending,04/25/2024,Rejected
+80,ERIN WALKER,erin.walker@,(472) 481-5634,Las Vegas,USA,39482.42,completed,17/01/2024,Delivered
+81,Judy Roberts,judy78@email.com,9939982945,long beach,USA,$48388.06,failed,02/03/2024,    
+82,Ella Stewart,ella.stewart@,761-786-7937,Tulsa,USA,0,Failed,2024.02.19,Delivered
+83,MATTHEW STEWART,matthew.stewart@email.com,3654424954,CLEVELAND,USA,45142.53 ,Failed,,Missing documentation
+84,Marilyn Phillips,mphillips@email.com,416.928.8684,fort worth,USA,23137.83 USD,Done,,Completed successfully
+85,Mason Hill,masonh@company.org,+91 9688460744,Oakland,USA,invalid_amount,active,08/05/2024,Invalid card
+86,johnny BROOKS,johnny.brooks,4996346509,atlanta,USA,$11865.33,Pending,2024.04.05,✅ Done
+87,Hannah Stewart,hannah.stewart@email.com,+1-949-583-3273,Kansas City,USA,1048.29,done,01-08-2024,Rejected
+88,Sara Moore,saram@company.org,148-344-7878,Kansas City,USA,45266.83 ,,2024-05-17,Chargeback
+89,sophia jackson,sophia@,(780) 784-2402,WICHITA,USA,33348,active,2024-05-21, 
+90,raymond MURPHY,rmurphy@email.com,890-695-6447,san jose,USA,$40694.09,PENDING,invalid-date,Awaiting approval
+91,Susan Perez,susan.perez@email.com,+1-306-144-4268,Chicago,USA,27197.23 ,Done,2024.01.10, 
+92,kevin ROBERTS,kevin.roberts,447 291 9129,Louisville,USA,$40077.29,failed,,Delivered
+93,TODD thompson,todd@,(806) 554-6759,raleigh,USA,28604,Done,2024-06-12,On hold
+94,Virginia Rivera,virginia.rivera@email.com,(969) 722-8179,chicago,USA,32293.63 ,completed,2024-04-08,On hold
+95,Benjamin Ross,benjamin74@email.com,7004510516,Virginia Beach,USA,invalid_amount,PENDING,,⏳ Pending
+96,Janet Mitchell,janetm@company.org,,columbus,USA,8715.55 USD,Failed,23/01/2024,Escalated
+97,Anthony Campbell,anthony21@email.com,3185089287,Dallas,USA,24751.69 ,completed,21/05/2024,Comment C
+98,kelly DAVIS,kelly.davis@,887 519 2208,San Jose,USA,34037.44 USD,completed,02-02-2024,Rejected
+99,Betty Lee,betty67@email.com,+1-268-265-6286,Orlando,USA,$42312.09,Done,"Feb 20, 2024",Comment C
+100,Sandra Davis,,(275) 774-6531,FORT WORTH,USA,2368.54,,2024.03.08,Comment C
+101,Katherine Kim,katherine.kim@,+1-757-409-8912,Denver,USA,3741.35 USD,pending,invalid-date,Refund requested
+102,MARIE price,marie@,(878) 479-9437,arlington,USA,6213.84 USD,Failed,04-03-2024,Priority
+103,Lucy Rodriguez,lucy.rodriguez@gmail.com,5979337757,Tulsa,USA,4593.45,failed,invalid-date,On hold
+104,AMANDA JOHNSON,amanda.johnson,+1-649-108-2761,omaha,USA,invalid_amount,completed,,Urgent
+105,LINDA hughes,linda.hughes,+1-945-738-2946,San Jose,USA,24060,PENDING,,Urgent
+106,Frank Perez,frank.perez@,,Austin,USA,20975,PENDING,"Apr 10, 2024",Rejected
+107,Sandra Jenkins,sandra.jenkins,+91 9395521185,Memphis,USA,$39858.07,pending,invalid-date,Note 34
+108,scott ROBERTS,,251 941 4968,Chicago,USA,22107.82,failed,,Rejected
+109,Penelope Rodriguez,penelope.rodriguez@email.com,(631) 312-6325,Long Beach,USA,45615.0 USD,completed,19/05/2024,Comment C
+110,Maria Lopez,maria.lopez@,+1-330-404-5735,Orlando,USA,17505.28 USD,Done,03/14/2024,Priority
+111,Nina Richardson,nina99@email.com,+1-143-394-2294,Portland,USA,N/A,active,"Mar 10, 2024",❌ Failed
+112,FRANK NELSON,fnelson@email.com,+91 9107586738,Atlanta,USA,48229.49,PENDING,invalid-date,⏳ Pending
+113,lillian COLLINS,,647.856.1611,Charlotte,USA,19910.03 ,Failed,"Feb 17, 2024",Note 5
+114,Jeffrey Thompson,jeffreyt@company.org,,Virginia Beach,USA,25260.21 ,Done,02/19/2024,    
+115,ANTHONY PEREZ,aperez@email.com,(725) 976-7643,Jacksonville,USA,invalid_amount,Pending,17-02-2024,
+116,JANET COOPER,,+91 9280840558,Virginia Beach,USA,15409.64 USD,failed,"Jun 24, 2024",On hold
+117,wayne adams,,9941564880,Raleigh,USA,3181.73,active,2024.08.19,Completed successfully
+118,Susan Bryant,sbryant@email.com,,San Antonio,USA,6684.02 USD,failed,2024-04-26,❌ Failed
+119,tom richardson,tom.richardson@email.com,452 817 2044,New Orleans,USA,1683.57 USD,failed,16-02-2024,On hold
+120,Brian Bailey,brian@,799-777-9835,San Jose,USA,25859,active,2024.02.02,Missing documentation
+121,Emily Roberts,emily@,353.571.6671,Austin,USA,40492.96,failed,2024-06-06,Payment pending
+122,Craig Park,craig.park@email.com,858.145.7590,Raleigh,USA,0,done,27/07/2024,Chargeback
+123,Mildred Jackson,mjackson@email.com,407 381 1998,Arlington,USA,invalid_amount,failed,invalid-date,Rejected
+124,Shirley Carter,shirleyc@company.org,288 872 9813,Oakland,USA,23204.96 ,pending,,Awaiting approval
+125,raymond carter,raymond.carter@gmail.com,648-841-4120,Houston,USA,43693.66,done,2024.07.24,Delivered
+126,george RODRIGUEZ,george.rodriguez,812.718.4350,Baltimore,USA,23365.9 USD,completed,"Mar 19, 2024",Missing documentation
+127,William Rivera,william.rivera@gmail.com,479.420.7781,Chicago,USA,13112.63,,,In progress
+128,Scott Bailey,scott.bailey,8823677798,Pittsburgh,USA,invalid_amount,completed,13-02-2024,Completed successfully
+129,Janet Williams,janet.williams@,+91 9900942933,Phoenix,USA,6960.83 USD,done,18-01-2024,Missing documentation
+130,Benjamin Lee,,,LONG BEACH,USA,691.36 USD,active,"Jul 03, 2024",Rejected
+131,Amelia Carter,amelia.carter@carter.com,636-252-4948,Columbus,USA,$39767.32,Pending,,✅ Done
+132,Brenda Parker,brenda.parker@email.com,515-488-7179,Arlington,USA,25042.93,failed,14/06/2024,Urgent
+133,Scott Green,,,boston,USA,invalid_amount,Done,2024-08-18,Refund requested
+134,Frank Jackson,frank@,406-266-4939,Colorado Springs,USA,$19253.93,PENDING,07/21/2024,Urgent
+135,william REED,,892 434 1485,Kansas City,USA,0,active,,⚠️ Urgent
+136,Gary Martinez,gmartinez@email.com,184-374-3526,Las Vegas,USA,$18098.94,Pending,"Jan 02, 2024",Payment pending
+137,kimberly DAVIS,kimberly.davis@davis.com,+91 9096227496,Portland,USA,19323.37 ,Done,,Chargeback
+138,richard bryant,richardb@company.org,,austin,USA,$21113.01,Failed,07/19/2024,❌ Failed
+139,Jordan Long,jordan.long,238-411-1110,Baltimore,USA,16803.34 USD,,"Feb 04, 2024",Approved
+140,Bobby Walker,bobbyw@company.org,,Colorado Springs,USA,39314.74 ,completed,2024.01.30,⚠️ Urgent
+141,ZOE GRAY,zoe.gray,+1-951-809-2133,Jacksonville,USA,0,done,05-03-2024,Need follow-up
+142,Alice Sanders,alice.sanders@,656 137 6890,Louisville,USA,38470.81,completed,2024-02-12,⏳ Pending
+143,Kevin Morris,kevin.morris@morris.com,+1-327-622-9499,Arlington,USA,$19617.6,,25-06-2024,Payment pending
+144,Joan Ward,joan.ward@ward.com,(456) 419-6620,Miami,USA,4971.39 USD,Failed,03/22/2024,
+145,Charlotte Morris,charlotte87@email.com,628.278.3623,Memphis,USA,20311.87 ,PENDING,,Refund requested
+146,Johnny Porter,jporter@email.com,385.870.2025,colorado springs,USA,0,completed,invalid-date,Rejected
+147,Katherine Edwards,katherine@,456-460-8501,metro city,USA,38777,Pending,21-06-2024,Delivered
+148,Ronald Wright,ronald.wright@,528 710 3258,COLORADO SPRINGS,USA,invalid_amount,PENDING,22-05-2024,Completed successfully
+149,Bobby Bennett,bobby.bennett@email.com,,san jose,USA,33224,Failed,invalid-date,Approved
+150,Kenneth Martinez,kmartinez@email.com,+1-133-381-4683,New Orleans,USA,invalid_amount,Failed,05/20/2024,⏳ Pending
+151,Michelle Morgan,michelle.morgan@email.com,,New Orleans,USA,$43753.01,pending,"Apr 25, 2024",Payment pending
+152,PENELOPE NELSON,,269 730 3281,Milwaukee,USA,23091,active,12-03-2024,Delivered
+153,Richard Roberts,richard.roberts@roberts.com,(868) 904-7743,Houston,USA,invalid_amount,PENDING,04-03-2024,⏳ Pending
+154,Layla Adams,,+1-742-524-7146,raleigh,USA,25829.11 USD,Done,26/06/2024,Note 59
+155,Sarah Collins,sarah.collins,4651178503,Milwaukee,USA,10671.39 ,Done,"Mar 23, 2024",Awaiting approval
+156,Kathleen Jenkins,kathleen.jenkins@email.com,+91 9106917560,Kansas City,USA,7983.38 ,Failed,,  
+157,Mildred Martin,mildred.martin@martin.com,2075413763,Oklahoma City,USA,31317.65 USD,done,04/19/2024,Refund requested
+158,billy BROWN,billy.brown@email.com,4509456565,Omaha,USA,4557.62 USD,Pending,27/01/2024,Priority
+159,Penelope Parker,penelope83@email.com,643-676-1138,Metro City,USA,invalid_amount,PENDING,,Refund requested
+160,dorothy WHITE,dorothy@,4397648387,DENVER,USA,39422,,2024-03-13,Rejected
+161,jamie BROOKS,jamie.brooks,215 346 9185,Kansas City,USA,$46702.83,PENDING,,⏳ Pending
+162,HARRY edwards,harry.edwards@email.com,+91 9847493681,Baltimore,USA,20830.06 ,failed,22-01-2024,Need follow-up
+163,Stephen Scott,stephen.scott@,5578929439,Louisville,USA,12299.54,failed,invalid-date,Delivered
+164,Meghan Phillips,meghan.phillips@phillips.com,+91 9760102491,SAN JOSE,USA,33996,Done,12/02/2024,❌ Failed
+165,Kelly Taylor,kelly.taylor@gmail.com,378 636 2046,Washington,USA,22814.37 USD,completed,invalid-date,Completed successfully
+166,ANTHONY EDWARDS,anthony.edwards@,+91 9047285340,New York,USA,N/A,pending,,Low priority
+167,Janet Roberts,,1226225156,Seattle,USA,43861.86,Done,"Jul 17, 2024",Missing documentation
+168,EMMA murphy,emurphy@email.com,,Oklahoma City,USA,invalid_amount,active,2024.07.13,
+169,Angela Williams,angela.williams@email.com,8118065825,SACRAMENTO,USA,0.00,Failed,16-01-2024,Urgent
+170,Terry Baker,terry@,4212203479,san francisco,USA,invalid_amount,failed,2024-01-20,Chargeback
+171,Keith Perez,keith.perez@gmail.com,7239547458,seattle,USA,,PENDING,28-01-2024,Low priority
+172,Betty Diaz,bdiaz@email.com,,Nashville,USA,0,,2024.01.11,✅ Done
+173,Raymond Cook,raymondc@company.org,+1-939-278-1509,Baltimore,USA,,Failed,27-01-2024,⏳ Pending
+174,eric ANDERSON,eric.anderson@anderson.com,+1-932-176-1357,phoenix,USA,6526.7 ,completed,2024-02-01,Note 60
+175,Jacqueline Roberts,jacqueline@,276 462 4517,Charlotte,USA,30743.92,,"Mar 03, 2024",Approved
+176,mark davis,mdavis@email.com,+91 9410704185,Milwaukee,USA,$45642.58,active,,In progress
+177,CRAIG adams,craig.adams@,5293274004,fort worth,USA,$26731.11,pending,2024.07.14,Completed successfully
+178,Margaret Nelson,margaret.nelson@gmail.com,+91 9755326778,Louisville,USA,12436,Failed,"May 18, 2024",Need follow-up
+179,Nancy Baker,nancy.baker@,,New York,USA,$35875.19,completed,2024-01-16,⏳ Pending
+180,Diane Sanchez,diane.sanchez@gmail.com,700 203 6514,Nashville,USA,31999.37 ,Failed,15/06/2024,✅ Done
+181,Mark Rodriguez,,(487) 414-5825,san jose,USA,invalid_amount,,2024-04-10,Comment C
+182,Eric Wright,eric64@email.com,4201225242,Denver,USA,35477.39 ,completed,2024-04-24,✅ Done
+183,paul rivera,paul.rivera,270 523 9078,Las Vegas,USA,43216.13 ,done,invalid-date,
+184,Shirley Perez,shirley.perez@gmail.com,(484) 264-2228,Arlington,USA,40315,Failed,2024-06-29,Comment C
+185,mark reed,mark@,+1-776-388-5872,denver,USA,36122,Failed,2024-02-09,Need follow-up
+186,Joan Scott,jscott@email.com,126-311-3798,KANSAS CITY,USA,$39265.34,Failed,"May 05, 2024",Priority
+187,Jeffrey Murphy,jeffrey48@email.com,,Chicago,USA,13501.24 ,pending,02/08/2024,Escalated
+188,Randy Parker,randy.parker@email.com,938 635 7858,New Orleans,USA,0.00,Done,,Note 92
+189,Arthur Bryant,,(223) 875-8357,CHARLOTTE,USA,9717.03 ,pending,04/18/2024,  
+190,HELEN SANDERS,helen.sanders@sanders.com,669 506 6343,Boston,USA,35050.56 ,,,Awaiting approval
+191,Linda Porter,linda.porter@porter.com,904-392-9775,Portland,USA,40008,Failed,10-01-2024,Comment B
+192,Jamie Baker,jamie@,3965734008,Houston,USA,16959.52,Done,"Mar 20, 2024",Chargeback
+193,Cynthia Parker,cynthia.parker@gmail.com,+1-846-526-2462,Columbus,USA,invalid_amount,Failed,13/07/2024,Need follow-up
+194,Rebecca Mitchell,rebecca.mitchell@,+91 9186549068,Columbus,USA,,Failed,13/01/2024,On hold
+195,Harper Barnes,harper.barnes@barnes.com,+91 9259779054,Oklahoma City,USA,36232,completed,29-03-2024,Delivered
+196,ROBERT COOPER,rcooper@email.com,793.311.5408,VIRGINIA BEACH,USA,45584.62 USD,PENDING,2024-06-02,Delivered
+197,Jacob Mitchell,jacob@,7266348777,Indianapolis,USA,29265.91 USD,pending,10/05/2024,Comment C
+198,Roger Parker,roger.parker@parker.com,9539945315,Kansas City,USA,N/A,active,2024.07.14,⚠️ Urgent
+199,shirley baker,shirleyb@company.org,514 497 1578,San Francisco,USA,$36354.84,done,invalid-date,Delivered
+200,Matthew Clark,matthew72@email.com,+1-199-582-3096,Sacramento,USA,invalid_amount,completed,06/16/2024,❌ Failed
+201,Eleanor Evans,eleanor.evans@gmail.com,+1-699-401-8598,Dallas,USA,40775,Pending,2024.04.30,Rejected
+202,PATRICK howard,patrick.howard@gmail.com,683 568 3346,DETROIT,USA,16698.21 USD,PENDING,2024-03-21,Refund requested
+203,AVA collins,ava.collins@collins.com,(729) 544-8035,Baltimore,USA,26735.75,completed,2024-08-31,
+204,Douglas Chen,dchen@email.com,2340426053,San Diego,USA,41209.81,Done,"Aug 30, 2024",Comment C
+205,Diane Morris,diane88@email.com,7400268709,kansas city,USA,11498.07,PENDING,2024-02-24,Payment pending
+206,Ryan Perez,ryan@,+1-889-647-1796,Cleveland,USA,34518.51,failed,,Approved
+207,MEGAN harris,megan.harris@harris.com,+1-737-720-3247,ATLANTA,USA,14207.07,Pending,2024.05.07,Rejected
+208,Emily Cook,emily38@email.com,+91 9588559516,Minneapolis,USA,$11801.81,pending,06/20/2024,Awaiting approval
+209,Charles Davis,charles.davis@davis.com,+1-759-336-8483,EL PASO,USA,2068.28 ,Done,02/04/2024,Payment pending
+210,Charlotte Evans,charlotte2@email.com,(436) 466-8171,Metro City,USA,17201.86 ,Pending,,✅ Done
+211,Charlotte Russell,charlotte84@email.com,235-812-1960,fort worth,USA,40133.01 USD,Failed,,
+212,William Baker,william94@email.com,,minneapolis,USA,2394.02 USD,Done,16/06/2024,⏳ Pending
+213,Noah Flores,noah.flores@gmail.com,543-777-5072,Oakland,USA,,pending,13-06-2024,Completed successfully
+214,Steven Parker,steven.parker@gmail.com,+1-151-619-4648,Arlington,USA,23008.82,,04/24/2024,Payment pending
+215,David Campbell,david@,136 670 9996,New York,USA,invalid_amount,Done,2024.08.15,In progress
+216,Ryan Johnson,ryan.johnson@gmail.com,,Orlando,USA,37990.07,done,01/01/2024,Escalated
+217,Andrea Murphy,andrea6@email.com,,San Jose,USA,12789.04,done,02/18/2024,Refund requested
+218,sophia MORRIS,,890-561-8493,Long Beach,USA,26565.18,pending,,⏳ Pending
+219,Terry Walker,terry23@email.com,496-773-6273,Tulsa,USA,invalid_amount,done,,Awaiting approval
+220,Frank Howard,frank.howard@,+1-963-818-9975,Detroit,USA,N/A,,"Jul 01, 2024",✅ Done
+221,Hannah Walker,hannah.walker@gmail.com,879-460-8870,San Francisco,USA,invalid_amount,active,,
+222,gary jackson,garyj@company.org,+1-249-959-2016,Louisville,USA,17998.25,Failed,2024.01.27,Priority
+223,Gregory Brooks,gregoryb@company.org,+91 9994805491,Las Vegas,USA,3625,pending,"Jul 09, 2024",Chargeback
+224,Betty Wright,betty.wright@gmail.com,894.842.4170,El Paso,USA,N/A,active,,Escalated
+225,HAROLD anderson,harold60@email.com,+91 9165037749,Detroit,USA,33128.32 ,Failed,21/07/2024,Rejected
+226,Eric Wright,eric65@email.com,656 649 7609,San Antonio,USA,$18103.81,done,invalid-date,Payment pending
+227,Joshua Rivera,,140.798.6258,Las Vegas,USA,$27057.84,Done,07/01/2024,Approved
+228,Christopher Campbell,christopher.campbell@gmail.com,198-271-9814,new orleans,USA,N/A,failed,08/01/2024,    
+229,Mason Brown,mason.brown@email.com,,ORLANDO,USA,0,active,2024.01.19,Missing documentation
+230,Tammy Cox,tammy@,647-106-2036,KANSAS CITY,USA,$46409.58,Pending,"Mar 15, 2024",⏳ Pending
+231,Patricia Ross,patricia.ross@email.com,,FORT WORTH,USA,39894.48 ,active,16-03-2024,
+232,carol HUGHES,carol.hughes@,412-315-6633,Indianapolis,USA,N/A,PENDING,"Feb 26, 2024",⚠️ Urgent
+233,Madison Young,madison.young@,,Virginia Beach,USA,$5000.3,,04/05/2024,Payment pending
+234,roger miller,,+1-810-698-3496,Colorado Springs,USA,,completed,2024.03.04,Invalid card
+235,LAYLA MORGAN,layla.morgan,8622566062,MINNEAPOLIS,USA,42105.47,PENDING,2024.08.16,❌ Failed
+236,Steven Watson,steven.watson@email.com,887 704 4485,Chicago,USA,32730.02 USD,PENDING,,Awaiting approval
+237,Carl Patterson,carl.patterson@gmail.com,+91 9711545609,Denver,USA,invalid_amount,PENDING,12-07-2024,Note 58
+238,Nancy Young,nancy.young,1173601852,KANSAS CITY,USA,,done,12/05/2024,Urgent
+239,Patricia Hill,patricia.hill@,+1-954-859-5314,SAN FRANCISCO,USA,$29425.17,Pending,"May 12, 2024",Priority
+240,Adam Rivera,,+91 9538843355,San Jose,USA,invalid_amount,Done,24-02-2024,Comment A
+241,Sophia Taylor,sophia.taylor@gmail.com,593-791-8844,OAKLAND,USA,12259.15,PENDING,26-05-2024,Urgent
+242,brian FLORES,brian@,+91 9943291833,Pittsburgh,USA,0.00,,invalid-date,Comment A
+243,Deborah Morris,deborah99@email.com,+1-271-841-6614,MIAMI,USA,6697.44 USD,pending,,Completed successfully
+244,Sharon Rodriguez,sharon.rodriguez@,195-593-3135,CLEVELAND,USA,27669,completed,2024-08-11,Chargeback
+245,David Rivera,david@,5714658227,San Jose,USA,$29954.79,active,"Apr 14, 2024",Note 25
+246,Andrea Taylor,ataylor@email.com,7050943542,san diego,USA,$13139.01,active,18/04/2024,⏳ Pending
+247,Ryan Howard,ryan.howard,(479) 672-8925,Washington,USA,invalid_amount,PENDING,08/06/2024,✅ Done
+248,CHARLES MARTIN,,+91 9172591127,LAS VEGAS,USA,7351.89 ,,04/21/2024,On hold
+249,michelle PRICE,michelle.price@,+1-828-711-1941,Cincinnati,USA,10165.19,active,2024.03.14,Rejected
+250,Ryan Baker,ryan.baker@email.com,1676220116,Boston,USA,29345.4 USD,active,01/04/2024,❌ Failed
+251,Avery Hughes,avery.hughes@gmail.com,+1-331-720-4187,Miami,USA,0.00,active,01/28/2024,Payment pending
+252,Logan Brooks,,+1-810-553-7178,Colorado Springs,USA,22996.54 ,Failed,2024-08-17,Need follow-up
+253,Gary Wright,gwright@email.com,3300607428,Louisville,USA,33717.53 USD,completed,20-01-2024,Refund requested
+254,BRIAN FLORES,brian.flores,340.853.4965,Washington,USA,30967.99 ,PENDING,07/18/2024,Comment A
+255,Mike Evans,mike.evans,7960713821,Minneapolis,USA,13809.18 ,PENDING,"Jul 14, 2024",Awaiting approval
+256,Daniel Sanchez,daniel.sanchez@,+91 9539528648,Portland,USA,48827.71 USD,active,27/04/2024,⚠️ Urgent
+257,Katherine Bailey,katherine.bailey@gmail.com,+1-291-661-5306,Denver,USA,$9277.29,failed,,Priority
+258,jesse BENNETT,jesse.bennett@bennett.com,+1-923-341-8081,las vegas,USA,40302.85 USD,PENDING,invalid-date,Escalated
+259,Daniel Edwards,daniele@company.org,+91 9427780790,SAN DIEGO,USA,41964.69 USD,Pending,25/04/2024,Escalated
+260,Jack Mitchell,jack.mitchell@mitchell.com,8646369354,Portland,USA,19115.44,Done,28-04-2024,Low priority
+261,Tammy Rodriguez,tammy.rodriguez@rodriguez.com,(451) 333-6136,Detroit,USA,invalid_amount,failed,invalid-date,Rejected
+262,JOHNNY howard,johnnyh@company.org,315-270-7505,san diego,USA,3627,pending,,Invalid card
+263,CYNTHIA harris,charris@email.com,+1-553-741-3071,SAN JOSE,USA,invalid_amount,completed,08/08/2024,Invalid card
+264,GREGORY ROSS,,,Kansas City,USA,42029,active,20/03/2024,Need follow-up
+265,Bruce Evans,bruce34@email.com,+1-110-100-9574,JACKSONVILLE,USA,26801.43 USD,Failed,invalid-date,Delivered
+266,Craig Baker,craig.baker@gmail.com,521.674.8161,Baltimore,USA,18980.07 ,Done,,⏳ Pending
+267,Madison Rodriguez,madisonr@company.org,+1-764-860-9715,AUSTIN,USA,N/A,Done,invalid-date,✅ Done
+268,nicholas jenkins,nicholas.jenkins@email.com,(204) 388-5410,San Jose,USA,7619.12,Failed,25/02/2024,On hold
+269,Carl Carter,carl.carter@carter.com,(157) 372-7429,PHOENIX,USA,19140.71 ,pending,2024.02.01,❌ Failed
+270,Maria Hill,maria.hill@hill.com,584.498.6113,detroit,USA,invalid_amount,active,05/13/2024,Refund requested
+271,Denise Johnson,denise.johnson@johnson.com,748.544.6316,new york,USA,7941,failed,2024.07.21,✅ Done
+272,Sharon Nelson,sharon.nelson@nelson.com,261.611.2497,St. Louis,USA,17840.33,PENDING,06/28/2024,In progress
+273,Jack Stewart,jack.stewart,121.805.7189,Portland,USA,35360.64 USD,active,invalid-date,Escalated
+274,Phyllis Collins,,(170) 643-3539,Raleigh,USA,135.92 USD,active,07-04-2024,⏳ Pending
+275,Cynthia Nelson,cynthia.nelson@,294 636 9151,Cincinnati,USA,32081.11 USD,Pending,01/25/2024,Urgent
+276,Emily Thompson,emily.thompson@email.com,773 601 9615,Metro City,USA,,pending,2024.08.26,Missing documentation
+277,LOGAN WRIGHT,logan.wright@gmail.com,+91 9884379899,METRO CITY,USA,15264.84 ,done,05/12/2024,Escalated
+278,CAROLYN LOPEZ,carolyn.lopez@,864 208 6864,St. Louis,USA,N/A,active,12/04/2024,Comment A
+279,Bruce Cook,bruce.cook@gmail.com,8014715913,Jacksonville,USA,14119,failed,"Jul 15, 2024",Priority
+280,sarah roberts,sarahr@company.org,+91 9322481128,Seattle,USA,33606,active,26-05-2024,On hold
+281,DONNA thomas,donnat@company.org,684-509-4562,pittsburgh,USA,24178.41 ,Failed,07/30/2024,Urgent
+282,Emma Flores,emma.flores@gmail.com,7160290489,Dallas,USA,31730.97,failed,"Jan 14, 2024",Escalated
+283,Kathleen Harris,kharris@email.com,(151) 789-7436,Raleigh,USA,0.00,Done,,Need follow-up
+284,Sharon Flores,sharon@,+1-187-508-9221,OMAHA,USA,28008.88 USD,Failed,2024.04.11,Chargeback
+285,pamela BROWN,pamela.brown@brown.com,787-523-7939,Oklahoma City,USA,invalid_amount,pending,"Jul 16, 2024",Missing documentation
+286,Nicholas Jackson,njackson@email.com,1368570209,sacramento,USA,0,pending,03/28/2024,
+287,Kevin Scott,kscott@email.com,+1-661-594-3315,LOUISVILLE,USA,invalid_amount,active,"Jan 12, 2024",Refund requested
+288,Ella Carter,ella.carter,+91 9071508836,Las Vegas,USA,5483.78 ,Done,,✅ Done
+289,William Edwards,william.edwards@,290-303-9202,Miami,USA,0,completed,,On hold
+290,Ashley Cook,acook@email.com,+1-931-163-5221,Las Vegas,USA,18462,done,08/02/2024,Need follow-up
+291,Oliver Bailey,,527.346.3502,Omaha,USA,27157.46 USD,done,16-06-2024,Awaiting approval
+292,Rebecca Nelson,rebecca68@email.com,888 248 3589,detroit,USA,invalid_amount,Pending,17/02/2024,⏳ Pending
+293,Shirley Howard,shirley.howard,+1-255-897-4079,san diego,USA,49299.18 ,,2024.03.09,⚠️ Urgent
+294,ANNA cook,anna.cook,6959096557,oakland,USA,,failed,2024-07-14,❌ Failed
+295,Joshua Hill,joshua9@email.com,,Metro City,USA,0.00,failed,2024-07-17,❌ Failed
+296,Bobby Richardson,,+91 9559042709,San Diego,USA,0.00,pending,,Refund requested
+297,Keith Ross,keithr@company.org,,Fort Worth,USA,invalid_amount,active,19-08-2024,Need follow-up
+298,DANIEL PATTERSON,daniel.patterson@,(502) 523-6299,raleigh,USA,46803,done,invalid-date,✅ Done
+299,Hannah Perez,hannah.perez@perez.com,216-823-8362,Kansas City,USA,invalid_amount,active,05-06-2024,Urgent
+300,Zoe Clark,zoe73@email.com,(989) 248-3930,Cincinnati,USA,invalid_amount,Failed,14-03-2024,
+301,nicholas EVANS,nicholas.evans@email.com,,Denver,USA,22149.58 USD,,2024-06-02,Comment C
+302,Jordan Hughes,jordan.hughes@email.com,(251) 156-6718,chicago,USA,invalid_amount,,"Aug 02, 2024",Payment pending
+303,lori WALKER,,(566) 867-6901,chicago,USA,$18491.61,failed,07/28/2024,Need follow-up
+304,KEITH powell,keith@,812.314.1953,San Diego,USA,24234.78,,"Aug 27, 2024",Invalid card
+305,Diane Flores,diane46@email.com,,Wichita,USA,15351,Done,2024-02-19,    
+306,Benjamin Taylor,,523 146 6468,Portland,USA,invalid_amount,done,"Jun 25, 2024",Delivered
+307,Kimberly Gray,kimberly.gray@gray.com,6761104130,Pittsburgh,USA,0,completed,invalid-date,Approved
+308,Donna King,donna.king@gmail.com,,Milwaukee,USA,26101.55 ,,04/07/2024,Refund requested
+309,Brenda Baker,brenda.baker@baker.com,(387) 960-1510,Memphis,USA,39794,failed,02/17/2024,✅ Done
+310,Maria Roberts,mroberts@email.com,9378307592,INDIANAPOLIS,USA,1966.01 ,done,08/21/2024,Approved
+311,julie patterson,juliep@company.org,4744348135,Jacksonville,USA,,Failed,04/09/2024,⚠️ Urgent
+312,Charlotte Sanders,charlotte.sanders,+91 9110705823,Wichita,USA,49808,Done,2024.06.12,Delivered
+313,Martha Diaz,martha.diaz@diaz.com,+1-252-261-5483,dallas,USA,33789,Pending,22/02/2024,Awaiting approval
+314,Laura Mitchell,lmitchell@email.com,(172) 418-6549,NEW ORLEANS,USA,invalid_amount,pending,,Priority
+315,Margaret Mitchell,margaret.mitchell,6636889684,jacksonville,USA,48686.73,Failed,25-05-2024,Payment pending
+316,Juanita Evans,juanita.evans,,SEATTLE,USA,$45651.79,failed,16/02/2024,
+317,susan POWELL,susan.powell@gmail.com,(620) 205-7646,JACKSONVILLE,USA,invalid_amount,Pending,"Jul 21, 2024",Note 69
+318,Randy Nelson,randy71@email.com,,las vegas,USA,34733.59 ,failed,,✅ Done
+319,Gregory Walker,,,Dallas,USA,41118.95,PENDING,,⚠️ Urgent
+320,Amelia Sanders,amelia.sanders@gmail.com,,VIRGINIA BEACH,USA,49578,pending,12-07-2024,Escalated
+321,Keith Cooper,kcooper@email.com,797.998.6187,Nashville,USA,35917.78 USD,completed,2024-01-23,Awaiting approval
+322,EVELYN CAMPBELL,evelyn.campbell@,1133937440,Omaha,USA,invalid_amount,failed,,⚠️ Urgent
+323,JOSEPH POWELL,joseph@,(395) 993-3056,san jose,USA,0.00,failed,02/04/2024,Missing documentation
+324,Brian Stewart,,(565) 621-7948,Arlington,USA,0.00,,invalid-date,Invalid card
+325,Randy Williams,randy.williams@email.com,,Orlando,USA,0,Failed,05/12/2024,Chargeback
+326,Harry King,harry.king@king.com,+1-727-154-6628,New Orleans,USA,28740.87 USD,completed,17/04/2024,Urgent
+327,Laura Sanders,,+1-162-744-8752,san francisco,USA,invalid_amount,Done,2024-07-26,Awaiting approval
+328,Kimberly Brown,kimberlyb@company.org,(730) 387-5509,washington,USA,11543,,08-07-2024,Completed successfully
+329,Janet Stewart,janet63@email.com,+91 9368130224,San Antonio,USA,24847.82 ,failed,,❌ Failed
+330,KATHERINE clark,katherinec@company.org,153-271-8602,Baltimore,USA,0.00,failed,"May 01, 2024",
+331,Lillian Rivera,lillian.rivera@gmail.com,+91 9104544138,New Orleans,USA,42833,Done,"Mar 26, 2024",   
+332,Stephanie Richardson,srichardson@email.com,632.445.3947,Detroit,USA,20621.31,active,invalid-date,Invalid card
+333,stephanie PARK,spark@email.com,825-222-2415,cleveland,USA,48361.56 ,Pending,27-06-2024,⚠️ Urgent
+334,Samantha Brown,samantha@,2105252271,cincinnati,USA,19490.66 USD,pending,"Mar 07, 2024",Approved
+335,Patricia Hill,patricia.hill,247-653-8065,INDIANAPOLIS,USA,invalid_amount,Done,2024-01-27,❌ Failed
+336,Judy Collins,judy64@email.com,+91 9040625696,LONG BEACH,USA,28774.55 USD,active,invalid-date,❌ Failed
+337,charles stewart,charles.stewart,680-648-6880,Memphis,USA,$26777.85,completed,invalid-date,Completed successfully
+338,Carol Wilson,cwilson@email.com,+1-812-499-2749,Kansas City,USA,invalid_amount,done,2024-02-05,Chargeback
+339,JONATHAN cooper,jonathan.cooper,+91 9039774278,memphis,USA,5997.54 USD,active,27-04-2024,Need follow-up
+340,JAMES phillips,james.phillips@email.com,818.764.3138,new york,USA,$41054.89,Pending,26-04-2024,Payment pending
+341,David Sanders,david.sanders@sanders.com,536.445.7586,detroit,USA,9100,completed,2024.08.02,Completed successfully
+342,joyce garcia,joyce.garcia@gmail.com,(549) 349-1666,san jose,USA,38905.32 USD,pending,invalid-date,Completed successfully
+343,Patricia Davis,patriciad@company.org,810 926 8798,louisville,USA,invalid_amount,Done,invalid-date,Comment A
+344,Laura Park,laura.park,742-946-5934,Portland,USA,49331.52,Pending,07/06/2024,Chargeback
+345,Carl Edwards,carle@company.org,+91 9208004185,Dallas,USA,8898.56 USD,pending,14/01/2024,Invalid card
+346,Joyce Rodriguez,joyce.rodriguez,+91 9112121299,sacramento,USA,N/A,pending,05/04/2024,Note 10
+347,George Collins,george.collins@gmail.com,897.212.6343,seattle,USA,10077.8 ,done,invalid-date,Low priority
+348,Helen Green,helen59@email.com,482 239 8499,pittsburgh,USA,$10190.32,PENDING,2024-01-09,Missing documentation
+349,thelma WARD,thelma78@email.com,(691) 666-4763,San Antonio,USA,31130,Failed,2024-03-12,Chargeback
+350,Susan Reed,susan76@email.com,+91 9448579110,chicago,USA,invalid_amount,active,,✅ Done
+351,Harper White,harper.white@white.com,+91 9744274708,Pittsburgh,USA,$12029.21,Pending,invalid-date,✅ Done
+352,Thelma Flores,thelma.flores,,cincinnati,USA,0,Failed,2024-06-29,✅ Done
+353,joyce sanchez,joyce.sanchez@,906.801.2326,Metro City,USA,44314,completed,2024-08-15,Missing documentation
+354,Cynthia Wilson,cynthia.wilson@,674-826-4354,San Jose,USA,invalid_amount,Failed,2024.07.07,In progress
+355,Adam Roberts,adamr@company.org,+91 9068042141,Oklahoma City,USA,6223.2 ,active,"Jun 22, 2024",⚠️ Urgent
+356,Nancy Nelson,nnelson@email.com,,san antonio,USA,$47917.0,Pending,28-01-2024,Approved
+357,Larry Scott,larry.scott@email.com,+1-526-798-9870,San Jose,USA,$9534.13,pending,2024.08.11,Low priority
+358,George Morris,george.morris,,MIAMI,USA,0,done,03/05/2024,On hold
+359,Roger Wood,roger80@email.com,+1-286-279-3514,FORT WORTH,USA,8388,Failed,07/03/2024,✅ Done
+360,Maria Green,maria45@email.com,5189593189,New Orleans,USA,38449.06 USD,Failed,25/08/2024,Rejected
+361,Kevin Lopez,kevinl@company.org,(918) 678-8243,Memphis,USA,,Done,,On hold
+362,JOSE COLLINS,josec@company.org,123.185.9821,Raleigh,USA,9803.06 USD,completed,2024-06-03,Awaiting approval
+363,Sophia Perry,sophia.perry@email.com,+1-453-459-6047,RALEIGH,USA,invalid_amount,failed,invalid-date,❌ Failed
+364,NINA ward,ninaw@company.org,,WICHITA,USA,18851.04 ,pending,"Apr 14, 2024",Missing documentation
+365,Olivia Young,oyoung@email.com,(952) 490-5742,Arlington,USA,29301.89 ,Failed,invalid-date,Awaiting approval
+366,Harold Parker,harold.parker,769-781-5713,atlanta,USA,6055.8,Done,05/06/2024,Note 77
+367,Maria Young,maria.young,482-624-1287,washington,USA,0,Failed,12-08-2024,Invalid card
+368,Denise Ward,denise.ward@email.com,+1-398-642-2258,tulsa,USA,4815.98 ,PENDING,19/05/2024,Invalid card
+369,Ashley Carter,ashley.carter@,4536110214,new york,USA,$38962.51,failed,28-03-2024,Rejected
+370,Eric Lopez,,527-571-2251,Dallas,USA,$15647.52,completed,invalid-date,Completed successfully
+371,OLIVIA parker,olivia89@email.com,414.228.4438,San Jose,USA,1038.44,Failed,,Urgent
+372,Benjamin Scott,benjamin.scott,359-144-2085,Nashville,USA,13561,,2024.08.18,
+373,Jose Jackson,,2512701547,Tulsa,USA,4578,Pending,2024-07-28,Delivered
+374,Sandra Parker,sandra.parker@parker.com,616.971.8777,OKLAHOMA CITY,USA,0,failed,2024.04.18,Payment pending
+375,ava edwards,ava.edwards@gmail.com,+1-670-839-1665,SAN ANTONIO,USA,30059.44 USD,Done,invalid-date,Delivered
+376,evelyn PERRY,evelyn.perry@gmail.com,(113) 790-9055,st. louis,USA,43258,Pending,31-01-2024,Payment pending
+377,ISABELLA clark,isabella@,338-958-7958,Pittsburgh,USA,17989,failed,invalid-date,Approved
+378,stephen turner,stephen.turner,743.237.1486,San Diego,USA,invalid_amount,pending,,Awaiting approval
+379,Mildred Miller,mildred.miller@miller.com,,Milwaukee,USA,25289.26 USD,active,2024-03-28,Payment pending
+380,Carolyn Bennett,carolyn.bennett,,chicago,USA,invalid_amount,Done,14-08-2024,Delivered
+381,Sophia Cooper,,,Long Beach,USA,28156.55 USD,PENDING,2024-05-09,Note 51
+382,Paula Rodriguez,paular@company.org,1263813981,san francisco,USA,$40496.72,,07/01/2024,On hold
+383,Albert Howard,ahoward@email.com,340.763.6113,san francisco,USA,15315.13 ,completed,2024-02-13,Missing documentation
+384,Angela Perry,angelap@company.org,+91 9747279721,Oakland,USA,25678,completed,05/26/2024,In progress
+385,David Patterson,david.patterson@gmail.com,(729) 406-6952,Omaha,USA,42531.68 ,done,"Mar 14, 2024",Priority
+386,Logan Adams,,706-444-5478,Phoenix,USA,0,Pending,"Jun 15, 2024",⚠️ Urgent
+387,anthony EDWARDS,anthony.edwards@,(119) 742-9457,Charlotte,USA,$46864.43,active,,Rejected
+388,Emily Morgan,emily31@email.com,+1-964-545-7721,Detroit,USA,20680.68 ,Done,14-06-2024,Chargeback
+389,victor nelson,victor.nelson,,Arlington,USA,N/A,Done,2024-02-04,Completed successfully
+390,Sean Wilson,sean.wilson@email.com,+91 9922971289,San Antonio,USA,44848.98 USD,Pending,11-04-2024,❌ Failed
+391,Linda Taylor,linda.taylor@,+1-608-192-4900,cleveland,USA,$41633.47,failed,2024.07.25,Payment pending
+392,Joseph Green,joseph@,+1-983-703-1916,Minneapolis,USA,$27332.68,Failed,2024.06.23,Approved
+393,Sophia Murphy,,+91 9903524714,Sacramento,USA,$27681.12,Done,12/06/2024,Chargeback
+394,Owen Ross,owenr@company.org,+1-192-942-4857,Nashville,USA,invalid_amount,completed,,⏳ Pending
+395,David Jenkins,david.jenkins@gmail.com,997 939 2644,jacksonville,USA,4449,completed,17/04/2024,⏳ Pending
+396,Daniel Lopez,daniel.lopez,(103) 510-4278,Kansas City,USA,N/A,active,01-07-2024,In progress
+397,Johnny Russell,johnnyr@company.org,(803) 707-6367,AUSTIN,USA,0.00,failed,2024.08.29,     
+398,marilyn king,marilyn34@email.com,+91 9430607955,Metro City,USA,$8589.13,,2024-01-31,⏳ Pending
+399,Terry Wood,terry.wood@wood.com,830.308.4121,Jacksonville,USA,6596.95 USD,done,2024.06.02,Low priority
+400,Carolyn Howard,carolynh@company.org,+1-341-732-8388,Denver,USA,614.98,PENDING,11/08/2024,✅ Done
+401,Carolyn Mitchell,carolynm@company.org,197-670-1962,Houston,USA,44060,,2024-06-30,Comment B
+402,Gary Parker,gary.parker@gmail.com,(672) 142-3938,washington,USA,$43907.05,PENDING,23/01/2024,Awaiting approval
+403,Janet Moore,janet.moore,+1-865-469-8046,El Paso,USA,20613,failed,16-08-2024,⏳ Pending
+404,Charles Harris,charles.harris,+91 9202851261,austin,USA,23565.35,PENDING,invalid-date,Urgent
+405,Bruce Cook,bruce.cook,,minneapolis,USA,17545.25,done,"Aug 10, 2024",Invalid card
+406,Kathleen Scott,kathleen.scott@email.com,(526) 178-5033,CINCINNATI,USA,14285.63,Pending,10/04/2024,Awaiting approval
+407,Robert Martinez,robert.martinez,,Kansas City,USA,$48491.55,,invalid-date,Awaiting approval
+408,Jonathan Johnson,jonathan.johnson@gmail.com,+91 9798649166,Phoenix,USA,12832.68 USD,done,,Completed successfully
+409,Raymond Collins,raymond83@email.com,405-602-8083,Sacramento,USA,0,Pending,01/08/2024,Missing documentation
+410,Kelly Cooper,,192 874 7922,AUSTIN,USA,2117.86,completed,2024.04.28,Approved
+411,Diane King,dianek@company.org,,omaha,USA,$7515.47,PENDING,"Jun 24, 2024",Delivered
+412,Linda Johnson,linda.johnson@,622-535-7766,San Diego,USA,$12817.52,Pending,2024-07-15,Completed successfully
+413,Samuel Wright,samuel.wright@wright.com,997 821 5876,Detroit,USA,17471,completed,23-08-2024,❌ Failed
+414,Jeffrey Perez,jeffrey@,+91 9006278247,baltimore,USA,invalid_amount,Failed,,❌ Failed
+415,Rose Parker,rose.parker@gmail.com,923 409 2435,san jose,USA,40816.81,done,2024-08-07,  
+416,Brian Reed,breed@email.com,408-888-8592,AUSTIN,USA,0.00,Failed,2024-04-30,Refund requested
+417,Joan Young,joan.young@email.com,1033819777,Kansas City,USA,24835.59 ,,"Jun 01, 2024",Approved
+418,Virginia Porter,virginia.porter,831.162.9655,Los Angeles,USA,$44654.57,failed,invalid-date,     
+419,Peter Bennett,peter3@email.com,+1-843-296-8688,Portland,USA,invalid_amount,completed,invalid-date,Low priority
+420,Sofia Adams,sofia.adams,(736) 312-5627,Louisville,USA,N/A,PENDING,invalid-date,Delivered
+421,Gregory Scott,gregory.scott@gmail.com,+1-465-793-3598,Charlotte,USA,3276.91 ,failed,2024.01.30,Approved
+422,Janet Morris,janet.morris@email.com,+1-254-973-9444,Cleveland,USA,22911.07 ,Pending,01/28/2024,Payment pending
+423,kenneth king,kennethk@company.org,,Kansas City,USA,0,completed,28-07-2024,Low priority
+424,ZOE edwards,zoe.edwards@,(187) 372-7101,Orlando,USA,0.00,done,,Rejected
+425,Benjamin Baker,benjamin.baker,(888) 110-9476,phoenix,USA,49099.05 USD,PENDING,2024-04-21,Note 51
+426,Nancy King,nancy.king@,+1-529-511-5986,Pittsburgh,USA,14061.06 ,active,05-06-2024,    
+427,Ryan Williams,ryan.williams,2295067571,Chicago,USA,35541,Done,02/24/2024,Rejected
+428,Marie Parker,marie.parker@email.com,+1-347-952-5979,Pittsburgh,USA,18711.65 ,active,03/31/2024,Missing documentation
+429,Patrick Flores,patrick.flores@gmail.com,924.863.9737,Cleveland,USA,invalid_amount,PENDING,,Payment pending
+430,Susan Bryant,susan.bryant,250-828-7974,FORT WORTH,USA,0.00,done,04/24/2024,Priority
+431,Frank Hughes,frankh@company.org,,Kansas City,USA,invalid_amount,failed,29-07-2024,Approved
+432,JACOB WOOD,jwood@email.com,,oakland,USA,24304,Pending,,Note 15
+433,Keith Wilson,keith.wilson@gmail.com,+1-483-410-5816,minneapolis,USA,0.00,pending,"Aug 27, 2024",❌ Failed
+434,jonathan CHEN,jonathan.chen,+1-679-563-6534,Milwaukee,USA,N/A,active,invalid-date,Awaiting approval
+435,Lucy Turner,,496 338 7478,Memphis,USA,invalid_amount,Done,06/14/2024,Note 22
+436,Tammy Morris,tammy.morris@,759-672-2395,Columbus,USA,34293,done,invalid-date,⚠️ Urgent
+437,samantha DIAZ,,,San Antonio,USA,3048,Failed,2024-08-08,Low priority
+438,Anna Sanchez,anna.sanchez@sanchez.com,201-654-3755,el paso,USA,4572.47 ,Done,,Comment A
+439,susan wright,susan41@email.com,431 364 7152,JACKSONVILLE,USA,29890.53 ,done,,In progress
+440,Carl Gray,carl.gray@email.com,748 339 1305,Boston,USA,N/A,Done,,Refund requested
+441,Gabriella Jackson,gjackson@email.com,668 562 1684,New York,USA,$32687.64,PENDING,2024-01-01,Invalid card
+442,James Baker,jbaker@email.com,+1-146-265-9750,colorado springs,USA,34951.62 USD,PENDING,"Jul 04, 2024",Rejected
+443,Logan Edwards,logane@company.org,,Boston,USA,0.00,,2024-03-25,Comment A
+444,Sharon Chen,sharon87@email.com,669 813 9011,KANSAS CITY,USA,2128,Failed,06/21/2024,On hold
+445,Raymond Walker,raymond.walker@email.com,573-479-4161,raleigh,USA,14128.61 ,completed,02/19/2024,✅ Done
+446,Eric Baker,eric.baker@email.com,+1-604-820-4425,new york,USA,43508.82,,invalid-date,⚠️ Urgent
+447,Isabella Young,,(166) 702-3101,sacramento,USA,15039,active,"Jul 05, 2024",✅ Done
+448,Douglas Diaz,douglas.diaz@,,New York,USA,46944.09 ,failed,,Missing documentation
+449,Deborah Morgan,dmorgan@email.com,+91 9298428319,Atlanta,USA,0,Pending,2024-08-13,Need follow-up
+450,janet carter,janet.carter@carter.com,+91 9515360022,Omaha,USA,12595.43 ,Pending,2024.05.01,Rejected
+451,Benjamin Nelson,,,kansas city,USA,8280,Pending,2024-01-16,Awaiting approval
+452,Mark Rivera,,167 204 1914,arlington,USA,4881.93 USD,failed,2024-02-29,Low priority
+453,Chris Miller,chris.miller@email.com,,WICHITA,USA,29799.24,Pending,2024.05.31,Invalid card
+454,Adam Ward,adam.ward,(348) 240-1722,houston,USA,25704.97 USD,completed,20-03-2024,Comment B
+455,Marie Campbell,marie.campbell@,(158) 343-9308,Jacksonville,USA,$9850.82,done,2024.06.12,⚠️ Urgent
+456,Sharon Nelson,,6581875190,memphis,USA,45536.1 ,Failed,2024-02-26,Missing documentation
+457,NICHOLAS GREEN,nicholas@,509.288.1110,oklahoma city,USA,27779.11,PENDING,invalid-date,⏳ Pending
+458,Denise Wilson,dwilson@email.com,+1-278-324-5292,pittsburgh,USA,N/A,done,06-01-2024,⚠️ Urgent
+459,Frank Bailey,frank.bailey@gmail.com,412.567.4934,Oklahoma City,USA,49884.98 ,failed,08/12/2024,Refund requested
+460,Stephanie Diaz,stephanie.diaz@gmail.com,751 350 1756,KANSAS CITY,USA,$39500.43,completed,2024-03-04,Rejected
+461,stephanie jenkins,,271-620-7358,Kansas City,USA,25992.73 USD,PENDING,23/03/2024,✅ Done
+462,George Long,george@,+91 9222478872,Seattle,USA,11007.83 USD,failed,,Invalid card
+463,gregory martinez,gmartinez@email.com,+91 9499561727,Tulsa,USA,20506.74 USD,Failed,"Mar 22, 2024",Missing documentation
+464,Angela Perez,angela.perez@perez.com,+1-962-613-9401,New Orleans,USA,6017.54,completed,2024.01.10,Invalid card
+465,Mildred Campbell,mildredc@company.org,822.718.3258,Kansas City,USA,38526.8,Done,29/07/2024,⏳ Pending
+466,Alan Rodriguez,alan66@email.com,333 332 4438,Oakland,USA,23490.04 ,Failed,03/28/2024,⏳ Pending
+467,Laura Carter,laura.carter,+91 9402331243,SAN JOSE,USA,40539.03 USD,completed,2024.03.27,⏳ Pending
+468,Charles Nelson,,+91 9609431623,milwaukee,USA,0,,,Need follow-up
+469,sandra COOPER,sandrac@company.org,275-206-3910,Chicago,USA,N/A,Pending,,Delivered
+470,angela SANCHEZ,angela.sanchez@gmail.com,500 260 2814,San Jose,USA,47759.33 USD,done,2024.02.03,Completed successfully
+471,Jeffrey Flores,jflores@email.com,,Boston,USA,41246.67,,2024.07.25,Approved
+472,Thelma Barnes,thelma.barnes@barnes.com,+1-761-567-6681,Louisville,USA,11577,failed,04-03-2024,Missing documentation
+473,CAROLYN scott,cscott@email.com,(380) 743-9810,EL PASO,USA,20622.78 USD,active,01/02/2024,⏳ Pending
+474,Charles Collins,charlesc@company.org,618.145.8572,los angeles,USA,17248.52 USD,failed,2024.08.07,Invalid card
+475,Ronald Mitchell,ronald.mitchell,,miami,USA,invalid_amount,done,invalid-date,Completed successfully
+476,Sandra Watson,sandraw@company.org,647-859-7403,fort worth,USA,invalid_amount,Done,invalid-date,✅ Done
+477,Maria Adams,maria.adams@email.com,499-806-6051,raleigh,USA,38643.24,done,2024.08.25,Need follow-up
+478,lisa WARD,lisa.ward@ward.com,198.916.3750,pittsburgh,USA,7157,completed,2024.03.23,Priority
+479,david perry,david.perry@email.com,769 423 1196,Las Vegas,USA,invalid_amount,,2024-04-04,Delivered
+480,Zoe Sanders,zoe.sanders@,(357) 197-6314,Kansas City,USA,$8849.02,completed,invalid-date,Comment B
+481,Betty Bell,bbell@email.com,+91 9249758689,Los Angeles,USA,0.00,done,06/07/2024,Approved
+482,joan hill,,,SACRAMENTO,USA,invalid_amount,pending,,Chargeback
+483,Matthew Turner,mturner@email.com,+91 9973488755,Long Beach,USA,25101,active,23-03-2024,Need follow-up
+484,james JENKINS,jjenkins@email.com,(193) 277-9992,Fort Worth,USA,21369.37,Failed,20-03-2024,Low priority
+485,margaret price,mprice@email.com,+1-983-900-8883,San Antonio,USA,0.00,Failed,,
+486,Henry Bailey,henryb@company.org,(666) 844-3878,Washington,USA,28150.89 USD,Failed,19/01/2024,Refund requested
+487,DONNA LOPEZ,donna.lopez,525 504 7113,Las Vegas,USA,20498.5,pending,08/23/2024,Refund requested
+488,Henry Reed,henry.reed@gmail.com,,Kansas City,USA,36809.64 USD,done,2024-05-02,✅ Done
+489,MEGHAN LOPEZ,meghanl@company.org,716.692.3644,new york,USA,invalid_amount,failed,04/11/2024,Completed successfully
+490,avery PERRY,avery@,+1-851-521-2456,San Diego,USA,7221.4 ,done,,Completed successfully
+491,amelia JENKINS,amelia@,+1-850-541-3795,Charlotte,USA,9181.02 USD,Pending,2024.04.25,❌ Failed
+492,CAROLYN EVANS,,989-751-3721,San Antonio,USA,17173.38,,invalid-date,
+493,Mark Roberts,,+91 9103983146,INDIANAPOLIS,USA,49996,Done,invalid-date,Low priority
+494,Lawrence Murphy,lawrence.murphy@gmail.com,469.781.7528,Las Vegas,USA,5098.85 ,Failed,,Comment A
+495,JERRY SANCHEZ,jerry.sanchez,,TULSA,USA,31725.49,pending,25/07/2024,Comment B
+496,Rose Cox,rose.cox@gmail.com,587 774 2645,Pittsburgh,USA,26050.72 ,,2024-07-19,Delivered
+497,Sofia Adams,sofia60@email.com,,Dallas,USA,N/A,Pending,,In progress
+498,Julie Cooper,juliec@company.org,,long beach,USA,41620,Failed,24/01/2024,Need follow-up
+499,Sean Morris,sean@,927 338 4662,washington,USA,4548.06,,2024.08.27,On hold
+500,Kevin Edwards,kevin.edwards@email.com,+1-163-704-9775,Columbus,USA,18314.69 ,PENDING,2024.05.13,Escalated
+501,Evelyn Wood,ewood@email.com,,St. Louis,USA,invalid_amount,pending,02/06/2024,Invalid card
+502,Charlotte Mitchell,cmitchell@email.com,,El Paso,USA,N/A,done,2024-06-28,❌ Failed
+503,Angela Parker,angela85@email.com,+91 9588349223,Baltimore,USA,19629.0 ,Pending,"May 15, 2024",✅ Done
+504,Owen Gray,owen.gray@gmail.com,+91 9912476239,Orlando,USA,0.00,Failed,15-03-2024,❌ Failed
+505,Hannah Rodriguez,hannah.rodriguez@rodriguez.com,(485) 537-3756,houston,USA,,Pending,11/05/2024,  
+506,daniel cox,,(768) 863-7150,Cincinnati,USA,23237.32 ,failed,invalid-date,Payment pending
+507,Richard Taylor,richard.taylor@,123.700.8856,BOSTON,USA,0.00,Failed,,Payment pending
+508,Susan Garcia,susan69@email.com,932 817 1323,Baltimore,USA,3290.19 USD,,05/17/2024,Completed successfully
+509,William Sanders,william.sanders@,,AUSTIN,USA,N/A,Pending,"May 23, 2024",Payment pending
+510,Kimberly Parker,kimberly70@email.com,773 100 5068,nashville,USA,14740.5 ,active,23-04-2024,Rejected
+511,Betty Cook,bcook@email.com,778-939-1732,denver,USA,$42818.65,done,2024.02.04,Awaiting approval
+512,Oliver Miller,oliverm@company.org,+1-490-765-3675,Baltimore,USA,invalid_amount,PENDING,2024.05.17,   
+513,ryan LOPEZ,,(529) 941-3514,Detroit,USA,16320,Pending,03/10/2024,Low priority
+514,Susan Stewart,susan.stewart@gmail.com,+1-249-989-4698,boston,USA,0.00,Pending,07/19/2024,Note 23
+515,harper JENKINS,harper.jenkins@,+1-722-201-1785,Fort Worth,USA,$40323.64,active,,Invalid card
+516,Emma Baker,emma20@email.com,(487) 681-5380,Houston,USA,invalid_amount,done,,Missing documentation
+517,Adam Rivera,adamr@company.org,633 835 4748,NASHVILLE,USA,38551.86 USD,Pending,06/11/2024,Need follow-up
+518,KENNETH FLORES,kenneth.flores@email.com,793 620 3235,Oakland,USA,invalid_amount,Pending,2024-04-13,✅ Done
+519,Sara Carter,scarter@email.com,+91 9652162382,Raleigh,USA,N/A,Pending,03-04-2024,Low priority
+520,DEBORAH bailey,dbailey@email.com,397-406-8915,EL PASO,USA,10951.41 USD,Done,2024-08-25,Urgent
+521,Albert Chen,albertc@company.org,1460266142,PORTLAND,USA,5156.76,Failed,02/20/2024,Low priority
+522,JERRY jenkins,jerry@,6580386377,Omaha,USA,49469.53,Failed,11-02-2024,
+523,albert mitchell,albert@,4869756151,Fort Worth,USA,21112.66,active,06-05-2024,❌ Failed
+524,Ashley Phillips,ashley50@email.com,210-911-1346,san jose,USA,38392.51,done,14/01/2024,Low priority
+525,billy campbell,billy80@email.com,(355) 387-2884,Washington,USA,0.00,Pending,28-06-2024,Chargeback
+526,Betty Anderson,banderson@email.com,(536) 118-4270,San Antonio,USA,$35037.93,done,26/02/2024,Rejected
+527,kenneth lopez,kenneth@,427.148.3977,chicago,USA,0,Failed,03/12/2024,Approved
+528,Ryan Stewart,ryan.stewart@email.com,(439) 469-6920,Sacramento,USA,0,done,,  
+529,NOAH PRICE,nprice@email.com,821.556.2616,Phoenix,USA,invalid_amount,Failed,2024.07.13,Urgent
+530,Kevin Lopez,kevinl@company.org,9138589488,RALEIGH,USA,24192.75,active,2024-08-26,✅ Done
+531,KIMBERLY CAMPBELL,kcampbell@email.com,606 801 9723,TULSA,USA,28168.68 USD,failed,"Apr 12, 2024",Completed successfully
+532,Richard Green,richard.green@,,Tulsa,USA,11094.78 ,Done,05/21/2024,Escalated
+533,gregory CAMPBELL,gregoryc@company.org,+91 9689785833,Denver,USA,32467.41,,04/04/2024,Invalid card
+534,Daniel Thomas,danielt@company.org,5231665002,Kansas City,USA,invalid_amount,Done,"Feb 15, 2024",Payment pending
+535,Daniel Campbell,danielc@company.org,936.552.4614,Detroit,USA,0.00,done,,Need follow-up
+536,Deborah Wright,dwright@email.com,,pittsburgh,USA,15577.0,PENDING,,Need follow-up
+537,Deborah Brown,deborah@,841-639-3249,PITTSBURGH,USA,19261.13 USD,Pending,2024-07-30,Awaiting approval
+538,raymond EDWARDS,raymond.edwards@email.com,655-853-6544,orlando,USA,38007.62 USD,Failed,27-07-2024,Awaiting approval
+539,Pamela Lee,pamela.lee@,121-944-1729,SAN DIEGO,USA,,done,2024.01.07,On hold
+540,ALAN phillips,alan.phillips@phillips.com,,Fort Worth,USA,$3906.87,completed,31/01/2024,Awaiting approval
+541,Margaret Perry,margaret77@email.com,253 783 5940,Metro City,USA,$45820.09,completed,"Aug 26, 2024",Awaiting approval
+542,charles hill,charles.hill@hill.com,691-537-5562,austin,USA,0.00,completed,invalid-date,Comment B
+543,Benjamin Wright,bwright@email.com,528 662 9144,New Orleans,USA,4272.52 USD,failed,2024.05.14,On hold
+544,Sarah Scott,sarah.scott@gmail.com,,SAN JOSE,USA,$42452.7,PENDING,invalid-date,Chargeback
+545,katherine ADAMS,katherine91@email.com,850 126 7958,oklahoma city,USA,invalid_amount,,invalid-date,Awaiting approval
+546,ryan JACKSON,ryan54@email.com,(581) 861-3295,Sacramento,USA,36155.62 USD,Failed,2024-07-19,Urgent
+547,CHRIS LOPEZ,chris@,796 996 8443,Arlington,USA,20156,done,18-04-2024,Priority
+548,Charles Anderson,,+91 9235048971,baltimore,USA,5159,Failed,02/05/2024,Priority
+549,Kenneth Johnson,kenneth@,376.211.2710,Phoenix,USA,12052.54,PENDING,05/18/2024,
+550,lucas EVANS,lucase@company.org,683-678-1735,Colorado Springs,USA,$4751.23,Done,03/01/2024,Rejected
+551,Stephanie Edwards,stephanie.edwards@gmail.com,(819) 790-2595,Memphis,USA,9942,pending,,Delivered
+552,Ruth Harris,ruth.harris@harris.com,320.926.3307,Cincinnati,USA,47857,,15/06/2024,Delivered
+553,Denise Miller,denise.miller@email.com,344 313 2228,Austin,USA,845.59 ,Done,05/20/2024,In progress
+554,sandra campbell,sandra.campbell@campbell.com,(827) 890-8548,Washington,USA,invalid_amount,PENDING,08/28/2024,On hold
+555,Owen Phillips,owen80@email.com,,Oklahoma City,USA,$4266.18,failed,invalid-date,Comment C
+556,Sean Lee,sean.lee@,+91 9165959933,SAN DIEGO,USA,3741.64 ,failed,invalid-date,Missing documentation
+557,Doris Lopez,doris.lopez@lopez.com,284-849-2775,BALTIMORE,USA,15932.51,,2024.05.04,Payment pending
+558,jesse wood,jwood@email.com,3440428643,CLEVELAND,USA,21562.48 ,Failed,2024-02-24,Invalid card
+559,judy wright,judyw@company.org,,Atlanta,USA,,Pending,,Refund requested
+560,Phyllis Ward,phyllis69@email.com,463 809 7375,jacksonville,USA,,,06-06-2024,
+561,Larry Wood,larry.wood@gmail.com,911-790-7658,WASHINGTON,USA,42877.63 ,Failed,06/12/2024,Low priority
+562,Ryan Williams,ryan@,456.314.4131,ST. LOUIS,USA,15167.03,Done,05/08/2024,Low priority
+563,Randy Cook,randy@,6050081855,Omaha,USA,28665,failed,,Payment pending
+564,dorothy THOMPSON,dorothy.thompson,748-554-9247,San Francisco,USA,N/A,Failed,,Payment pending
+565,Phyllis Morris,phyllis@,+91 9402270717,Milwaukee,USA,$41940.36,failed,2024.06.21,
+566,Anna Harris,,2439200321,Colorado Springs,USA,0.00,pending,,❌ Failed
+567,Joseph Cox,joseph67@email.com,336 201 3069,tulsa,USA,19661.41 ,Done,02-08-2024,Need follow-up
+568,ANNA reed,anna.reed@,685-491-1414,Sacramento,USA,N/A,done,2024.03.17,⏳ Pending
+569,janet scott,,213-570-3010,san diego,USA,,Pending,06/05/2024,Approved
+570,Benjamin Watson,benjamin.watson@watson.com,803.529.7148,Detroit,USA,0,pending,19-08-2024,Urgent
+571,Betty Morris,,+91 9170068104,Wichita,USA,2036,active,06-01-2024,Refund requested
+572,robert COLLINS,robertc@company.org,+1-593-304-2506,Portland,USA,invalid_amount,Failed,,Refund requested
+573,ashley PEREZ,,+1-269-913-4372,Pittsburgh,USA,49060,Done,27/07/2024,Priority
+574,Kenneth Hill,kenneth.hill@hill.com,,Fort Worth,USA,26957,Done,03/06/2024,Completed successfully
+575,Aiden Collins,aiden.collins@gmail.com,174.320.7089,oklahoma city,USA,580.69,pending,02/07/2024,In progress
+576,Arthur Baker,arthurb@company.org,639.322.2686,Arlington,USA,42453,failed,,Refund requested
+577,Amanda Rivera,amandar@company.org,222 227 8418,Fort Worth,USA,1493,Done,2024-01-05,Priority
+578,James Diaz,james.diaz@gmail.com,+91 9074575788,oakland,USA,invalid_amount,Done,11/03/2024,Need follow-up
+579,Jack Collins,jack.collins@email.com,405 813 8447,Minneapolis,USA,18757.91 ,,2024-01-27,Awaiting approval
+580,Barbara Collins,barbara@,274.190.4131,Pittsburgh,USA,46712.11,pending,2024-03-07,Need follow-up
+581,Harold Stewart,harolds@company.org,(241) 697-8548,dallas,USA,29248.1 ,failed,invalid-date,Rejected
+582,Brian Flores,brianf@company.org,3073207837,San Antonio,USA,$27969.91,done,2024.06.17,Approved
+583,mark GREEN,mark.green,448-313-9644,Tulsa,USA,invalid_amount,Failed,16-06-2024,Chargeback
+584,Janet Morgan,,898.509.4079,PHOENIX,USA,28904.39 ,Pending,invalid-date,Chargeback
+585,lisa WOOD,lisa.wood@gmail.com,+1-221-663-2377,PORTLAND,USA,25445.55 USD,pending,"Apr 22, 2024", 
+586,Gary Turner,garyt@company.org,512.280.5520,Wichita,USA,invalid_amount,pending,2024.06.14,Urgent
+587,Nina Park,nina.park@park.com,382-331-7628,Baltimore,USA,10364.7 USD,done,"Mar 29, 2024",❌ Failed
+588,SARAH WHITE,sarahw@company.org,274.422.2137,fort worth,USA,,Failed,19/04/2024,Need follow-up
+589,Sandra Adams,,9459116455,san francisco,USA,5558.36 USD,pending,"May 25, 2024",Completed successfully
+590,Lucas Jackson,lucasj@company.org,7238939734,Sacramento,USA,$18278.04,pending,30/07/2024,Rejected
+591,Penelope Scott,penelope.scott,376-802-9508,PITTSBURGH,USA,11090.75 ,PENDING,invalid-date,❌ Failed
+592,Ryan Reed,ryan.reed@reed.com,486.754.2768,Boston,USA,11565,Done,21/08/2024,Low priority
+593,Laura Turner,,5823081903,Milwaukee,USA,$5598.51,pending,07-05-2024,Rejected
+594,Keith Miller,keithm@company.org,,el paso,USA,22747.52,done,03/13/2024,
+595,Jacqueline Cook,jacqueline.cook@email.com,+1-241-458-5641,Milwaukee,USA,,Done,2024.02.06,Delivered
+596,Eric Park,epark@email.com,532 508 2607,Washington,USA,28661,completed,24-07-2024,Awaiting approval
+597,lori gray,lori.gray,(484) 901-8158,san diego,USA,invalid_amount,completed,08/05/2024,Missing documentation
+598,Earl Howard,earl.howard@email.com,190 873 3303,Metro City,USA,24552,PENDING,"Jun 07, 2024",Priority
+599,Joshua Chen,joshua.chen@,,fort worth,USA,$41511.73,Pending,03/26/2024,✅ Done
+600,KEVIN LEE,kevin.lee@email.com,628.247.9115,San Jose,USA,$31449.15,pending,invalid-date,Payment pending
+601,jACK lEE,jack.lee@,3877685081,Atlanta,USA,45800.6 ,pending,"Mar 14, 2024",Rejected
+602,Shirley Carter,shirleyc@company.org,288 872 9813,Oakland,USA,23204.96 ,pending,,Awaiting approval
+603,brian flores,brian.flores,340.853.4965,Washington,USA,30967.99 ,PENDING,07/18/2024,Comment A
+604,hENRY bAILEY,henryb@company.org,(666) 844-3878,Washington,USA,28150.89 USD,Failed,19/01/2024,Refund requested
+605,KENNETH FLORES,kenneth.flores@email.com,793 620 3235,Oakland,USA,invalid_amount,Pending,2024-04-13,✅ Done
+606,Gregory Bailey,gregoryb@company.org,+1-122-949-7484,boston,USA,48935,Failed,"Aug 01, 2024",On hold
+607,Donna King,donna.king@gmail.com,,Milwaukee,USA,26101.55 ,,04/07/2024,Refund requested
+608,Arthur Bryant,,(223) 875-8357,CHARLOTTE,USA,9717.03 ,pending,04/18/2024,  
+609,pHYLLIS wARD,phyllis69@email.com,463 809 7375,jacksonville,USA,,,06-06-2024,
+610,janet carter,janet.carter@carter.com,+91 9515360022,Omaha,USA,12595.43 ,Pending,2024.05.01,Rejected
+611,William Rivera,william.rivera@gmail.com,479.420.7781,Chicago,USA,13112.63,,,In progress
+612,jamie BROOKS,jamie@,+91 9558260221,Austin,USA,$21621.74,completed,08/06/2024,Rejected
+613,rYAN hOWARD,ryan.howard,(479) 672-8925,Washington,USA,invalid_amount,PENDING,08/06/2024,✅ Done
+614,pHYLLIS wARD,phyllis69@email.com,463 809 7375,jacksonville,USA,,,06-06-2024,
+615,carolyn evans,,989-751-3721,San Antonio,USA,17173.38,,invalid-date,
+616,Lucy Rodriguez,lucy.rodriguez@gmail.com,5979337757,Tulsa,USA,4593.45,failed,invalid-date,On hold
+617,Hannah Rodriguez,hannah.rodriguez@rodriguez.com,(485) 537-3756,houston,USA,,Pending,11/05/2024,  
+618,Emma Flores,emma.flores@gmail.com,7160290489,Dallas,USA,31730.97,failed,"Jan 14, 2024",Escalated
+619,Maria Lopez,maria.lopez@,+1-330-404-5735,Orlando,USA,17505.28 USD,Done,03/14/2024,Priority
+620,tAMMY mORRIS,tammy.morris@,759-672-2395,Columbus,USA,34293,done,invalid-date,⚠️ Urgent
+621,Oliver Bailey,,527.346.3502,Omaha,USA,27157.46 USD,done,16-06-2024,Awaiting approval
+622,James Diaz,james.diaz@gmail.com,+91 9074575788,oakland,USA,invalid_amount,Done,11/03/2024,Need follow-up
+623,Jacqueline Cook,jacqueline.cook@email.com,+1-241-458-5641,Milwaukee,USA,,Done,2024.02.06,Delivered
+624,sHARON nELSON,,6581875190,memphis,USA,45536.1 ,Failed,2024-02-26,Missing documentation
+625,NINA ward,ninaw@company.org,,WICHITA,USA,18851.04 ,pending,"Apr 14, 2024",Missing documentation
+626,Zoe Sanders,zoe.sanders@,(357) 197-6314,Kansas City,USA,$8849.02,completed,invalid-date,Comment B
+627,ANGELA sanchez,angela.sanchez@gmail.com,500 260 2814,San Jose,USA,47759.33 USD,done,2024.02.03,Completed successfully
+628,Stephen Scott,stephen.scott@,5578929439,Louisville,USA,12299.54,failed,invalid-date,Delivered
+629,eMMA bAKER,emma20@email.com,(487) 681-5380,Houston,USA,invalid_amount,done,,Missing documentation
+630,raymond EDWARDS,raymond.edwards@email.com,655-853-6544,orlando,USA,38007.62 USD,Failed,27-07-2024,Awaiting approval
+631,madison WALKER,mwalker@email.com,1067779246,washington,USA,7548,Pending,invalid-date,Note 100
+632,Kathleen Jenkins,kathleen.jenkins@email.com,+91 9106917560,Kansas City,USA,7983.38 ,Failed,,  
+633,Amanda Rivera,amandar@company.org,222 227 8418,Fort Worth,USA,1493,Done,2024-01-05,Priority
+634,jOAN wARD,joan.ward@ward.com,(456) 419-6620,Miami,USA,4971.39 USD,Failed,03/22/2024,
+635,julie patterson,juliep@company.org,4744348135,Jacksonville,USA,,Failed,04/09/2024,⚠️ Urgent
+636,Jonathan Harris,jonathan.harris@harris.com,2578662692,Kansas City,USA,28092.19 ,,2024-06-06,
+637,Rose Cox,rose.cox@gmail.com,587 774 2645,Pittsburgh,USA,26050.72 ,,2024-07-19,Delivered
+638,james JENKINS,jjenkins@email.com,(193) 277-9992,Fort Worth,USA,21369.37,Failed,20-03-2024,Low priority
+639,mark reed,mark@,+1-776-388-5872,denver,USA,36122,Failed,2024-02-09,Need follow-up
+640,DEBORAH bailey,dbailey@email.com,397-406-8915,EL PASO,USA,10951.41 USD,Done,2024-08-25,Urgent
+641,pAMELA lEE,pamela.lee@,121-944-1729,SAN DIEGO,USA,,done,2024.01.07,On hold
+642,Stephanie Richardson,srichardson@email.com,632.445.3947,Detroit,USA,20621.31,active,invalid-date,Invalid card
+643,Jacqueline Cook,jacqueline.cook@email.com,+1-241-458-5641,Milwaukee,USA,,Done,2024.02.06,Delivered
+644,jEFFREY pEREZ,jeffrey@,+91 9006278247,baltimore,USA,invalid_amount,Failed,,❌ Failed
+645,Joshua Adams,joshua93@email.com,,San Jose,USA,37087,pending,,Urgent
+646,sTEPHEN sCOTT,stephen.scott@,5578929439,Louisville,USA,12299.54,failed,invalid-date,Delivered
+647,Penelope Rodriguez,penelope.rodriguez@email.com,(631) 312-6325,Long Beach,USA,45615.0 USD,completed,19/05/2024,Comment C
+648,Henry Reed,henry.reed@gmail.com,,Kansas City,USA,36809.64 USD,done,2024-05-02,✅ Done
+649,Nancy Young,nancy.young,1173601852,KANSAS CITY,USA,,done,12/05/2024,Urgent
+650,dEBORAH mORRIS,deborah99@email.com,+1-271-841-6614,MIAMI,USA,6697.44 USD,pending,,Completed successfully
+651,Nancy Baker,nancy.baker@,,New York,USA,$35875.19,completed,2024-01-16,⏳ Pending
+652,Owen Ross,owenr@company.org,+1-192-942-4857,Nashville,USA,invalid_amount,completed,,⏳ Pending
+653,Frank Hughes,frankh@company.org,,Kansas City,USA,invalid_amount,failed,29-07-2024,Approved
+654,Amanda Stewart,,170.949.4394,San Francisco,USA,7462.95 ,,"Jan 01, 2024",Invalid card
+655,sUSAN bRYANT,sbryant@email.com,,San Antonio,USA,6684.02 USD,failed,2024-04-26,❌ Failed
+656,Olivia Wright,olivia@,+91 9348717183,Fort Worth,USA,21891.92,Pending,,Need follow-up
+657,Angela Perry,angelap@company.org,+91 9747279721,Oakland,USA,25678,completed,05/26/2024,In progress
+658,Joshua Adams,joshua93@email.com,,San Jose,USA,37087,pending,,Urgent
+659,jANET sTEWART,janet63@email.com,+91 9368130224,San Antonio,USA,24847.82 ,failed,,❌ Failed
+660,stephanie jenkins,,271-620-7358,Kansas City,USA,25992.73 USD,PENDING,23/03/2024,✅ Done
+661,SARAH WHITE,sarahw@company.org,274.422.2137,fort worth,USA,,Failed,19/04/2024,Need follow-up
+662,eLEANOR eVANS,eleanor.evans@gmail.com,+1-699-401-8598,Dallas,USA,40775,Pending,2024.04.30,Rejected
+663,Deborah Morgan,dmorgan@email.com,+91 9298428319,Atlanta,USA,0,Pending,2024-08-13,Need follow-up
+664,pATRICIA rOSS,patricia.ross@email.com,,FORT WORTH,USA,39894.48 ,active,16-03-2024,
+665,ANTHONY EDWARDS,anthony.edwards@,+91 9047285340,New York,USA,N/A,pending,,Low priority
+666,charles hill,charles.hill@hill.com,691-537-5562,austin,USA,0.00,completed,invalid-date,Comment B
+667,jACOB mITCHELL,jacob@,7266348777,Indianapolis,USA,29265.91 USD,pending,10/05/2024,Comment C
+668,Alan Collins,acollins@email.com,,Milwaukee,USA,invalid_amount,Pending,13/03/2024,Chargeback
+669,bETTY lEE,betty67@email.com,+1-268-265-6286,Orlando,USA,$42312.09,Done,"Feb 20, 2024",Comment C
+670,Joan Ward,joan.ward@ward.com,(456) 419-6620,Miami,USA,4971.39 USD,Failed,03/22/2024,
+671,Ashley Carter,ashley.carter@,4536110214,new york,USA,$38962.51,failed,28-03-2024,Rejected
+672,Brian Flores,brianf@company.org,3073207837,San Antonio,USA,$27969.91,done,2024.06.17,Approved
+673,SUSAN taylor,susan.taylor@,612.672.6802,Phoenix,USA,23041.74,Pending,08/08/2024,Priority
+674,Margaret Perry,margaret77@email.com,253 783 5940,Metro City,USA,$45820.09,completed,"Aug 26, 2024",Awaiting approval
+675,Noah Flores,noah.flores@gmail.com,543-777-5072,Oakland,USA,,pending,13-06-2024,Completed successfully
+676,Henry Bailey,henryb@company.org,(666) 844-3878,Washington,USA,28150.89 USD,Failed,19/01/2024,Refund requested
+677,Harold Parker,harold.parker,769-781-5713,atlanta,USA,6055.8,Done,05/06/2024,Note 77
+678,ashley PEREZ,,+1-269-913-4372,Pittsburgh,USA,49060,Done,27/07/2024,Priority
+679,Jack Lee,jack.lee@,3877685081,Atlanta,USA,45800.6 ,pending,"Mar 14, 2024",Rejected
+680,Logan Adams,,706-444-5478,Phoenix,USA,0,Pending,"Jun 15, 2024",⚠️ Urgent
+681,MARK green,mark.green,448-313-9644,Tulsa,USA,invalid_amount,Failed,16-06-2024,Chargeback
+682,kEVIN lOPEZ,kevinl@company.org,9138589488,RALEIGH,USA,24192.75,active,2024-08-26,✅ Done
+683,Emily Roberts,emily@,353.571.6671,Austin,USA,40492.96,failed,2024-06-06,Payment pending
+684,James Hill,james.hill,+1-446-738-7512,virginia beach,USA,33750.44 ,active,07/04/2024,Escalated
+685,jonathan COOPER,jonathan.cooper,+91 9039774278,memphis,USA,5997.54 USD,active,27-04-2024,Need follow-up
+686,Keith Ross,keithr@company.org,,Fort Worth,USA,invalid_amount,active,19-08-2024,Need follow-up
+687,jesse BENNETT,jesse.bennett@bennett.com,+1-923-341-8081,las vegas,USA,40302.85 USD,PENDING,invalid-date,Escalated
+688,mARIA yOUNG,maria.young,482-624-1287,washington,USA,0,Failed,12-08-2024,Invalid card
+689,HARRY edwards,harry.edwards@email.com,+91 9847493681,Baltimore,USA,20830.06 ,failed,22-01-2024,Need follow-up
+690,Jeffrey Harris,jeffrey.harris@harris.com,(891) 743-9095,Miami,USA,invalid_amount,,13/06/2024,Missing documentation
+691,CHARLES MARTIN,,+91 9172591127,LAS VEGAS,USA,7351.89 ,,04/21/2024,On hold
+692,ryan LOPEZ,,(529) 941-3514,Detroit,USA,16320,Pending,03/10/2024,Low priority
+693,Emily Anderson,emily.anderson@,+1-950-268-5210,Jacksonville,USA,invalid_amount,completed,07/24/2024,⏳ Pending
+694,Jeffrey Thompson,jeffreyt@company.org,,Virginia Beach,USA,25260.21 ,Done,02/19/2024,    
+695,Maria Hill,maria.hill@hill.com,584.498.6113,detroit,USA,invalid_amount,active,05/13/2024,Refund requested
+696,Jamie Campbell,jamiec@company.org,692-126-6111,Colorado Springs,USA,invalid_amount,done,2024.01.20,⚠️ Urgent
+697,NICHOLAS JENKINS,nicholas.jenkins@email.com,(204) 388-5410,San Jose,USA,7619.12,Failed,25/02/2024,On hold
+698,SUSAN rodriguez,susanr@company.org,219 243 1742,Chicago,USA,N/A,failed,26/04/2024,Low priority
+699,Larry Wood,larry.wood@gmail.com,911-790-7658,WASHINGTON,USA,42877.63 ,Failed,06/12/2024,Low priority
+700,Carol Wilson,cwilson@email.com,+1-812-499-2749,Kansas City,USA,invalid_amount,done,2024-02-05,Chargeback
+701,aMANDA sTEWART,,170.949.4394,San Francisco,USA,7462.95 ,,"Jan 01, 2024",Invalid card
+702,Olivia Wright,olivia@,+91 9348717183,Fort Worth,USA,21891.92,Pending,,Need follow-up
+703,James Diaz,james.diaz@gmail.com,+91 9074575788,oakland,USA,invalid_amount,Done,11/03/2024,Need follow-up
+704,Joshua Bailey,joshua.bailey@gmail.com,(599) 317-6813,Austin,USA,invalid_amount,Done,2024-05-22,Chargeback
+705,Virginia Moore,virginiam@company.org,,WICHITA,USA,3690,pending,"Feb 22, 2024",Delivered
+706,MATTHEW STEWART,matthew.stewart@email.com,3654424954,CLEVELAND,USA,45142.53 ,Failed,,Missing documentation
+707,amelia JENKINS,amelia@,+1-850-541-3795,Charlotte,USA,9181.02 USD,Pending,2024.04.25,❌ Failed
+708,CAROLYN LOPEZ,carolyn.lopez@,864 208 6864,St. Louis,USA,N/A,active,12/04/2024,Comment A
+709,sANDRA jENKINS,sandra.jenkins,+91 9395521185,Memphis,USA,$39858.07,pending,invalid-date,Note 34
+710,deborah BAILEY,dbailey@email.com,397-406-8915,EL PASO,USA,10951.41 USD,Done,2024-08-25,Urgent
+711,Roger Wood,roger80@email.com,+1-286-279-3514,FORT WORTH,USA,8388,Failed,07/03/2024,✅ Done
+712,julie patterson,juliep@company.org,4744348135,Jacksonville,USA,,Failed,04/09/2024,⚠️ Urgent
+713,ROGER MILLER,,+1-810-698-3496,Colorado Springs,USA,,completed,2024.03.04,Invalid card
+714,gREGORY bAILEY,gregoryb@company.org,+1-122-949-7484,boston,USA,48935,Failed,"Aug 01, 2024",On hold
+715,Eleanor Evans,eleanor.evans@gmail.com,+1-699-401-8598,Dallas,USA,40775,Pending,2024.04.30,Rejected
+716,victor nelson,victor.nelson,,Arlington,USA,N/A,Done,2024-02-04,Completed successfully
+717,Kimberly Wright,kimberly.wright,674 109 2832,Phoenix,USA,2461,completed,29-05-2024,Delivered
+718,JAMES MILLER,james.miller@miller.com,200 878 2646,raleigh,USA,2394.95,pending,16/03/2024,Chargeback
+719,anthony EDWARDS,anthony.edwards@,(119) 742-9457,Charlotte,USA,$46864.43,active,,Rejected
+720,Gabriella Jackson,gjackson@email.com,668 562 1684,New York,USA,$32687.64,PENDING,2024-01-01,Invalid card
+721,rANDY cOOK,randy@,6050081855,Omaha,USA,28665,failed,,Payment pending
+722,dEBORAH mORGAN,dmorgan@email.com,+91 9298428319,Atlanta,USA,0,Pending,2024-08-13,Need follow-up
+723,ISABELLA clark,isabella@,338-958-7958,Pittsburgh,USA,17989,failed,invalid-date,Approved
+724,Thelma Flores,thelma.flores,,cincinnati,USA,0,Failed,2024-06-29,✅ Done
+725,bRENDA aDAMS,brenda.adams@,2694684834,Washington,USA,25070,completed,2024.01.28,Escalated
+726,Benjamin Ross,benjamin74@email.com,7004510516,Virginia Beach,USA,invalid_amount,PENDING,,⏳ Pending
+727,Madison Young,madison.young@,,Virginia Beach,USA,$5000.3,,04/05/2024,Payment pending
+728,lucas EVANS,lucase@company.org,683-678-1735,Colorado Springs,USA,$4751.23,Done,03/01/2024,Rejected
+729,joshua LOPEZ,joshua.lopez@email.com,,Metro City,USA,14069,active,08-03-2024,On hold
+730,Daniel Sanchez,daniel.sanchez@,+91 9539528648,Portland,USA,48827.71 USD,active,27/04/2024,⚠️ Urgent
+731,cRAIG pATTERSON,craig.patterson@,+91 9482897882,AUSTIN,USA,25118.23 USD,pending,04/25/2024,Rejected
+732,JANET CARTER,janet.carter@carter.com,+91 9515360022,Omaha,USA,12595.43 ,Pending,2024.05.01,Rejected
+733,Ella Evans,ellae@company.org,,Dallas,USA,$25073.56,Failed,04/22/2024,❌ Failed
+734,Avery Hughes,avery.hughes@gmail.com,+1-331-720-4187,Miami,USA,0.00,active,01/28/2024,Payment pending
+735,Scott Green,,,boston,USA,invalid_amount,Done,2024-08-18,Refund requested
+736,amelia JENKINS,amelia@,+1-850-541-3795,Charlotte,USA,9181.02 USD,Pending,2024.04.25,❌ Failed
+737,cRAIG pATTERSON,craig.patterson@,+91 9482897882,AUSTIN,USA,25118.23 USD,pending,04/25/2024,Rejected
+738,dORIS lOPEZ,doris.lopez@lopez.com,284-849-2775,BALTIMORE,USA,15932.51,,2024.05.04,Payment pending
+739,Harold Parker,harold.parker,769-781-5713,atlanta,USA,6055.8,Done,05/06/2024,Note 77
+740,Eric Wright,eric65@email.com,656 649 7609,San Antonio,USA,$18103.81,done,invalid-date,Payment pending
+741,Maria Roberts,mroberts@email.com,9378307592,INDIANAPOLIS,USA,1966.01 ,done,08/21/2024,Approved
+742,pHYLLIS mORRIS,phyllis@,+91 9402270717,Milwaukee,USA,$41940.36,failed,2024.06.21,
+743,Avery Hughes,avery.hughes@gmail.com,+1-331-720-4187,Miami,USA,0.00,active,01/28/2024,Payment pending
+744,Phyllis Collins,,(170) 643-3539,Raleigh,USA,135.92 USD,active,07-04-2024,⏳ Pending
+745,Owen Phillips,owen80@email.com,,Oklahoma City,USA,$4266.18,failed,invalid-date,Comment C
+746,Arthur Phillips,arthur.phillips@phillips.com,,Portland,USA,invalid_amount,Done,"Apr 26, 2024",Payment pending
+747,Gregory Scott,gregory.scott@gmail.com,+1-465-793-3598,Charlotte,USA,3276.91 ,failed,2024.01.30,Approved
+748,jULIE cOOPER,juliec@company.org,,long beach,USA,41620,Failed,24/01/2024,Need follow-up
+749,Charles Davis,charles.davis@davis.com,+1-759-336-8483,EL PASO,USA,2068.28 ,Done,02/04/2024,Payment pending
+750,dANIEL tHOMAS,danielt@company.org,5231665002,Kansas City,USA,invalid_amount,Done,"Feb 15, 2024",Payment pending
+751,jOSEPH cOX,joseph67@email.com,336 201 3069,tulsa,USA,19661.41 ,Done,02-08-2024,Need follow-up
+752,Paula Rodriguez,paular@company.org,1263813981,san francisco,USA,$40496.72,,07/01/2024,On hold
+753,jOHNNY pORTER,jporter@email.com,385.870.2025,colorado springs,USA,0,completed,invalid-date,Rejected
+754,Sophia Taylor,sophia.taylor@gmail.com,593-791-8844,OAKLAND,USA,12259.15,PENDING,26-05-2024,Urgent
+755,Mildred Campbell,mildredc@company.org,822.718.3258,Kansas City,USA,38526.8,Done,29/07/2024,⏳ Pending
+756,Kevin Turner,kevint@company.org,7597996327,los angeles,USA,0,pending,,Low priority
+757,aNNIE tAYLOR,annie.taylor@email.com,7583090712,Long Beach,USA,42493.82,Failed,,✅ Done
+758,Owen Ross,owenr@company.org,+1-192-942-4857,Nashville,USA,invalid_amount,completed,,⏳ Pending
+759,hANNAH sTEWART,hannah.stewart@email.com,+1-949-583-3273,Kansas City,USA,1048.29,done,01-08-2024,Rejected
+760,Owen Ross,owenr@company.org,+1-192-942-4857,Nashville,USA,invalid_amount,completed,,⏳ Pending
+761,Joseph Green,joseph@,+1-983-703-1916,Minneapolis,USA,$27332.68,Failed,2024.06.23,Approved
+762,TODD price,,+91 9821155204,St. Louis,USA,25996.3 USD,Failed,"Aug 22, 2024",    
+763,VICTOR NELSON,victor.nelson,,Arlington,USA,N/A,Done,2024-02-04,Completed successfully
+764,James Baker,jbaker@email.com,+1-146-265-9750,colorado springs,USA,34951.62 USD,PENDING,"Jul 04, 2024",Rejected
+765,mARTHA dIAZ,martha.diaz@diaz.com,+1-252-261-5483,dallas,USA,33789,Pending,22/02/2024,Awaiting approval
+766,Larry Scott,larry.scott@email.com,+1-526-798-9870,San Jose,USA,$9534.13,pending,2024.08.11,Low priority
+767,Carl Edwards,carle@company.org,+91 9208004185,Dallas,USA,8898.56 USD,pending,14/01/2024,Invalid card
+768,Carl Carter,carl.carter@carter.com,(157) 372-7429,PHOENIX,USA,19140.71 ,pending,2024.02.01,❌ Failed
+769,gary jackson,garyj@company.org,+1-249-959-2016,Louisville,USA,17998.25,Failed,2024.01.27,Priority
+770,Susan Reed,susan76@email.com,+91 9448579110,chicago,USA,invalid_amount,active,,✅ Done
+771,Raymond Walker,raymond.walker@email.com,573-479-4161,raleigh,USA,14128.61 ,completed,02/19/2024,✅ Done
+772,Emily Anderson,emily.anderson@,+1-950-268-5210,Jacksonville,USA,invalid_amount,completed,07/24/2024,⏳ Pending
+773,Joseph Cox,joseph67@email.com,336 201 3069,tulsa,USA,19661.41 ,Done,02-08-2024,Need follow-up
+774,Joshua Hill,joshua9@email.com,,Metro City,USA,0.00,failed,2024-07-17,❌ Failed
+775,Charles Anderson,,+91 9235048971,baltimore,USA,5159,Failed,02/05/2024,Priority
+776,Nina Park,nina.park@park.com,382-331-7628,Baltimore,USA,10364.7 USD,done,"Mar 29, 2024",❌ Failed
+777,rICHARD gREEN,richard.green@,,Tulsa,USA,11094.78 ,Done,05/21/2024,Escalated
+778,Linda Taylor,linda.taylor@,+1-608-192-4900,cleveland,USA,$41633.47,failed,2024.07.25,Payment pending
+779,sHARON rODRIGUEZ,sharon.rodriguez@,195-593-3135,CLEVELAND,USA,27669,completed,2024-08-11,Chargeback
+780,JOSHUA lopez,joshua.lopez@email.com,,Metro City,USA,14069,active,08-03-2024,On hold
+781,donna THOMAS,donnat@company.org,684-509-4562,pittsburgh,USA,24178.41 ,Failed,07/30/2024,Urgent
+782,Daniel Sanchez,daniel.sanchez@,+91 9539528648,Portland,USA,48827.71 USD,active,27/04/2024,⚠️ Urgent
+783,lori WALKER,,(566) 867-6901,chicago,USA,$18491.61,failed,07/28/2024,Need follow-up
+784,bRUCE cOOK,bruce.cook,,minneapolis,USA,17545.25,done,"Aug 10, 2024",Invalid card
+785,DONNA thomas,donnat@company.org,684-509-4562,pittsburgh,USA,24178.41 ,Failed,07/30/2024,Urgent
+786,Katherine Bailey,katherine.bailey@gmail.com,+1-291-661-5306,Denver,USA,$9277.29,failed,,Priority
+787,jOSE pARKER,jose@,,Oakland,USA,0.00,pending,"Apr 09, 2024",✅ Done
+788,mark GREEN,mark.green,448-313-9644,Tulsa,USA,invalid_amount,Failed,16-06-2024,Chargeback
+789,Denise Johnson,denise.johnson@johnson.com,748.544.6316,new york,USA,7941,failed,2024.07.21,✅ Done
+790,Marie Campbell,marie.campbell@,(158) 343-9308,Jacksonville,USA,$9850.82,done,2024.06.12,⚠️ Urgent
+791,bENJAMIN nELSON,,,kansas city,USA,8280,Pending,2024-01-16,Awaiting approval
+792,Daniel Howard,dhoward@email.com,,Virginia Beach,USA,14782.36,failed,2024.06.26,On hold
+793,CAROLYN EVANS,,989-751-3721,San Antonio,USA,17173.38,,invalid-date,
+794,bENJAMIN wATSON,benjamin.watson@watson.com,803.529.7148,Detroit,USA,0,pending,19-08-2024,Urgent
+795,Brenda Adams,brenda.adams@,2694684834,Washington,USA,25070,completed,2024.01.28,Escalated
+796,eLLA sTEWART,ella.stewart@,761-786-7937,Tulsa,USA,0,Failed,2024.02.19,Delivered
+797,Phyllis Morris,phyllis@,+91 9402270717,Milwaukee,USA,$41940.36,failed,2024.06.21,
+798,Charles Bennett,charles.bennett@email.com,+1-569-758-1510,Houston,USA,invalid_amount,Pending,invalid-date,Comment A
+799,Bruce Evans,bruce34@email.com,+1-110-100-9574,JACKSONVILLE,USA,26801.43 USD,Failed,invalid-date,Delivered
+800,kATHLEEN hARRIS,kharris@email.com,(151) 789-7436,Raleigh,USA,0.00,Done,,Need follow-up
+801,rICHARD tAYLOR,richard.taylor@,123.700.8856,BOSTON,USA,0.00,Failed,,Payment pending
+802,nANCY bAKER,nancy.baker@,,New York,USA,$35875.19,completed,2024-01-16,⏳ Pending
+803,GLORIA chen,gloria.chen,(557) 651-8935,Portland,USA,46649.33 USD,done,2024.06.27,⏳ Pending
+804,mAYA pORTER,,+1-202-952-4180,EL PASO,USA,invalid_amount,active,"Feb 02, 2024",Delivered
+805,Sara Carter,scarter@email.com,+91 9652162382,Raleigh,USA,N/A,Pending,03-04-2024,Low priority
+806,Keith Miller,keithm@company.org,,el paso,USA,22747.52,done,03/13/2024,
+807,Joseph Cox,joseph67@email.com,336 201 3069,tulsa,USA,19661.41 ,Done,02-08-2024,Need follow-up
+808,Ashley Murphy,ashley.murphy@gmail.com,+91 9427499187,boston,USA,41227.13 ,Pending,2024.06.18,
+809,Craig Baker,craig.baker@gmail.com,521.674.8161,Baltimore,USA,18980.07 ,Done,,⏳ Pending
+810,Roger Martin,rogerm@company.org,+91 9717112652,Jacksonville,USA,0,Pending,08/15/2024,Invalid card
+811,JOSE COLLINS,josec@company.org,123.185.9821,Raleigh,USA,9803.06 USD,completed,2024-06-03,Awaiting approval
+812,todd PRICE,,+91 9821155204,St. Louis,USA,25996.3 USD,Failed,"Aug 22, 2024",    
+813,rOGER wOOD,roger80@email.com,+1-286-279-3514,FORT WORTH,USA,8388,Failed,07/03/2024,✅ Done
+814,DEBORAH bailey,dbailey@email.com,397-406-8915,EL PASO,USA,10951.41 USD,Done,2024-08-25,Urgent
+815,aSHLEY pHILLIPS,ashley50@email.com,210-911-1346,san jose,USA,38392.51,done,14/01/2024,Low priority
+816,Charles Davis,charles.davis@davis.com,+1-759-336-8483,EL PASO,USA,2068.28 ,Done,02/04/2024,Payment pending
+817,Sophia Cooper,,,Long Beach,USA,28156.55 USD,PENDING,2024-05-09,Note 51
+818,nANCY kING,nancy.king@,+1-529-511-5986,Pittsburgh,USA,14061.06 ,active,05-06-2024,    
+819,samantha DIAZ,,,San Antonio,USA,3048,Failed,2024-08-08,Low priority
+820,kATHERINE eDWARDS,katherine@,456-460-8501,metro city,USA,38777,Pending,21-06-2024,Delivered
+821,Ashley Carter,ashley.carter@,4536110214,new york,USA,$38962.51,failed,28-03-2024,Rejected
+822,Virginia Porter,virginia.porter,831.162.9655,Los Angeles,USA,$44654.57,failed,invalid-date,     
+823,Angela Perry,angelap@company.org,+91 9747279721,Oakland,USA,25678,completed,05/26/2024,In progress
+824,Jordan Hughes,jordan.hughes@email.com,(251) 156-6718,chicago,USA,invalid_amount,,"Aug 02, 2024",Payment pending
+825,Kelly Taylor,kelly.taylor@gmail.com,378 636 2046,Washington,USA,22814.37 USD,completed,invalid-date,Completed successfully
+826,DANIEL PATTERSON,daniel.patterson@,(502) 523-6299,raleigh,USA,46803,done,invalid-date,✅ Done
+827,mARGARET rIVERA,margaret.rivera,+91 9598509918,DENVER,USA,23285.7 ,active,23/05/2024,❌ Failed
+828,Andrea Murphy,andrea6@email.com,,San Jose,USA,12789.04,done,02/18/2024,Refund requested
+829,Ashley Phillips,ashley50@email.com,210-911-1346,san jose,USA,38392.51,done,14/01/2024,Low priority
+830,Albert Chen,albertc@company.org,1460266142,PORTLAND,USA,5156.76,Failed,02/20/2024,Low priority
+831,joyce sanchez,joyce.sanchez@,906.801.2326,Metro City,USA,44314,completed,2024-08-15,Missing documentation
+832,Emily Morgan,emily31@email.com,+1-964-545-7721,Detroit,USA,20680.68 ,Done,14-06-2024,Chargeback
+833,Jamie Campbell,jamiec@company.org,692-126-6111,Colorado Springs,USA,invalid_amount,done,2024.01.20,⚠️ Urgent
+834,Layla Adams,,+1-742-524-7146,raleigh,USA,25829.11 USD,Done,26/06/2024,Note 59
+835,Judy Roberts,judy78@email.com,9939982945,long beach,USA,$48388.06,failed,02/03/2024,    
+836,Tammy Cox,tammy@,647-106-2036,KANSAS CITY,USA,$46409.58,Pending,"Mar 15, 2024",⏳ Pending
+837,Sandra Adams,,9459116455,san francisco,USA,5558.36 USD,pending,"May 25, 2024",Completed successfully
+838,Patrick Flores,patrick.flores@gmail.com,924.863.9737,Cleveland,USA,invalid_amount,PENDING,,Payment pending
+839,raymond carter,raymond.carter@gmail.com,648-841-4120,Houston,USA,43693.66,done,2024.07.24,Delivered
+840,Margaret Perry,margaret77@email.com,253 783 5940,Metro City,USA,$45820.09,completed,"Aug 26, 2024",Awaiting approval
+841,james JENKINS,jjenkins@email.com,(193) 277-9992,Fort Worth,USA,21369.37,Failed,20-03-2024,Low priority
+842,gregory CAMPBELL,gregoryc@company.org,+91 9689785833,Denver,USA,32467.41,,04/04/2024,Invalid card
+843,eMILY tHOMPSON,emily.thompson@email.com,773 601 9615,Metro City,USA,,pending,2024.08.26,Missing documentation
+844,lUCAS jACKSON,lucasj@company.org,7238939734,Sacramento,USA,$18278.04,pending,30/07/2024,Rejected
+845,Ryan Baker,ryan.baker@email.com,1676220116,Boston,USA,29345.4 USD,active,01/04/2024,❌ Failed
+846,olivia PARKER,olivia89@email.com,414.228.4438,San Jose,USA,1038.44,Failed,,Urgent
+847,JOSEPH POWELL,joseph@,(395) 993-3056,san jose,USA,0.00,failed,02/04/2024,Missing documentation
+848,tom richardson,tom.richardson@email.com,452 817 2044,New Orleans,USA,1683.57 USD,failed,16-02-2024,On hold
+849,Sharon Nelson,,6581875190,memphis,USA,45536.1 ,Failed,2024-02-26,Missing documentation
+850,Sofia Adams,sofia.adams,(736) 312-5627,Louisville,USA,N/A,PENDING,invalid-date,Delivered
+851,Kevin Lopez,kevinl@company.org,(918) 678-8243,Memphis,USA,,Done,,On hold
+852,Craig Patterson,craig.patterson@,+91 9482897882,AUSTIN,USA,25118.23 USD,pending,04/25/2024,Rejected
+853,Rose Cox,rose.cox@gmail.com,587 774 2645,Pittsburgh,USA,26050.72 ,,2024-07-19,Delivered
+854,Stephanie Diaz,stephanie.diaz@gmail.com,751 350 1756,KANSAS CITY,USA,$39500.43,completed,2024-03-04,Rejected
+855,Steven Watson,steven.watson@email.com,887 704 4485,Chicago,USA,32730.02 USD,PENDING,,Awaiting approval
+856,Janet Williams,janet.williams@,+91 9900942933,Phoenix,USA,6960.83 USD,done,18-01-2024,Missing documentation
+857,Avery Hughes,avery.hughes@gmail.com,+1-331-720-4187,Miami,USA,0.00,active,01/28/2024,Payment pending
+858,Virginia Porter,virginia.porter,831.162.9655,Los Angeles,USA,$44654.57,failed,invalid-date,     
+859,Alice Sanders,alice.sanders@,656 137 6890,Louisville,USA,38470.81,completed,2024-02-12,⏳ Pending
+860,ANNA cook,anna.cook,6959096557,oakland,USA,,failed,2024-07-14,❌ Failed
+861,eMILY rOBERTS,emily@,353.571.6671,Austin,USA,40492.96,failed,2024-06-06,Payment pending
+862,JACOB WOOD,jwood@email.com,,oakland,USA,24304,Pending,,Note 15
+863,PENELOPE NELSON,,269 730 3281,Milwaukee,USA,23091,active,12-03-2024,Delivered
+864,AVA collins,ava.collins@collins.com,(729) 544-8035,Baltimore,USA,26735.75,completed,2024-08-31,
+865,mILDRED cAMPBELL,mildredc@company.org,822.718.3258,Kansas City,USA,38526.8,Done,29/07/2024,⏳ Pending
+866,Shirley Carter,shirleyc@company.org,288 872 9813,Oakland,USA,23204.96 ,pending,,Awaiting approval
+867,ANNA reed,anna.reed@,685-491-1414,Sacramento,USA,N/A,done,2024.03.17,⏳ Pending
+868,joan hill,,,SACRAMENTO,USA,invalid_amount,pending,,Chargeback
+869,Benjamin Lee,,,LONG BEACH,USA,691.36 USD,active,"Jul 03, 2024",Rejected
+870,jAMES bAKER,jbaker@email.com,+1-146-265-9750,colorado springs,USA,34951.62 USD,PENDING,"Jul 04, 2024",Rejected
+871,Keith Perez,keith.perez@gmail.com,7239547458,seattle,USA,,PENDING,28-01-2024,Low priority
+872,Gary Martinez,gmartinez@email.com,184-374-3526,Las Vegas,USA,$18098.94,Pending,"Jan 02, 2024",Payment pending
+873,Benjamin Wright,bwright@email.com,528 662 9144,New Orleans,USA,4272.52 USD,failed,2024.05.14,On hold
+874,Keith Wilson,keith.wilson@gmail.com,+1-483-410-5816,minneapolis,USA,0.00,pending,"Aug 27, 2024",❌ Failed
+875,Linda Johnson,linda.johnson@,622-535-7766,San Diego,USA,$12817.52,Pending,2024-07-15,Completed successfully
+876,CHARLES MARTIN,,+91 9172591127,LAS VEGAS,USA,7351.89 ,,04/21/2024,On hold
+877,Craig Park,craig.park@email.com,858.145.7590,Raleigh,USA,0,done,27/07/2024,Chargeback
+878,Carl Edwards,carle@company.org,+91 9208004185,Dallas,USA,8898.56 USD,pending,14/01/2024,Invalid card
+879,Nina Richardson,nina99@email.com,+1-143-394-2294,Portland,USA,N/A,active,"Mar 10, 2024",❌ Failed
+880,aMELIA jENKINS,amelia.jenkins@gmail.com,441 428 2713,Fort Worth,USA,invalid_amount,failed,2024-07-27,Invalid card
+881,NINA ward,ninaw@company.org,,WICHITA,USA,18851.04 ,pending,"Apr 14, 2024",Missing documentation
+882,Peter Bennett,peter3@email.com,+1-843-296-8688,Portland,USA,invalid_amount,completed,invalid-date,Low priority
+883,iSABELLA yOUNG,,(166) 702-3101,sacramento,USA,15039,active,"Jul 05, 2024",✅ Done
+884,MEGHAN LOPEZ,meghanl@company.org,716.692.3644,new york,USA,invalid_amount,failed,04/11/2024,Completed successfully
+885,Randy Parker,randy.parker@email.com,938 635 7858,New Orleans,USA,0.00,Done,,Note 92
+886,jerry JENKINS,jerry@,6580386377,Omaha,USA,49469.53,Failed,11-02-2024,
+887,Daniel Harris,daniel.harris@,+91 9643111853,DETROIT,USA,40358.06 ,done,2024.01.15,❌ Failed
+888,Mildred Miller,mildred.miller@miller.com,,Milwaukee,USA,25289.26 USD,active,2024-03-28,Payment pending
+889,Mildred Campbell,mildredc@company.org,822.718.3258,Kansas City,USA,38526.8,Done,29/07/2024,⏳ Pending
+890,JANET CARTER,janet.carter@carter.com,+91 9515360022,Omaha,USA,12595.43 ,Pending,2024.05.01,Rejected
+891,Kevin Scott,kscott@email.com,+1-661-594-3315,LOUISVILLE,USA,invalid_amount,active,"Jan 12, 2024",Refund requested
+892,sANDRA dAVIS,,(275) 774-6531,FORT WORTH,USA,2368.54,,2024.03.08,Comment C
+893,daniel cox,,(768) 863-7150,Cincinnati,USA,23237.32 ,failed,invalid-date,Payment pending
+894,James Diaz,james.diaz@gmail.com,+91 9074575788,oakland,USA,invalid_amount,Done,11/03/2024,Need follow-up
+895,raymond EDWARDS,raymond.edwards@email.com,655-853-6544,orlando,USA,38007.62 USD,Failed,27-07-2024,Awaiting approval
+896,SAMANTHA diaz,,,San Antonio,USA,3048,Failed,2024-08-08,Low priority
+897,Owen Ross,owenr@company.org,+1-192-942-4857,Nashville,USA,invalid_amount,completed,,⏳ Pending
+898,paul rivera,paul.rivera,270 523 9078,Las Vegas,USA,43216.13 ,done,invalid-date,
+899,MARILYN PHILLIPS,marilyn.phillips@phillips.com,(345) 277-2229,fort worth,USA,invalid_amount,,"Apr 30, 2024",✅ Done
+900,Ryan Johnson,ryan.johnson@gmail.com,,Orlando,USA,37990.07,done,01/01/2024,Escalated
+901,pamela BROWN,pamela.brown@brown.com,787-523-7939,Oklahoma City,USA,invalid_amount,pending,"Jul 16, 2024",Missing documentation
+902,evelyn campbell,evelyn.campbell@,1133937440,Omaha,USA,invalid_amount,failed,,⚠️ Urgent
+903,rEBECCA nELSON,rebecca68@email.com,888 248 3589,detroit,USA,invalid_amount,Pending,17/02/2024,⏳ Pending
+904,jOSHUA hILL,joshua9@email.com,,Metro City,USA,0.00,failed,2024-07-17,❌ Failed
+905,JANET CARTER,janet.carter@carter.com,+91 9515360022,Omaha,USA,12595.43 ,Pending,2024.05.01,Rejected
+906,ERIC anderson,eric.anderson@anderson.com,+1-932-176-1357,phoenix,USA,6526.7 ,completed,2024-02-01,Note 60
+907,Craig Baker,craig.baker@gmail.com,521.674.8161,Baltimore,USA,18980.07 ,Done,,⏳ Pending
+908,Penelope Rodriguez,penelope.rodriguez@email.com,(631) 312-6325,Long Beach,USA,45615.0 USD,completed,19/05/2024,Comment C
+909,nICHOLAS jACKSON,njackson@email.com,1368570209,sacramento,USA,0,pending,03/28/2024,
+910,William Baker,william94@email.com,,minneapolis,USA,2394.02 USD,Done,16/06/2024,⏳ Pending
+911,Albert Chen,albertc@company.org,1460266142,PORTLAND,USA,5156.76,Failed,02/20/2024,Low priority
+912,lillian NELSON,lillian18@email.com,492.810.3503,Orlando,USA,30634,failed,2024.01.16,✅ Done
+913,Ryan Anderson,ryan.anderson,993-112-5658,Oakland,USA,$47059.07,Failed,01/30/2024,Note 52
+914,Denise Miller,denise.miller@email.com,344 313 2228,Austin,USA,845.59 ,Done,05/20/2024,In progress
+915,mATTHEW cLARK,matthew72@email.com,+1-199-582-3096,Sacramento,USA,invalid_amount,completed,06/16/2024,❌ Failed
+916,Margaret Rivera,margaret.rivera,+91 9598509918,DENVER,USA,23285.7 ,active,23/05/2024,❌ Failed
+917,William Edwards,william.edwards@,290-303-9202,Miami,USA,0,completed,,On hold
+918,lisa WOOD,lisa.wood@gmail.com,+1-221-663-2377,PORTLAND,USA,25445.55 USD,pending,"Apr 22, 2024", 
+919,Sharon Nelson,,6581875190,memphis,USA,45536.1 ,Failed,2024-02-26,Missing documentation
+920,mILDRED cAMPBELL,mildredc@company.org,822.718.3258,Kansas City,USA,38526.8,Done,29/07/2024,⏳ Pending
+921,lillian COLLINS,,647.856.1611,Charlotte,USA,19910.03 ,Failed,"Feb 17, 2024",Note 5
+922,Mildred Jackson,mjackson@email.com,407 381 1998,Arlington,USA,invalid_amount,failed,invalid-date,Rejected
+923,Logan Edwards,logane@company.org,,Boston,USA,0.00,,2024-03-25,Comment A
+924,sophia jackson,sophia@,(780) 784-2402,WICHITA,USA,33348,active,2024-05-21, 
+925,Nicholas Jackson,njackson@email.com,1368570209,sacramento,USA,0,pending,03/28/2024,
+926,Brian Bailey,brian@,799-777-9835,San Jose,USA,25859,active,2024.02.02,Missing documentation
+927,Judy Roberts,judy78@email.com,9939982945,long beach,USA,$48388.06,failed,02/03/2024,    
+928,Christopher Campbell,christopher.campbell@gmail.com,198-271-9814,new orleans,USA,N/A,failed,08/01/2024,    
+929,pATRICIA hILL,patricia.hill,247-653-8065,INDIANAPOLIS,USA,invalid_amount,Done,2024-01-27,❌ Failed
+930,lAURA pARK,laura.park,742-946-5934,Portland,USA,49331.52,Pending,07/06/2024,Chargeback
+931,Betty Anderson,banderson@email.com,(536) 118-4270,San Antonio,USA,$35037.93,done,26/02/2024,Rejected
+932,Roy Evans,roy.evans@gmail.com,(178) 622-2868,Wichita,USA,$36396.22,PENDING,03/01/2024,Completed successfully
+933,JOSEPH POWELL,joseph@,(395) 993-3056,san jose,USA,0.00,failed,02/04/2024,Missing documentation
+934,Maya Porter,,+1-202-952-4180,EL PASO,USA,invalid_amount,active,"Feb 02, 2024",Delivered
+935,Daniel Thomas,danielt@company.org,5231665002,Kansas City,USA,invalid_amount,Done,"Feb 15, 2024",Payment pending
+936,robert COLLINS,robertc@company.org,+1-593-304-2506,Portland,USA,invalid_amount,Failed,,Refund requested
+937,Joshua Bailey,joshua.bailey@gmail.com,(599) 317-6813,Austin,USA,invalid_amount,Done,2024-05-22,Chargeback
+938,rOSE gARCIA,rose69@email.com,(775) 586-3705,Washington,USA,49597,done,"Jul 01, 2024",Missing documentation
+939,Logan Adams,,706-444-5478,Phoenix,USA,0,Pending,"Jun 15, 2024",⚠️ Urgent
+940,Eric Wright,eric65@email.com,656 649 7609,San Antonio,USA,$18103.81,done,invalid-date,Payment pending
+941,Sharon Nelson,sharon.nelson@nelson.com,261.611.2497,St. Louis,USA,17840.33,PENDING,06/28/2024,In progress
+942,Sofia Adams,sofia60@email.com,,Dallas,USA,N/A,Pending,,In progress
+943,wILLIAM sANDERS,william.sanders@,,AUSTIN,USA,N/A,Pending,"May 23, 2024",Payment pending
+944,Douglas Chen,dchen@email.com,2340426053,San Diego,USA,41209.81,Done,"Aug 30, 2024",Comment C
+945,Susan Perez,susan.perez@email.com,+1-306-144-4268,Chicago,USA,27197.23 ,Done,2024.01.10, 
+946,fRANK hOWARD,frank.howard@,+1-963-818-9975,Detroit,USA,N/A,,"Jul 01, 2024",✅ Done
+947,Jack Lee,jack.lee@,3877685081,Atlanta,USA,45800.6 ,pending,"Mar 14, 2024",Rejected
+948,Steven Parker,steven.parker@gmail.com,+1-151-619-4648,Arlington,USA,23008.82,,04/24/2024,Payment pending
+949,Maya Porter,,+1-202-952-4180,EL PASO,USA,invalid_amount,active,"Feb 02, 2024",Delivered
+950,Maria Hill,maria.hill@hill.com,584.498.6113,detroit,USA,invalid_amount,active,05/13/2024,Refund requested
+951,eARL hOWARD,earl.howard@email.com,190 873 3303,Metro City,USA,24552,PENDING,"Jun 07, 2024",Priority
+952,George Morris,george.morris,,MIAMI,USA,0,done,03/05/2024,On hold
+953,mark reed,mark@,+1-776-388-5872,denver,USA,36122,Failed,2024-02-09,Need follow-up
+954,Nancy Young,nancy.young,1173601852,KANSAS CITY,USA,,done,12/05/2024,Urgent
+955,Sofia Adams,sofia60@email.com,,Dallas,USA,N/A,Pending,,In progress
+956,Gary Parker,gary.parker@gmail.com,(672) 142-3938,washington,USA,$43907.05,PENDING,23/01/2024,Awaiting approval
+957,Doris Lopez,doris.lopez@lopez.com,284-849-2775,BALTIMORE,USA,15932.51,,2024.05.04,Payment pending
+958,bETTY lEE,betty67@email.com,+1-268-265-6286,Orlando,USA,$42312.09,Done,"Feb 20, 2024",Comment C
+959,Joshua Hill,joshua9@email.com,,Metro City,USA,0.00,failed,2024-07-17,❌ Failed
+960,Denise Wilson,dwilson@email.com,+1-278-324-5292,pittsburgh,USA,N/A,done,06-01-2024,⚠️ Urgent
+961,tAMMY mORRIS,tammy.morris@,759-672-2395,Columbus,USA,34293,done,invalid-date,⚠️ Urgent
+962,Sandra Watson,sandraw@company.org,647-859-7403,fort worth,USA,invalid_amount,Done,invalid-date,✅ Done
+963,wayne adams,,9941564880,Raleigh,USA,3181.73,active,2024.08.19,Completed successfully
+964,Jonathan Johnson,jonathan.johnson@gmail.com,+91 9798649166,Phoenix,USA,12832.68 USD,done,,Completed successfully
+965,Rose Cox,rose.cox@gmail.com,587 774 2645,Pittsburgh,USA,26050.72 ,,2024-07-19,Delivered
+966,Evelyn Wood,ewood@email.com,,St. Louis,USA,invalid_amount,pending,02/06/2024,Invalid card
+967,sOPHIA tAYLOR,sophia.taylor@gmail.com,593-791-8844,OAKLAND,USA,12259.15,PENDING,26-05-2024,Urgent
+968,Cynthia Nelson,cynthia.nelson@,294 636 9151,Cincinnati,USA,32081.11 USD,Pending,01/25/2024,Urgent
+969,pETER bENNETT,peter3@email.com,+1-843-296-8688,Portland,USA,invalid_amount,completed,invalid-date,Low priority
+970,lILLIAN rIVERA,lillian.rivera@gmail.com,+91 9104544138,New Orleans,USA,42833,Done,"Mar 26, 2024",   
+971,Harry King,harry.king@king.com,+1-727-154-6628,New Orleans,USA,28740.87 USD,completed,17/04/2024,Urgent
+972,Chris Miller,chris.miller@email.com,,WICHITA,USA,29799.24,Pending,2024.05.31,Invalid card
+973,Madison Rodriguez,madisonr@company.org,+1-764-860-9715,AUSTIN,USA,N/A,Done,invalid-date,✅ Done
+974,Cynthia Nelson,cynthia.nelson@,294 636 9151,Cincinnati,USA,32081.11 USD,Pending,01/25/2024,Urgent
+975,HAROLD anderson,harold60@email.com,+91 9165037749,Detroit,USA,33128.32 ,Failed,21/07/2024,Rejected
+976,Amelia Jenkins,amelia.jenkins@gmail.com,441 428 2713,Fort Worth,USA,invalid_amount,failed,2024-07-27,Invalid card
+977,sOFIA aDAMS,sofia.adams,(736) 312-5627,Louisville,USA,N/A,PENDING,invalid-date,Delivered
+978,Keith Perez,keith.perez@gmail.com,7239547458,seattle,USA,,PENDING,28-01-2024,Low priority
+979,lillian COLLINS,,647.856.1611,Charlotte,USA,19910.03 ,Failed,"Feb 17, 2024",Note 5
+980,cAROL wILSON,cwilson@email.com,+1-812-499-2749,Kansas City,USA,invalid_amount,done,2024-02-05,Chargeback
+981,dENISE mILLER,denise.miller@email.com,344 313 2228,Austin,USA,845.59 ,Done,05/20/2024,In progress
+982,Kevin Turner,kevint@company.org,7597996327,los angeles,USA,0,pending,,Low priority
+983,TODD thompson,todd@,(806) 554-6759,raleigh,USA,28604,Done,2024-06-12,On hold
+984,joyce garcia,joyce.garcia@gmail.com,(549) 349-1666,san jose,USA,38905.32 USD,pending,invalid-date,Completed successfully
+985,jOSEPH cOX,joseph67@email.com,336 201 3069,tulsa,USA,19661.41 ,Done,02-08-2024,Need follow-up
+986,gloria CHEN,gloria.chen,(557) 651-8935,Portland,USA,46649.33 USD,done,2024.06.27,⏳ Pending
+987,OLIVIA parker,olivia89@email.com,414.228.4438,San Jose,USA,1038.44,Failed,,Urgent
+988,jamie BROOKS,jamie.brooks,215 346 9185,Kansas City,USA,$46702.83,PENDING,,⏳ Pending
+989,Kathleen Scott,kathleen.scott@email.com,(526) 178-5033,CINCINNATI,USA,14285.63,Pending,10/04/2024,Awaiting approval
+990,layla morgan,layla.morgan,8622566062,MINNEAPOLIS,USA,42105.47,PENDING,2024.08.16,❌ Failed
+991,ANTHONY EDWARDS,anthony.edwards@,+91 9047285340,New York,USA,N/A,pending,,Low priority
+992,JAMES phillips,james.phillips@email.com,818.764.3138,new york,USA,$41054.89,Pending,26-04-2024,Payment pending
+993,Joseph Cox,joseph67@email.com,336 201 3069,tulsa,USA,19661.41 ,Done,02-08-2024,Need follow-up
+994,eMMA sTEWART,emma.stewart,(294) 403-4566,Houston,USA,2602.1,Failed,08-05-2024,Completed successfully
+995,Margaret Phillips,mphillips@email.com,+1-263-906-2771,Las Vegas,USA,0.00,completed,2024.03.19,Priority
+996,alan PHILLIPS,alan.phillips@phillips.com,,Fort Worth,USA,$3906.87,completed,31/01/2024,Awaiting approval
+997,Jonathan Johnson,jonathan.johnson@gmail.com,+91 9798649166,Phoenix,USA,12832.68 USD,done,,Completed successfully
+998,rOGER cARTER,rcarter@email.com,+1-906-910-4241,omaha,USA,invalid_amount,PENDING,"Aug 20, 2024",Completed successfully
+999,bRENDA bAKER,brenda.baker@baker.com,(387) 960-1510,Memphis,USA,39794,failed,02/17/2024,✅ Done
+1000,brian flores,brian.flores,340.853.4965,Washington,USA,30967.99 ,PENDING,07/18/2024,Comment A
