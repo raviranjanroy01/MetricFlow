@@ -30,14 +30,12 @@ class Settings:
         jwt_secret = os.getenv('JWT_SECRET') or ('' if is_production else secrets.token_urlsafe(48))
         if not jwt_secret:
             raise RuntimeError('JWT_SECRET must be set when NODE_ENV is production.')
-        database_url = os.getenv('DATABASE_URL')
-        if not database_url:
-            raise RuntimeError('DATABASE_URL must be set.')
+        database_url = os.getenv('DATABASE_URL', 'sqlite:///./metricflow.db')
 
         return cls(
             port=_positive_integer(os.getenv('PORT'), 4000),
             jwt_secret=jwt_secret,
             token_expires_in_seconds=_positive_integer(os.getenv('JWT_EXPIRES_IN_SECONDS'), 86_400),
             database_url=database_url,
-            allowed_origin=os.getenv('ALLOWED_ORIGIN', '*'),
+            allowed_origin=os.getenv('ALLOWED_ORIGIN', 'http://localhost:3000'),
         )
