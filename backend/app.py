@@ -1,15 +1,15 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, Response, status
 from fastapi.middleware.cors import CORSMiddleware
 
 from fastapi import Depends
-from sqlalchemy.exc import IntegrityError
+from sqlalchemy.exc import IntegrityError, SQLAlchemyError
 from sqlalchemy.orm import Session
 
 import csv
 import io
 
-from database import engine
-from database import get_db
+from database import DATABASE_BACKEND, check_database_connection, engine, get_db
+from config import settings
 from models import GoogleIdentity, User, Report
 from models import Base
 
@@ -33,19 +33,44 @@ from google_auth import (
 )
 
 
+def initialize_database() -> None:
+    try:
+        Base.metadata.create_all(bind=engine)
+    except SQLAlchemyError:
+        database_label = "PostgreSQL" if DATABASE_BACKEND == "postgresql" else "SQLite"
+        raise RuntimeError(
+            f"Could not connect to the configured {database_label} database. "
+            "Check backend/.env and ensure the database service and database are available."
+        ) from None
+
+
 app = FastAPI()
 security = HTTPBearer(auto_error=False)
-
-Base.metadata.create_all(bind=engine)
+initialize_database()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
-    allow_origin_regex=r"^http://(localhost|127\.0\.0\.1):\d+$",
+    allow_origins=settings.cors_origin_list,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"]
 )
+
+
+@app.get("/health")
+def health(response: Response) -> dict[str, object]:
+    try:
+        connected = check_database_connection()
+    except SQLAlchemyError:
+        connected = False
+        response.status_code = status.HTTP_503_SERVICE_UNAVAILABLE
+    return {
+        "status": "ok" if connected else "degraded",
+        "database": {
+            "type": DATABASE_BACKEND,
+            "connected": connected,
+        },
+    }
 
 @app.get("/")
 def root():

@@ -1,5 +1,5 @@
 export const API_BASE_URL = (
-  import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000"
+  import.meta.env.VITE_API_BASE_URL?.trim() || ""
 ).replace(/\/$/, "");
 
 export const GOOGLE_LOGIN_CONFIGURED = Boolean(
@@ -36,6 +36,9 @@ export const clearSession = () => {
 };
 
 export const apiFetch = async (path, options = {}, authenticate = false) => {
+  if (!API_BASE_URL) {
+    throw new Error("VITE_API_BASE_URL is missing from frontend/.env.");
+  }
   const headers = new Headers(options.headers || {});
   if (authenticate) {
     const token = getAuthToken();

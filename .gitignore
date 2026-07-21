@@ -19,12 +19,15 @@ dist/
 .env
 .env.*
 !.env.example
+backend/.env
+frontend/.env
 backend/.secret_key
 
 # Database files
 *.db
 *.sqlite
 *.sqlite3
+backend/data/
 
 # Node dependencies
 node_modules/
