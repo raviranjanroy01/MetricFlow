@@ -19,6 +19,7 @@ dist/
 .env
 .env.*
 !.env.example
+backend/.secret_key
 
 # Database files
 *.db
@@ -51,6 +52,7 @@ desktop.ini
 
 # Test and coverage files
 .pytest_cache/
+.playwright-cli/
 .coverage
 htmlcov/
 coverage/
