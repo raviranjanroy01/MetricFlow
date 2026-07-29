@@ -1,0 +1,3 @@
+cd "F:\projects\internship project\MetricFlow-1"
+
+git restore --source=0edb96b --staged --worktree -- .
