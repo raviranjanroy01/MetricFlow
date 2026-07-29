@@ -1,3 +1,4 @@
+
 fastapi
 uvicorn[standard]
 sqlalchemy
@@ -12,3 +13,5 @@ psycopg2-binary
 google-auth
 requests
 python-dotenv
+
+

@@ -1,0 +1,3 @@
+[ 4251613ms] [LOG] [vite] server connection lost. polling for restart... @ http://localhost:3000/@vite/client:287
+[ 4252647ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ http://localhost:3000/:0
+[ 4285381ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/node_modules/.vite/deps/chunk-W75SSKBY.js?v=7ea97a64:21577
