@@ -1,115 +1,104 @@
-# MetricFlow / Clean Metric Summary Viewer
+# MetricFlow
 
-MetricFlow uses one FastAPI/SQLAlchemy backend and one React/Vite frontend. The same source works with either SQLite or PostgreSQL; each developer selects the database only in the ignored local `backend/.env` file.
+MetricFlow is a local-first data quality and preprocessing workspace. Users can register, upload CSV datasets, configure deterministic cleaning operations, inspect a profile and preview, review an audit log, and download the cleaned dataset.
 
-## First-time installation
+## Highlights
 
-Requirements:
+- JWT-protected React workspace with registration, login, logout, profile editing, and password change
+- CSV upload with size validation and per-user report history
+- Automatic profiling: rows, columns, data types, missing values, duplicates, and unique counts
+- Configurable preprocessing: missing-value strategies, duplicate removal, and IQR outlier detection/capping/removal
+- Before/after audit log, data preview, basic statistical analysis, correlations, and rule-based insights
+- Local-first SQLite default stored outside the repository under `%LOCALAPPDATA%\MetricFlow`
+- Alembic migration setup for repeatable schema creation
+- Optional Google OAuth entry point, enabled only when Google credentials are configured
 
-- Windows PowerShell
-- Python 3.12 preferred (3.10-3.14 supported by `setup.ps1`)
-- Node.js LTS with npm
-- PostgreSQL server only when using PostgreSQL
+## Architecture
 
-From the repository root:
+```text
+React + Vite frontend
+        |
+FastAPI routes -> services -> SQLAlchemy / SQLite
+        |
+CSV originals + processed versions in local application storage
+```
+
+The backend keeps routes thin. Dataset behavior lives in `backend/services/`, API handlers in `backend/routes/`, and database models in `backend/models.py`.
+
+## Requirements
+
+- Python 3.12 (recommended; Python 3.14 is not supported by the pinned pandas version)
+- Node.js 20+ and npm
+
+## Run locally
+
+### 1. Backend
+
+From the project root:
 
 ```powershell
-.\setup.ps1
-```
-
-The script creates `backend/.venv` only when missing, installs backend and frontend dependencies, and copies each `.env.example` only when the matching `.env` does not already exist.
-
-## Shyam: SQLite
-
-Set these values in `backend/.env`:
-
-```dotenv
-DB_BACKEND=sqlite
-SQLITE_PATH=./data/metricflow.db
-BACKEND_HOST=127.0.0.1
-BACKEND_PORT=8000
-CORS_ORIGINS=http://localhost:5173,http://127.0.0.1:5173
-```
-
-Set this value in `frontend/.env`:
-
-```dotenv
-VITE_API_BASE_URL=http://127.0.0.1:8000
-```
-
-The SQLite path is resolved from the `backend` directory, independent of the terminal's working directory. Its parent directory is created automatically.
-
-## Ravi: PostgreSQL
-
-Install and start the PostgreSQL server, then create an empty database named `metricflow`. pgAdmin is a PostgreSQL management tool; opening pgAdmin does not by itself guarantee that the PostgreSQL server is running.
-
-Set Ravi's local `backend/.env`:
-
-```dotenv
-DB_BACKEND=postgresql
-POSTGRES_HOST=localhost
-POSTGRES_PORT=5432
-POSTGRES_DB=metricflow
-POSTGRES_USER=postgres
-POSTGRES_PASSWORD=your_local_postgresql_password
-BACKEND_HOST=127.0.0.1
-BACKEND_PORT=8000
-CORS_ORIGINS=http://localhost:5173,http://127.0.0.1:5173
-```
-
-Do not commit the real password. PostgreSQL configuration errors stop startup; the application never silently switches to SQLite.
-
-## Normal daily startup
-
-From the repository root:
-
-```powershell
-.\start-dev.ps1
-```
-
-The script validates environment files, database connectivity, and ports 8000/5173. It never kills an existing process. Backend and frontend open in visible PowerShell windows and can be stopped with `Ctrl+C`.
-
-Manual startup, when needed:
-
-```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r backend\requirements.txt
+Copy-Item backend\.env.example backend\.env
+alembic upgrade head
 cd backend
-.\.venv\Scripts\python.exe -m uvicorn app:app --reload --host 127.0.0.1 --port 8000
+uvicorn app:app --reload
 ```
+
+The API starts at `http://127.0.0.1:8000`.
+
+### 2. Frontend
+
+Open a second terminal:
 
 ```powershell
 cd frontend
-npm run dev -- --host 127.0.0.1 --port 5173
+npm.cmd install
+npm.cmd run dev
 ```
 
-Health endpoint:
+Open the Vite URL shown in the terminal, normally `http://localhost:5173`.
 
-```text
-GET http://127.0.0.1:8000/health
-```
+## Demo flow
 
-It reports only API status, selected database type, and connectivity. It never returns passwords, secrets, or a database URL.
+1. Register an account and sign in.
+2. Open **Upload** and choose a CSV file from `sample-data/` or `tests/`.
+3. Select missing-value, duplicate, and outlier options.
+4. Process the dataset and inspect the audit log, preview, and insights.
+5. Download the cleaned CSV or review it later in **Reports**.
 
-## Pulling Git updates
+## Database migrations
 
-Preserve or commit your source work before pulling. Local `.env` and database files are ignored and remain on each computer.
+Run migrations from the repository root because `alembic.ini` is located there:
 
 ```powershell
-git status
-git pull --ff-only origin member/ravi
-.\setup.ps1
+alembic upgrade head
 ```
 
-If `--ff-only` reports divergent history, stop and resolve it with the team instead of force-pushing.
+For a fresh local installation, this creates the SQLite schema. Existing development databases should be backed up before schema migration.
 
-## Common errors
+## Optional Google sign-in
 
-- **PostgreSQL is not reachable:** Start the PostgreSQL Windows service and confirm `POSTGRES_HOST`/`POSTGRES_PORT`. The example port is 5432; no source edit is needed.
-- **Database does not exist or credentials are wrong:** Create `metricflow` in PostgreSQL and correct only the local `backend/.env` values.
-- **Port 8000 or 5173 is occupied:** Stop the process you recognize or choose a coordinated port. `start-dev.ps1` will not terminate it.
-- **CORS preflight fails:** Ensure `frontend/.env` points at the backend and the exact frontend origin is listed in `CORS_ORIGINS`.
-- **Virtual environment/import error:** Run `.\setup.ps1`; all backend commands must use `backend\.venv\Scripts\python.exe`.
-- **Google sign-in unavailable:** Set the same Google OAuth web client ID in `GOOGLE_CLIENT_ID` (backend) and optionally `VITE_GOOGLE_CLIENT_ID` (frontend).
+Add these values to `backend/.env` after creating a Google Web OAuth client:
 
-## Data and schema notes
+```env
+GOOGLE_CLIENT_ID=your-client-id
+GOOGLE_CLIENT_SECRET=your-client-secret
+GOOGLE_REDIRECT_URI=http://localhost:8000/auth/google/callback
+```
 
-SQLite and PostgreSQL data are local and are not synchronized through Git. Git shares source code and schema/migration files only. This repository currently has no Alembic setup; SQLAlchemy safely creates missing tables with `Base.metadata.create_all()` and never calls `drop_all()`. Future model changes that alter existing columns require a reviewed migration strategy before deployment.
+Add the same redirect URI in Google Cloud Console. Without these values, the Google option is safely disabled by the backend.
+
+## Validation
+
+```powershell
+python -m unittest tests/test_preprocessing.py
+cd frontend
+npm.cmd run build
+```
+
+## Current scope
+
+MetricFlow is designed as a local demonstration project. It does not yet provide email verification, asynchronous processing for large datasets, cloud/object storage, or a packaged Windows installer.

@@ -26,7 +26,8 @@ function Register() {
       setIsError(!response.ok);
       setMessage(data.message || "Could not create your account. Please try again.");
       if (response.ok) {
-        window.localStorage.setItem("metricflowUser", JSON.stringify({ email }));
+        window.localStorage.setItem("metricflowUser", JSON.stringify(data.user));
+        window.localStorage.setItem("metricflowToken", data.access_token);
         window.setTimeout(() => navigate("/dashboard"), 500);
       }
     } catch {
@@ -49,10 +50,11 @@ function Register() {
           <label htmlFor="register-email">Email address</label>
           <input id="register-email" type="email" placeholder="you@example.com" value={email} onChange={(event) => setEmail(event.target.value)} required />
           <label htmlFor="register-password">Password</label>
-          <input id="register-password" type="password" placeholder="Create a password" minLength="6" value={password} onChange={(event) => setPassword(event.target.value)} required />
+          <input id="register-password" type="password" placeholder="Create a password" minLength="8" value={password} onChange={(event) => setPassword(event.target.value)} required />
           {message && <p className={`form-message ${isError ? "error" : "success"}`} role="status">{message}</p>}
           <button className="button button-primary auth-submit" type="submit" disabled={isSubmitting}>{isSubmitting ? "Creating account…" : "Create account →"}</button>
         </form>
+        <button className="button" type="button" onClick={() => window.location.assign(`${API_BASE_URL}/auth/google/login`)}>Continue with Google</button>
         <p className="auth-switch">Already have an account? <Link to="/login">Sign in</Link></p>
       </section>
       </main>

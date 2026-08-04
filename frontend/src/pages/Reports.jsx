@@ -235,6 +235,12 @@ function Reports() {
               <div><dt>Valid records</dt><dd>{selectedReport.valid_records.toLocaleString()}</dd></div>
               <div><dt>Duplicates removed</dt><dd>{selectedReport.duplicates.toLocaleString()}</dd></div>
               <div><dt>Quality score</dt><dd>{selectedReport.quality}%</dd></div>
+              {Object.entries(selectedReport.details || {}).map(([key, value]) => (
+                <div key={key}>
+                  <dt>{key.replaceAll("_", " ")}</dt>
+                  <dd>{Array.isArray(value) ? value.join(", ") : String(value)}</dd>
+                </div>
+              ))}
             </dl>
             <div className="report-details-actions">
               <button className="button" type="button" onClick={reuploadForProcessing}>Re-upload to reprocess</button>

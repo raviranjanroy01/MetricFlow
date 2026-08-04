@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import { API_BASE_URL } from "../utils/authFetch";
 
@@ -10,6 +10,27 @@ function Login() {
   const [isError, setIsError] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
+
+  useEffect(() => {
+    const googleToken = searchParams.get("google_token");
+    if (googleToken) {
+      const completeGoogleLogin = async () => {
+        window.localStorage.setItem("metricflowToken", googleToken);
+        const response = await fetch(`${API_BASE_URL}/me`, {
+          headers: { Authorization: `Bearer ${googleToken}` },
+        });
+        if (!response.ok) throw new Error("Google sign-in could not be completed.");
+        window.localStorage.setItem("metricflowUser", JSON.stringify(await response.json()));
+        navigate("/dashboard", { replace: true });
+      };
+      completeGoogleLogin().catch(() => {
+        window.localStorage.removeItem("metricflowToken");
+        setIsError(true);
+        setMessage("Google sign-in could not be completed.");
+      });
+    }
+  }, [navigate, searchParams]);
 
   const handleLogin = async (event) => {
     event.preventDefault();
@@ -33,7 +54,7 @@ function Login() {
       setIsError(failed);
       setMessage(data.message || "Login failed. Please try again.");
       if (!failed) {
-        window.localStorage.setItem("metricflowUser", JSON.stringify({ email }));
+        window.localStorage.setItem("metricflowUser", JSON.stringify(data.user));
         window.localStorage.setItem("metricflowToken", data.access_token);
         window.setTimeout(() => navigate("/dashboard"), 500);
       }
@@ -56,11 +77,12 @@ function Login() {
         <form className="auth-form" onSubmit={handleLogin}>
           <label htmlFor="login-email">Email address</label>
           <input id="login-email" type="email" placeholder="you@example.com" value={email} onChange={(event) => setEmail(event.target.value)} required />
-          <div className="label-row"><label htmlFor="login-password">Password</label><a href="#forgot-password">Forgot password?</a></div>
+          <div className="label-row"><label htmlFor="login-password">Password</label><span>Local accounts have no email reset.</span></div>
           <input id="login-password" type="password" placeholder="Enter your password" value={password} onChange={(event) => setPassword(event.target.value)} required />
           {message && <p className={`form-message ${isError ? "error" : "success"}`} role="status">{message}</p>}
           <button className="button button-primary auth-submit" type="submit" disabled={isSubmitting}>{isSubmitting ? "Signing in…" : "Sign in →"}</button>
         </form>
+        <button className="button" type="button" onClick={() => window.location.assign(`${API_BASE_URL}/auth/google/login`)}>Continue with Google</button>
         <p className="auth-switch">New to MetricFlow? <Link to="/register">Create an account</Link></p>
       </section>
       </main>
