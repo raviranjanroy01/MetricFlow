@@ -1,57 +1,19 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Navbar from "../components/Navbar";
-import { API_BASE_URL, authFetch } from "../utils/authFetch";
+import { getStoredUser, updateStoredUser } from "../api";
 
 function Profile() {
-  const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
-  const [saved, setSaved] = useState("");
-  const [currentPassword, setCurrentPassword] = useState("");
-  const [newPassword, setNewPassword] = useState("");
+  const currentUser = getStoredUser();
+  const [name, setName] = useState(currentUser?.name || "MetricFlow User");
+  const [email, setEmail] = useState(currentUser?.email || "you@example.com");
+  const [saved, setSaved] = useState(false);
   const [retainFiles, setRetainFiles] = useState(false);
 
-  useEffect(() => {
-    const loadProfile = async () => {
-      const response = await authFetch(`${API_BASE_URL}/me`);
-      const user = await response.json();
-      if (response.ok) {
-        setName(user.display_name || "");
-        setEmail(user.email);
-        window.localStorage.setItem("metricflowUser", JSON.stringify(user));
-      }
-    };
-    loadProfile().catch(() => setSaved("Could not load your profile."));
-  }, []);
-
-  const saveProfile = async (event) => {
+  const saveProfile = (event) => {
     event.preventDefault();
-    const response = await authFetch(`${API_BASE_URL}/me`, {
-      method: "PUT",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ display_name: name }),
-    });
-    const user = await response.json();
-    if (!response.ok) {
-      setSaved(user.detail || "Could not save changes.");
-      return;
-    }
-    window.localStorage.setItem("metricflowUser", JSON.stringify(user));
-    setSaved("Changes saved.");
-  };
-
-  const changePassword = async (event) => {
-    event.preventDefault();
-    const response = await authFetch(`${API_BASE_URL}/me/change-password`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ current_password: currentPassword, new_password: newPassword }),
-    });
-    const data = await response.json();
-    setSaved(response.ok ? data.message : data.detail || "Could not change password.");
-    if (response.ok) {
-      setCurrentPassword("");
-      setNewPassword("");
-    }
+    updateStoredUser({ ...currentUser, name });
+    setSaved(true);
+    window.setTimeout(() => setSaved(false), 2500);
   };
 
   return (
@@ -69,7 +31,7 @@ function Profile() {
           <aside className="profile-summary">
             <div className="profile-avatar">M</div>
             <h2>{name || "MetricFlow User"}</h2>
-            <span>{email}</span>
+            <span>{email || "you@example.com"}</span>
             <div className="local-badge"><i />Local workspace</div>
           </aside>
 
@@ -78,18 +40,9 @@ function Profile() {
               <div className="card-heading"><div><span>// identity</span><h2>Personal details</h2></div><p>Shown only inside this device.</p></div>
               <div className="profile-fields">
                 <label htmlFor="profile-name">Display name<input id="profile-name" value={name} onChange={(event) => setName(event.target.value)} /></label>
-                <label htmlFor="profile-email">Email address<input id="profile-email" type="email" value={email} disabled /></label>
+                <label htmlFor="profile-email">Email address<input id="profile-email" type="email" value={email} onChange={(event) => setEmail(event.target.value)} readOnly aria-readonly="true" /></label>
               </div>
-              <div className="profile-actions"><span className="saved-message">{saved}</span><button className="button button-primary" type="submit">Save changes</button></div>
-            </form>
-
-            <form className="profile-card" onSubmit={changePassword}>
-              <div className="card-heading"><div><span>// security</span><h2>Change password</h2></div><p>Use at least eight characters.</p></div>
-              <div className="profile-fields">
-                <label>Current password<input type="password" value={currentPassword} onChange={(event) => setCurrentPassword(event.target.value)} required /></label>
-                <label>New password<input type="password" minLength="8" value={newPassword} onChange={(event) => setNewPassword(event.target.value)} required /></label>
-              </div>
-              <div className="profile-actions"><button className="button" type="submit">Update password</button></div>
+              <div className="profile-actions"><span className="saved-message">{saved ? "Changes saved locally." : ""}</span><button className="button button-primary" type="submit">Save changes</button></div>
             </form>
 
             <section className="profile-card">

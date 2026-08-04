@@ -19,19 +19,15 @@ dist/
 .env
 .env.*
 !.env.example
+backend/.env
+frontend/.env
+backend/.secret_key
 
 # Database files
 *.db
 *.sqlite
 *.sqlite3
-backend/uploads/
-backend/.env
-
-# Local application data and packaged executables
-MetricFlow/
-*.exe
-*.manifest
-*.spec
+backend/data/
 
 # Node dependencies
 node_modules/
@@ -49,8 +45,6 @@ logs/
 # VS Code
 .vscode/
 
-bin/
-
 # IntelliJ / PyCharm
 .idea/
 
@@ -61,6 +55,7 @@ desktop.ini
 
 # Test and coverage files
 .pytest_cache/
+.playwright-cli/
 .coverage
 htmlcov/
 coverage/
@@ -69,7 +64,3 @@ coverage/
 *.tmp
 *.temp
 *.swp
-~$*
-
-# Local submission reports
-GrizonAI_Test_Report.md

@@ -1,25 +1,44 @@
-import os
 from pathlib import Path
+from typing import Literal
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
+BACKEND_DIR = Path(__file__).resolve().parent
+
+
 class Settings(BaseSettings):
-    app_data_dir: Path = Path(os.environ.get("LOCALAPPDATA", Path.home())) / "MetricFlow"
+    db_backend: Literal["sqlite", "postgresql"] = "sqlite"
+    sqlite_path: str = "./data/metricflow.db"
+
+    postgres_host: str = "localhost"
+    postgres_port: int = 5432
+    postgres_db: str = "metricflow"
+    postgres_user: str = "postgres"
+    postgres_password: str | None = None
+
     database_url: str | None = None
-    secret_key: str = "local-development-secret-change-me"
-    access_token_expire_minutes: int = 60
-    google_client_id: str | None = None
-    google_client_secret: str | None = None
-    google_redirect_uri: str = "http://localhost:8000/auth/google/callback"
+    backend_host: str = "127.0.0.1"
+    backend_port: int = 8000
+    cors_origins: str = (
+        "http://localhost:5173,"
+        "http://127.0.0.1:5173"
+    )
 
     model_config = SettingsConfigDict(
-        env_file=Path(__file__).resolve().parent / ".env",
-        extra="ignore"
+        env_file=BACKEND_DIR / ".env",
+        env_file_encoding="utf-8",
+        extra="ignore",
+        case_sensitive=False,
     )
+
+    @property
+    def cors_origin_list(self) -> list[str]:
+        return [
+            origin.strip().rstrip("/")
+            for origin in self.cors_origins.split(",")
+            if origin.strip()
+        ]
 
 
 settings = Settings()
-settings.app_data_dir.mkdir(parents=True, exist_ok=True)
-if not settings.database_url:
-    settings.database_url = f"sqlite:///{settings.app_data_dir / 'metricflow.db'}"
