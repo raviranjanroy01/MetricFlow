@@ -1,0 +1,21 @@
+record_id,customer_name,email,signup_date,age,monthly_spend,score,status
+1,Asha Sharma,asha@example.com,2024-01-15,29,1200.50,88,active
+2,Ravi Kumar,ravi@example.com,2024-02-28,34,980.00,76,active
+3,Maya Patel,maya@example.com,2024-02-30,27,1100.25,91,active
+4,Dev Singh,dev@example.com,not-a-date,41,875.75,69,inactive
+5,Neha Gupta,neha@example.com,,31,1025.00,84,active
+6,,arjun@example.com,2024/03/12,,950.00,72,pending
+7,Isha Roy,,2024-03-18,26,,80,active
+8,Karan Mehta,karan@example.com,18-03-2024,38,1150.00,,inactive
+9,Farah Ali,farah@example.com,2024-13-01,24,999999.99,95,active
+10,Vikram Shah,vikram@example.com,2024-04-05,150,1050.00,77,active
+11,Priya Nair,priya@example.com,2024-04-11,30,-250.00,83,active
+1,Asha Sharma,asha@example.com,2024-01-15,29,1200.50,88,active
+2,Ravi Kumar,ravi@example.com,2024-02-28,34,980.00,76,active
+14,Leena Das,leena@example.com,2024-05-01,not-known,1010.00,90,active
+15,Om Verma,om@example.com,2024-05-16,35,NaN,85,active
+16,Sana Khan,sana@example.com,2024-06-31,28,1075.00,101,active
+17, ,blank-name@example.com,2024-06-20,32,1030.00,79,active
+18,Aditya Bose,aditya@example.com,2024-07-08,33,1000000.00,82,active
+19,Meera Joshi,meera@example.com,2024-07-14,25,920.00,-12,inactive
+20,Rohit Jain,rohit@example.com,2024-08-01,36,1080.00,87,

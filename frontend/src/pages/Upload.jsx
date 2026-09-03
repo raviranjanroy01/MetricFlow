@@ -149,7 +149,7 @@ function Upload() {
           <h3>Audit log</h3>
           <ul>{result.audit_log.steps.map((step) => <li key={step.operation}>{step.operation.replaceAll("_", " ")}: {step.rows_before} → {step.rows_after} rows</li>)}</ul>
           <h3>Preview</h3>
-          <div className="report-table"><div className="report-row report-labels">{result.preview.columns.map((column) => <span key={column}>{column}</span>)}</div>{result.preview.rows.map((row, index) => <div className="report-row" key={index}>{result.preview.columns.map((column) => <span key={column}>{String(row[column] ?? "")}</span>)}</div>)}</div>
+          <div className="dataset-preview"><div className="dataset-preview-row dataset-preview-labels">{result.preview.columns.map((column) => <span key={column} title={column}>{column}</span>)}</div>{result.preview.rows.map((row, index) => <div className="dataset-preview-row" key={index}>{result.preview.columns.map((column) => { const value = String(row[column] ?? ""); return <span key={column} title={value}>{value}</span>; })}</div>)}</div>
           {result.analysis?.insights?.length > 0 && <><h3>Insights</h3><ul>{result.analysis.insights.map((insight) => <li key={insight}>{insight}</li>)}</ul></>}
         </section>)}
       </div>

@@ -839,6 +839,40 @@ footer .wrap {
   border-radius: 12px;
   background: var(--surface);
 }
+.dataset-preview {
+  max-width: 100%;
+  overflow: auto;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.dataset-preview-row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(120px, 160px);
+  min-width: max-content;
+  border-bottom: 1px solid var(--border);
+}
+.dataset-preview-row:last-child {
+  border-bottom: 0;
+}
+.dataset-preview-row span {
+  overflow: hidden;
+  padding: 8px 10px;
+  color: var(--secondary);
+  font: 11px 'JetBrains Mono', monospace;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dataset-preview-labels {
+  position: sticky;
+  top: 0;
+  background: var(--surface);
+}
+.dataset-preview-labels span {
+  color: var(--muted);
+  font-size: 10px;
+  text-transform: uppercase;
+}
 .drop-zone {
   display: flex;
   flex-direction: column;
@@ -1485,6 +1519,7 @@ footer .wrap {
   margin: 5px 0 0;
   color: var(--text);
   font-size: 13px;
+  overflow-wrap: anywhere;
 }
 .report-details-actions {
   display: flex;

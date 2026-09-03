@@ -5,6 +5,18 @@ import { API_BASE_URL, authFetch } from "../utils/authFetch";
 
 const REPORTS_PER_PAGE = 8;
 
+const formatReportDetail = (key, value) => {
+  if (Array.isArray(value)) return value.join(", ");
+  if (value && typeof value === "object") {
+    if (key === "processed_profile") {
+      const missingValues = Object.values(value.missing_values || {}).reduce((total, count) => total + Number(count || 0), 0);
+      return `${value.rows ?? 0} rows · ${value.columns ?? 0} columns · ${value.duplicate_rows ?? 0} duplicates · ${missingValues} missing values`;
+    }
+    return `${Object.keys(value).length} detail values available`;
+  }
+  return String(value);
+};
+
 function Reports() {
   const navigate = useNavigate();
   const [reports, setReports] = useState([]);
@@ -238,7 +250,7 @@ function Reports() {
               {Object.entries(selectedReport.details || {}).map(([key, value]) => (
                 <div key={key}>
                   <dt>{key.replaceAll("_", " ")}</dt>
-                  <dd>{Array.isArray(value) ? value.join(", ") : String(value)}</dd>
+                  <dd>{formatReportDetail(key, value)}</dd>
                 </div>
               ))}
             </dl>

@@ -42,12 +42,12 @@ py -3.12 -m venv .venv
 python -m pip install --upgrade pip
 pip install -r backend\requirements.txt
 Copy-Item backend\.env.example backend\.env
-alembic upgrade head
 cd backend
-uvicorn app:app --reload
+alembic upgrade head
+python app.py
 ```
 
-The API starts at `http://127.0.0.1:8000`.
+The API starts at `http://127.0.0.1:4000`.
 
 ### 2. Frontend
 
@@ -86,7 +86,7 @@ Add these values to `backend/.env` after creating a Google Web OAuth client:
 ```env
 GOOGLE_CLIENT_ID=your-client-id
 GOOGLE_CLIENT_SECRET=your-client-secret
-GOOGLE_REDIRECT_URI=http://localhost:8000/auth/google/callback
+GOOGLE_REDIRECT_URI=http://localhost:4000/auth/google/callback
 ```
 
 Add the same redirect URI in Google Cloud Console. Without these values, the Google option is safely disabled by the backend.
@@ -94,7 +94,8 @@ Add the same redirect URI in Google Cloud Console. Without these values, the Goo
 ## Validation
 
 ```powershell
-python -m unittest tests/test_preprocessing.py
+cd backend
+python -m pytest tests
 cd frontend
 npm.cmd run build
 ```
