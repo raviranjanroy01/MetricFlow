@@ -1,54 +1,39 @@
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
+import { useState } from "react";
 
 function Navbar() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [user] = useState(() => {
+    try {
+      return JSON.parse(window.localStorage.getItem("metricflowUser"));
+    } catch {
+      return null;
+    }
+  });
+  const navigate = useNavigate();
+
+  const closeMenu = () => setMenuOpen(false);
+  const handleLogout = () => {
+    window.localStorage.removeItem("metricflowUser");
+    window.localStorage.removeItem("metricflowToken");
+    navigate("/");
+  };
+
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 backdrop-blur-lg bg-slate-950/70 border-b border-slate-800">
-      <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-
-        {/* Logo */}
-        <Link
-          to="/"
-          className="text-2xl font-bold bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent"
-        >
-          MetricFlow
-        </Link>
-
-        {/* Center Links */}
-        <div className="hidden md:flex items-center gap-8 text-slate-300">
-          <Link to="/" className="hover:text-white transition">
-            Home
-          </Link>
-
-          <Link to="/dashboard" className="hover:text-white transition">
-            Dashboard
-          </Link>
-
-          <Link to="/upload" className="hover:text-white transition">
-            Upload
-          </Link>
-
-          <Link to="/reports" className="hover:text-white transition">
-            Reports
-          </Link>
+    <nav className="site-nav shared-navbar">
+      <div className="wrap nav-content">
+        <Link className="brand" to="/" onClick={closeMenu}><span className="brand-dot" />MetricFlow</Link>
+        <button className="nav-menu-toggle" type="button" onClick={() => setMenuOpen(!menuOpen)} aria-expanded={menuOpen} aria-controls="main-navigation">Menu</button>
+        <div className={`nav-links ${menuOpen ? "open" : ""}`} id="main-navigation">
+          <Link to="/" onClick={closeMenu}>Home</Link>
+          <Link to="/dashboard" onClick={closeMenu}>Dashboard</Link>
+          <Link to="/reports" onClick={closeMenu}>Reports</Link>
+          <Link to="/upload" onClick={closeMenu}>Upload</Link>
+          <Link to="/about" onClick={closeMenu}>About</Link>
         </div>
-
-        {/* Right Buttons */}
-        <div className="flex items-center gap-4">
-          <Link
-            to="/login"
-            className="text-slate-300 hover:text-white transition"
-          >
-            Login
-          </Link>
-
-          <Link
-            to="/upload"
-            className="px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 transition text-white font-medium"
-          >
-            Get Started
-          </Link>
+        <div className="nav-actions">
+          {user ? <><Link className="profile-nav-link" to="/profile" title="Open profile" aria-label="Open profile"><span>{user.email?.charAt(0).toUpperCase() || "M"}</span><b>Profile</b></Link><button className="button logout-button" type="button" onClick={handleLogout}>Log out</button></> : <><Link className="button" to="/login">Log in</Link><Link className="button button-primary" to="/register">Get started</Link></>}
         </div>
-
       </div>
     </nav>
   );

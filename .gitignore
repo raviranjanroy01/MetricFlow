@@ -1,67 +1,75 @@
-# Python
+
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
-.Python
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.tox/
-.nox/
-.coverage
-.coverage.*
-htmlcov/
+*$py.class
+
+# Python build files
 build/
 dist/
 *.egg-info/
 
-# Virtual environments
-.venv/
-venv/
-env/
-ENV/
-.env/
-
-# Local config and secrets
+# Environment variables
 .env
 .env.*
-*.local
+!.env.example
 
-# Node / frontend
-node_modules/
-frontend/node_modules/
-frontend/dist/
-frontend/.vite/
-frontend/npm-debug.log*
-frontend/yarn-debug.log*
-frontend/yarn-error.log*
-frontend/pnpm-debug.log*
-
-# Backend generated files
-bin/
-backend/__pycache__/
+# Database files
+*.db
+*.sqlite
+*.sqlite3
 backend/uploads/
-uploads/
+backend/.env
+
+# Local application data and packaged executables
+MetricFlow/
+*.exe
+*.manifest
+*.spec
+
+# Node dependencies
+node_modules/
+
+# Frontend build output
+frontend/dist/
+frontend/build/
+dist/
+build/
 
 # Logs
-logs/
 *.log
+logs/
 
-# Editor and OS files
-.vscode/*
-!.vscode/extensions.json
+# VS Code
+.vscode/
+
+bin/
+
+# IntelliJ / PyCharm
 .idea/
+
+# Operating system files
 .DS_Store
 Thumbs.db
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+desktop.ini
 
-# Misc build artifacts
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
 coverage/
-site/
-tmp/
-temp/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+~$*
+
+# Local submission reports
+GrizonAI_Test_Report.md
